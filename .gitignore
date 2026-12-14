@@ -1,0 +1,7 @@
+# dados brutos e banco gerado (grandes; baixe da fonte, veja o README)
+dados/
+# texto para o LinkedIn, fora do repositório
+linkedin.txt
+__pycache__/
+*.pyc
+.venv/

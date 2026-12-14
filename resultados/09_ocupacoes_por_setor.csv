@@ -1,0 +1,125 @@
+﻿secao,posicao,cbo,ocupacao,admissoes,saldo,salario_mediano
+A,1,621005,Trabalhador agropecuario em geral,161,-26,1923.0
+A,2,622020,Trabalhador volante da agricultura,102,4,1952.12
+A,3,622425,Trabalhador no cultivo de plantas ornamentais,60,-9,1905.0
+A,4,784205,Alimentador de linha de producao,37,5,1900.0
+A,5,622505,Trabalhador no cultivo de arvores frutiferas,33,3,1900.0
+A,6,622405,Trabalhador no cultivo de flores e folhagens de corte,31,6,1900.0
+C,1,784205,Alimentador de linha de producao,2196,97,2240.0
+C,2,721215,Operador de maquinas-ferramenta convencionais,770,275,2534.7
+C,3,411010,Assistente administrativo,397,-16,2500.0
+C,4,521140,Atendente de lojas e mercados,301,-4,2066.0
+C,5,811715,Confeccionador de pneumaticos,287,95,2480.3
+C,6,212405,Analista de desenvolvimento de sistemas,251,73,8286.81
+C,7,411005,"Auxiliar de escritorio, em geral",238,-14,2100.0
+C,8,862150,"Operador de maquinas fixas, em geral",219,-61,2840.0
+D,1,252105,Administrador,114,-9,5731.04
+D,2,411010,Assistente administrativo,64,18,3260.0
+D,3,313130,Tecnico eletricista,40,6,3327.0
+D,4,212405,Analista de desenvolvimento de sistemas,35,6,9170.89
+E,1,782510,Motorista de caminhao (rotas regionais e internacionais),70,8,2821.84
+E,2,514225,Trabalhador de servicos de limpeza e conservacao de areas publicas,40,7,1856.7
+E,3,411005,"Auxiliar de escritorio, em geral",37,18,1106.0
+E,4,821445,Preparador de sucata e aparas,37,10,1805.43
+E,5,514215,Varredor de rua,36,14,1856.7
+E,6,514205,Coletor de lixo domiciliar,34,-11,2208.35
+F,1,717020,Servente de obras,4504,-166,2189.97
+F,2,715210,Pedreiro,1867,-223,2664.75
+F,3,724205,Montador de estruturas metalicas,983,161,2664.75
+F,4,732130,Instalador-reparador de redes telefonicas e de comunicacao de dados,645,-103,2591.77
+F,5,716610,Pintor de obras,578,-103,2664.75
+F,6,514325,Trabalhador da manutenção de edificações,572,75,2664.74
+F,7,715315,Armador de estrutura de concreto armado,514,-54,2664.75
+F,8,715615,Eletricista de instalacoes,503,14,2801.98
+G,1,521110,Vendedor de comercio varejista,9536,-324,2102.0
+G,2,521140,Atendente de lojas e mercados,6322,233,2102.0
+G,3,421125,Operador de caixa,4614,316,2102.0
+G,4,521125,Repositor de mercadorias,3602,106,2102.0
+G,5,411005,"Auxiliar de escritorio, em geral",1502,29,2102.0
+G,6,354125,Assistente de vendas,1451,33,2102.0
+G,7,411010,Assistente administrativo,1356,-124,2348.0
+G,8,414125,Estoquista,1308,192,2102.0
+H,1,414140,Auxiliar de logistica,1547,678,2248.84
+H,2,783205,Carregador (aeronaves),1177,-23,1764.79
+H,3,782510,Motorista de caminhao (rotas regionais e internacionais),1090,-98,2772.48
+H,4,783225,Ajudante de motorista,1070,86,1953.01
+H,5,514110,Garagista,700,41,2107.83
+H,6,342535,Operador de atendimento aeroviario,640,213,2121.01
+H,7,782405,Motorista de onibus rodoviario,602,78,3500.0
+H,8,411005,"Auxiliar de escritorio, em geral",535,97,1894.2
+I,1,513435,Atendente de lanchonete,4867,255,2021.0
+I,2,513505,Auxiliar nos serviços de alimentação,4411,490,2021.0
+I,3,514320,Faxineiro,2217,404,1933.2
+I,4,513205,Cozinheiro geral,1916,-75,2248.5
+I,5,513405,Garcom,1303,-97,2021.0
+I,6,521140,Atendente de lojas e mercados,684,17,2021.0
+I,7,513425,Copeiro,548,106,1940.0
+I,8,513415,Cumim,445,107,2021.0
+J,1,212405,Analista de desenvolvimento de sistemas,1739,238,7150.0
+J,2,411010,Assistente administrativo,419,-13,2462.24
+J,3,212420,Analista de suporte computacional,373,45,2721.6
+J,4,317210,Tecnico de apoio ao usuario de informatica (helpdesk),307,-5,2500.0
+J,5,317110,Programador de sistemas de informacao,185,-13,4500.0
+J,6,142520,Gerente de projetos de tecnologia da informacao,182,-22,13059.0
+J,7,411005,"Auxiliar de escritorio, em geral",153,-1,2155.0
+J,8,521110,Vendedor de comercio varejista,139,16,2000.0
+K,1,411005,"Auxiliar de escritorio, em geral",262,58,2000.0
+K,2,411010,Assistente administrativo,247,-26,2544.0
+K,3,252105,Administrador,211,27,4800.0
+K,4,253215,Gerente de contas - pessoa fisica e juridica,126,-122,7222.34
+K,5,322205,Tecnico de enfermagem,108,25,3235.95
+K,6,354125,Assistente de vendas,75,-2,2043.0
+K,7,422315,Operador de telemarketing receptivo,69,35,1775.0
+K,8,422110,Recepcionista de consultorio medico ou dentario,58,1,1899.39
+L,1,411010,Assistente administrativo,125,5,2429.31
+L,2,411005,"Auxiliar de escritorio, em geral",120,5,2195.0
+L,3,514215,Varredor de rua,59,29,2025.0
+L,4,422105,"Recepcionista, em geral",58,1,1900.0
+M,1,521115,Promotor de vendas,798,57,1929.0
+M,2,411010,Assistente administrativo,791,143,2500.0
+M,3,413110,Auxiliar de contabilidade,531,38,2600.0
+M,4,411005,"Auxiliar de escritorio, em geral",519,124,2100.0
+M,5,717020,Servente de obras,419,147,2189.97
+M,6,514320,Faxineiro,333,41,1945.93
+M,7,252210,Contador,332,16,4500.0
+M,8,422105,"Recepcionista, em geral",319,26,1945.93
+N,1,514320,Faxineiro,15386,1626,1837.4
+N,2,784205,Alimentador de linha de producao,12571,-438,2354.97
+N,3,517330,Vigilante,4234,1552,2271.74
+N,4,517410,Porteiro de edificios,3841,284,2031.57
+N,5,414140,Auxiliar de logistica,3434,-252,2007.82
+N,6,422310,Operador de telemarketing ativo e receptivo,2278,48,1625.28
+N,7,411010,Assistente administrativo,1285,107,2500.0
+N,8,422305,Operador de telemarketing ativo,1157,-304,1625.28
+P,1,331110,Auxiliar de desenvolvimento infantil,3976,1116,2000.0
+P,2,514320,Faxineiro,835,80,2000.0
+P,3,231110,Professor de nivel superior na educacao infantil (zero a tres anos),552,93,3193.8
+P,4,411005,"Auxiliar de escritorio, em geral",494,67,2004.7
+P,5,411010,Assistente administrativo,376,-17,2500.0
+P,6,334105,Inspetor de alunos de escola privada,251,51,2090.0
+P,7,513505,Auxiliar nos serviços de alimentação,247,46,1959.73
+P,8,515325,Socioeducador,209,136,1900.0
+Q,1,322205,Tecnico de enfermagem,2404,120,3070.24
+Q,2,411005,"Auxiliar de escritorio, em geral",2307,-179,1533.56
+Q,3,422105,"Recepcionista, em geral",1514,197,1983.0
+Q,4,516210,Cuidador de idosos,1022,149,1815.0
+Q,5,223505,Enfermeiro,878,67,4915.33
+Q,6,422110,Recepcionista de consultorio medico ou dentario,695,38,2000.0
+Q,7,514320,Faxineiro,681,67,1851.3
+Q,8,411010,Assistente administrativo,675,58,2271.2
+R,1,422105,"Recepcionista, em geral",422,46,1685.2
+R,2,514320,Faxineiro,258,11,1804.0
+R,3,224120,Preparador fisico,244,17,3060.0
+R,4,371410,Recreador,115,-2,1822.67
+R,5,514325,Trabalhador da manutenção de edificações,93,-10,1947.0
+R,6,377110,Atleta profissional de futebol,86,10,15000.0
+R,7,224105,Avaliador fisico,61,-1,3238.4
+R,8,224140,Profissional de educação física na saúde,61,17,2992.2
+S,1,422105,"Recepcionista, em geral",364,30,1903.9
+S,2,514320,Faxineiro,226,30,1863.75
+S,3,411005,"Auxiliar de escritorio, em geral",151,8,1905.93
+S,4,411010,Assistente administrativo,150,-4,2392.57
+S,5,521110,Vendedor de comercio varejista,127,-18,1912.24
+S,6,517410,Porteiro de edificios,115,4,2247.07
+S,7,322130,Esteticista,74,-31,2504.44
+S,8,515305,Educador social,59,17,2755.84

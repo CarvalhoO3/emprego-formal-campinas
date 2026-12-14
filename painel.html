@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tecnologia paga quanto a mais na entrada? Emprego formal em Campinas | Luan Carvalho</title>
+<meta name="description" content="Com o mesmo diploma, quanto a mais ganha quem entra em tecnologia e dados em Campinas. Novo CAGED, nov/25 a out/26, 256.198 admissões com carteira assinada.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='26' height='22' rx='2' fill='%231F6B4E'/%3E%3Cpath d='M8 12h16M8 17h10M8 22h6' stroke='%23FBF7EF' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Identidade deste painel: papel de contracheque (creme quente), tinta verde quase preta,
+   verde-garrafa para o que cresce e terracota só no dado que importa. Títulos em serifa
+   (Fraunces), texto em IBM Plex Sans e valores em IBM Plex Mono, como numa folha de pagamento.
+   Assinatura: o "contracheque" do topo, com a diferença e o intervalo de confiança desenhados. */
+:root {
+  --papel: #FBF7EF;
+  --papel-2: #F1EADC;
+  --folha: #FFFDF8;
+  --tinta: #1E2B24;
+  --grafite: #4F5A52;
+  --linha: rgba(30, 43, 36, 0.14);
+  --linha-forte: rgba(30, 43, 36, 0.34);
+  --cobalto: #1F6B4E;
+  --cobalto-escuro: #154D38;
+  --marca-texto: #B0452D;
+  --abaixo: #A89F91;
+
+  --fonte: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --serifa: "Fraunces", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --texto: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --pequeno: 0.875rem;
+  --mini: 0.8125rem;
+  --titulo: clamp(1.75rem, 1.3rem + 2vw, 2.6rem);
+  --display: clamp(2.1rem, 1.3rem + 3.4vw, 3.9rem);
+  --numero: clamp(1.6rem, 1.3rem + 1.3vw, 2.3rem);
+
+  --margem: clamp(1rem, 0.5rem + 2.6vw, 3rem);
+  --largura: 76rem;
+  --espaco-secao: clamp(3.5rem, 2.5rem + 4vw, 6rem);
+  --raio: 2px;
+
+  --saida: cubic-bezier(0.16, 1, 0.3, 1);
+  --rapido: 180ms;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4.5rem; }
+body {
+  margin: 0; background: var(--papel); color: var(--tinta);
+  font-family: var(--fonte); font-size: var(--texto); line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+/* números tabulares só onde os valores se alinham (nesta fonte a pontuação também fica larga) */
+td.num { font-variant-numeric: tabular-nums; }
+::selection { background: var(--marca-texto); color: #fff; }
+a { color: var(--cobalto); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--cobalto-escuro); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--cobalto); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { margin: 0; line-height: 1.08; font-family: var(--serifa); font-weight: 650; letter-spacing: -0.015em; text-wrap: balance; font-optical-sizing: auto; }
+.ind-valor, .barra-valor, td.num, .c-valor, .col-valor, .cq-valor, .cq-linha b { font-family: var(--mono); letter-spacing: -0.02em; }
+p { margin: 0 0 1em; max-width: 64ch; text-wrap: pretty; }
+.pular { position: absolute; left: 1rem; top: -4rem; z-index: 30; background: var(--tinta); color: var(--papel); padding: 0.75rem 1rem; text-decoration: none; }
+.pular:focus { top: 1rem; color: var(--papel); }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Cabeçalho */
+.cabecalho {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+  padding: 0.4rem var(--margem);
+  background: color-mix(in srgb, var(--papel) 86%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--linha);
+}
+.marca { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 44px; color: var(--tinta); text-decoration: none; font-weight: 700; white-space: nowrap; }
+.marca:hover { color: var(--tinta); }
+.marca small { font-size: 1em; font-weight: 500; color: var(--grafite); }
+.cabecalho nav ul { display: flex; margin: 0; padding: 0; list-style: none; }
+.cabecalho nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.7rem; color: var(--tinta); text-decoration: none; font-size: var(--pequeno); font-weight: 550; }
+.cabecalho nav a:hover { color: var(--cobalto); text-decoration: underline; }
+.nav-secao { display: none; }
+@media (min-width: 52rem) { .nav-secao { display: list-item; } }
+@media (max-width: 24rem) { .marca small { display: none; } }
+
+.miolo { max-width: var(--largura); margin: 0 auto; padding: 0 var(--margem); }
+
+/* Topo */
+.topo { padding: clamp(2rem, 1.5rem + 3vw, 4rem) 0 0; }
+.sobrelinha { margin: 0 0 0.9rem; font-size: var(--pequeno); font-weight: 600; color: var(--grafite); }
+.topo h1 { font-size: var(--display); line-height: 1.02; max-width: 18ch; margin-bottom: 1.1rem; }
+.lide { font-size: clamp(1.0625rem, 0.95rem + 0.6vw, 1.3125rem); line-height: 1.45; max-width: 52ch; }
+.grifo {
+  background: linear-gradient(transparent 62%, color-mix(in srgb, var(--marca-texto) 30%, transparent) 62%, color-mix(in srgb, var(--marca-texto) 30%, transparent) 94%, transparent 94%);
+  padding: 0 0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+
+/* Assinatura: de cada 100 reclamações */
+.cem { margin: 2.25rem 0 0; padding: clamp(1.25rem, 1rem + 1.5vw, 2rem); background: var(--folha); border: 1px solid var(--linha); border-radius: var(--raio); }
+.cem h2 { font-size: clamp(1.125rem, 1rem + 0.6vw, 1.5rem); letter-spacing: -0.02em; margin-bottom: 1.1rem; }
+.faixa { display: flex; gap: 2px; height: 3.25rem; border-radius: 4px; overflow: hidden; transform-origin: left; animation: crescer 900ms var(--saida) both; }
+.faixa > span { display: block; height: 100%; }
+.p-resolveu { background: var(--marca-texto); }
+.p-nao { background: var(--tinta); }
+.p-silencio { background: repeating-linear-gradient(135deg, var(--papel-2) 0 6px, #C5CBC0 6px 8px); box-shadow: inset 0 0 0 1px var(--linha); }
+@keyframes crescer { from { transform: scaleX(0); } to { transform: none; } }
+.faixa-legenda { display: grid; gap: 0.75rem 1.5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.faixa-legenda li { display: grid; grid-template-columns: 0.9rem 1fr; gap: 0.6rem; align-items: start; font-size: var(--pequeno); color: var(--grafite); line-height: 1.4; }
+.faixa-legenda i { width: 0.9rem; height: 0.9rem; border-radius: 2px; margin-top: 0.35rem; }
+.faixa-legenda b { display: block; font-size: 1.375rem; color: var(--tinta); letter-spacing: -0.02em; line-height: 1.15; }
+.cem-nota { margin: 1.1rem 0 0; padding-top: 1rem; border-top: 1px solid var(--linha); font-size: var(--pequeno); color: var(--grafite); max-width: none; }
+.cem-nota strong { color: var(--tinta); }
+@media (min-width: 40rem) { .faixa-legenda { grid-template-columns: repeat(3, 1fr); } }
+
+/* Indicadores */
+.indicadores { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr)); margin: 2rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--linha); }
+.indicadores li { display: grid; gap: 0.3rem; align-content: start; padding: 1.25rem 1.25rem 1.25rem 0; border-bottom: 1px solid var(--linha); }
+.ind-rotulo { font-size: var(--pequeno); font-weight: 600; color: var(--grafite); }
+.ind-valor { font-size: var(--numero); font-weight: 600; line-height: 1; }
+.ind-valor small { font-size: 0.5em; letter-spacing: 0; font-weight: 600; margin-left: 0.15em; }
+.ind-contexto { font-size: var(--mini); color: var(--grafite); line-height: 1.45; max-width: 28ch; }
+
+/* Seções: pergunta e resposta à esquerda, a prova à direita */
+.secao { display: grid; gap: 1.25rem 2.5rem; }
+.secao-cabeca .num { display: inline-block; font-family: var(--mono); font-size: var(--mini); font-weight: 600; color: var(--cobalto); margin-bottom: 0.7rem; padding: 0.1rem 0.45rem; border: 1px solid currentColor; letter-spacing: 0.04em; text-transform: uppercase; }
+.secao-cabeca h2 { font-size: var(--titulo); margin-bottom: 0.9rem; }
+.resposta { font-size: 1.0625rem; line-height: 1.5; max-width: 38ch; }
+.secao-cabeca .apoio { font-size: var(--pequeno); color: var(--grafite); max-width: 40ch; }
+.secao { border-top: 3px double var(--linha-forte); margin-top: var(--espaco-secao); padding-top: 1.75rem; }
+@media (min-width: 62rem) {
+  .secao-cabeca { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 3rem; align-items: start; }
+  .secao-cabeca .num, .secao-cabeca h2 { grid-column: 1; }
+  .secao-cabeca .resposta, .secao-cabeca .apoio { grid-column: 2; max-width: 60ch; }
+  .secao-cabeca h2 { grid-row: 2 / span 3; }
+}
+
+.painel { background: var(--folha); border: 1px solid var(--linha); border-radius: var(--raio); padding: clamp(1rem, 0.75rem + 1vw, 1.5rem); min-width: 0; }
+.painel-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1rem; margin-bottom: 1rem; }
+.painel-titulo { margin: 0 0 0.75rem; font-size: var(--pequeno); font-weight: 650; max-width: none; }
+.painel-titulo span { display: block; font-weight: 450; color: var(--grafite); }
+
+/* Controles */
+.alternar { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+.alternar legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.chip {
+  min-height: 44px; padding: 0 0.75rem; border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--tinta) 40%, transparent); background: transparent; color: var(--tinta);
+  font: inherit; font-size: var(--mini); font-weight: 600; cursor: pointer;
+  transition: background-color var(--rapido) var(--saida), color var(--rapido) var(--saida), transform var(--rapido) var(--saida), border-color var(--rapido);
+}
+.chip:hover { border-color: var(--tinta); }
+.chip:active { transform: scale(0.97); }
+.chip[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.opcao { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; font-size: var(--mini); color: var(--grafite); cursor: pointer; }
+.opcao input { width: 1.1rem; height: 1.1rem; accent-color: var(--cobalto); margin: 0; }
+.campo { display: grid; gap: 0.35rem; min-width: 0; }
+.campo label { font-size: var(--mini); font-weight: 650; color: var(--grafite); }
+select, input[type="search"] {
+  min-height: 44px; width: 100%; padding: 0 0.85rem;
+  font: inherit; font-size: 0.9375rem; color: var(--tinta);
+  background: var(--papel); border: 1.5px solid var(--linha-forte); border-radius: var(--raio);
+  transition: border-color var(--rapido);
+}
+select:hover, input[type="search"]:hover { border-color: var(--tinta); }
+
+/* Barras horizontais em HTML: crescem do zero e mudam de tamanho ao trocar a medida */
+.barras { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+.barra {
+  display: grid; grid-template-columns: minmax(0, 1fr) 4.5rem; gap: 0.15rem 0.75rem; align-items: center;
+  width: 100%; padding: 0.4rem 0.5rem; border: 0; border-radius: 4px; background: transparent;
+  font: inherit; color: inherit; text-align: left;
+  transition: background-color var(--rapido);
+}
+button.barra { cursor: pointer; }
+.barra:hover, .barra.ativa { background: var(--papel-2); }
+.barra.ativa .barra-nome { font-weight: 700; }
+.barra-nome { grid-column: 1 / -1; font-size: var(--mini); line-height: 1.3; }
+.barra-trilho { position: relative; height: 0.85rem; }
+.barra-cheia { position: absolute; inset: 0 auto 0 0; width: 100%; border-radius: 0 3px 3px 0; background: var(--cobalto); transform-origin: left; transition: transform 520ms var(--saida), background-color var(--rapido); }
+.barra-cheia.abaixo { background: var(--abaixo); }
+.barra-cheia.marcada { background: var(--marca-texto); box-shadow: inset 0 0 0 1.5px var(--tinta); }
+.barra-media { position: absolute; top: -0.3rem; bottom: -0.3rem; width: 0; border-left: 2px dashed var(--tinta); }
+.barra-valor { font-size: var(--pequeno); font-weight: 700; text-align: right; white-space: nowrap; }
+@media (min-width: 40rem) {
+  .barras.largas .barra { grid-template-columns: minmax(10rem, 16rem) minmax(0, 1fr) 4.5rem; }
+  .barras.largas .barra-nome { grid-column: auto; text-align: right; }
+}
+.legenda-media { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 1rem 0 0; font-size: var(--mini); color: var(--grafite); }
+.legenda-media span { display: inline-flex; align-items: center; gap: 0.45rem; }
+.legenda-media i { display: inline-block; width: 0.9rem; height: 0.7rem; border-radius: 2px; }
+.legenda-media i.tracejado { width: 0; height: 1rem; border-left: 2px dashed var(--tinta); border-radius: 0; }
+
+/* Colunas verticais (dias de resposta, meses) */
+.colunas { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; align-items: end; height: 15rem; margin: 0; padding: 1.5rem 0 0; list-style: none; border-bottom: 1px solid var(--linha-forte); }
+.coluna { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; border-radius: 3px 3px 0 0; }
+.coluna:hover .coluna-cheia, .coluna:focus-visible .coluna-cheia { filter: brightness(1.2); }
+.coluna-cheia { width: 100%; height: 100%; background: var(--cobalto); border-radius: 3px 3px 0 0; transform-origin: bottom; transition: transform 520ms var(--saida); }
+.coluna-cheia.fora { background: var(--abaixo); }
+.coluna-valor { position: absolute; left: 50%; transform: translateX(-50%); font-size: 0.6875rem; font-weight: 700; white-space: nowrap; }
+.coluna-valor.esconde-celular { display: none; }
+@media (min-width: 40rem) { .coluna-valor.esconde-celular { display: block; } }
+.eixo { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; margin: 0.35rem 0 0; padding: 0; list-style: none; font-size: 0.6875rem; color: var(--grafite); text-align: center; line-height: 1.2; white-space: pre-line; }
+.eixo-titulo { margin: 0.5rem 0 0; font-size: var(--mini); color: var(--grafite); text-align: center; max-width: none; }
+
+/* Dica flutuante */
+.dica {
+  position: fixed; z-index: 40; left: 0; top: 0; pointer-events: none; max-width: min(18rem, calc(100vw - 2rem));
+  padding: 0.6rem 0.75rem; border-radius: var(--raio); background: var(--tinta); color: var(--papel);
+  font-size: var(--mini); line-height: 1.45; box-shadow: 0 8px 24px rgba(24, 32, 45, 0.22);
+  opacity: 0; transition: opacity 120ms;
+}
+.dica.visivel { opacity: 1; }
+.dica b { display: block; font-size: var(--pequeno); margin-bottom: 0.15rem; }
+
+/* Comparador */
+.comparar-controles { display: grid; gap: 0.75rem; margin-bottom: 1.25rem; }
+@media (min-width: 44rem) { .comparar-controles { grid-template-columns: 2fr 1fr; align-items: end; } }
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.25rem), 1fr)); gap: 0.5rem; margin: 0 0 0.75rem; padding: 0; list-style: none; }
+.cartoes li { padding: 0.85rem 0.9rem; background: var(--papel); border-radius: 4px; }
+@media (min-width: 75rem) { .cartoes { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 30rem) { .cartoes { grid-template-columns: 1fr 1fr; } .cartoes li:first-child { grid-column: 1 / -1; } }
+.c-rotulo { display: block; font-size: var(--mini); color: var(--grafite); line-height: 1.3; }
+.c-valor { display: block; font-size: 1.5rem; font-weight: 750; letter-spacing: -0.03em; line-height: 1.2; margin: 0.2rem 0; }
+.c-geral { display: block; font-size: 0.75rem; color: var(--grafite); line-height: 1.4; }
+.sinal { font-weight: 700; color: var(--tinta); }
+.ranking { font-size: var(--pequeno); color: var(--grafite); margin: 0 0 1rem; max-width: none; }
+.ranking strong { color: var(--tinta); }
+
+/* Tabelas: cabeçalho fixo, números à direita, rolagem própria */
+.tabela-rolagem { overflow: auto; max-height: 34rem; border: 1px solid var(--linha); border-radius: 4px; background: var(--folha); }
+table { width: 100%; border-collapse: collapse; font-size: var(--mini); }
+thead th { position: sticky; top: 0; z-index: 1; background: var(--papel-2); text-align: left; font-weight: 650; color: var(--grafite); line-height: 1.25; padding: 0; border-bottom: 1px solid var(--linha-forte); }
+th button { display: flex; align-items: center; gap: 0.3rem; width: 100%; min-height: 44px; padding: 0.35rem 0.55rem; text-align: inherit; border: 0; background: transparent; font: inherit; color: inherit; cursor: pointer; }
+th button:hover, th[aria-sort] button { color: var(--tinta); }
+th .seta { display: inline-block; width: 0.8em; font-size: 0.8em; }
+th.num, td.num { text-align: right; }
+th.num button { justify-content: flex-end; }
+td { padding: 0.5rem 0.55rem; border-bottom: 1px solid var(--linha); vertical-align: middle; }
+tbody tr:hover { background: var(--papel); }
+td.nome { min-width: 9rem; }
+td.mini-barra { min-width: 6.5rem; font-weight: 650; }
+.trilho { position: relative; display: block; height: 0.5rem; margin-top: 0.3rem; background: var(--papel-2); border-radius: 2px; }
+.trilho > span { position: absolute; inset: 0 auto 0 0; border-radius: 2px; background: var(--cobalto); }
+.trilho > span.abaixo { background: var(--abaixo); }
+.trilho > i { position: absolute; top: -3px; bottom: -3px; border-left: 2px solid var(--tinta); }
+.vazio { padding: 1.5rem 0.75rem; text-align: center; color: var(--grafite); }
+.nota-tabela { margin: 0.75rem 0 0; font-size: 0.75rem; color: var(--grafite); max-width: none; }
+details.ver-tabela { margin-top: 1.25rem; border-top: 1px solid var(--linha); }
+details.ver-tabela summary { display: flex; align-items: center; min-height: 44px; font-size: var(--pequeno); font-weight: 600; color: var(--cobalto); cursor: pointer; }
+details.ver-tabela summary:hover { text-decoration: underline; }
+
+/* Imagens de reserva: aparecem só sem JavaScript */
+.reserva-img { display: block; width: 100%; height: auto; border-radius: 4px; outline: 1px solid rgba(0, 0, 0, 0.1); outline-offset: -1px; }
+.com-js .reserva-img { display: none; }
+
+/* Como foi feito */
+.feito { display: grid; margin: 0; }
+.feito > div { display: grid; gap: 0.2rem 2rem; padding: 1rem 0; border-top: 1px solid var(--linha); }
+.feito > div:last-child { border-bottom: 1px solid var(--linha); }
+.feito dt { font-weight: 700; }
+.feito dd { margin: 0; color: var(--grafite); }
+@media (min-width: 40rem) { .feito > div { grid-template-columns: 9rem 1fr; } }
+.acoes { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+.botao {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1.15rem;
+  border: 1.5px solid var(--tinta); border-radius: 999px; color: var(--tinta); background: transparent;
+  font-weight: 600; font-size: var(--pequeno); text-decoration: none;
+  transition: background-color var(--rapido) var(--saida), color var(--rapido) var(--saida), transform var(--rapido) var(--saida);
+}
+.botao:hover { background: var(--tinta); color: var(--papel); text-decoration: none; }
+.botao:active { transform: scale(0.97); }
+.botao-principal { background: var(--cobalto); border-color: var(--cobalto); color: #fff; }
+.botao-principal:hover { background: var(--cobalto-escuro); border-color: var(--cobalto-escuro); color: #fff; }
+
+.rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; margin-top: var(--espaco-secao); padding: 1.5rem 0 2rem; border-top: 1px solid var(--linha); color: var(--grafite); font-size: var(--mini); }
+.rodape p { margin: 0; max-width: 70ch; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
+}
+@media print {
+  .cabecalho, .alternar, .comparar-controles, .acoes { display: none; }
+  .tabela-rolagem { max-height: none; overflow: visible; }
+}
+/* ---- próprios deste painel ---- */
+.p-novas { background: var(--marca-texto); }
+.p-repoe { background: var(--tinta); }
+.faixa-legenda.duas { grid-template-columns: 1fr; }
+@media (min-width: 40rem) { .faixa-legenda.duas { grid-template-columns: repeat(2, 1fr); } }
+
+/* barras de saldo: crescem para a direita (saldo positivo) ou para a esquerda (negativo) */
+.saldo-trilho { position: relative; height: 0.85rem; }
+.saldo-cheia { position: absolute; top: 0; bottom: 0; background: var(--cobalto); transition: transform 520ms var(--saida); }
+.saldo-cheia.pos { border-radius: 0 3px 3px 0; transform-origin: left; }
+.saldo-cheia.neg { border-radius: 3px 0 0 3px; transform-origin: right; background: var(--abaixo); }
+.saldo-cheia.marcada { background: var(--marca-texto); box-shadow: inset 0 0 0 1.5px var(--tinta); }
+.saldo-zero { position: absolute; top: -0.3rem; bottom: -0.3rem; width: 0; border-left: 1.5px solid var(--tinta); }
+.legenda-media i.zero { width: 0; height: 1rem; border-left: 1.5px solid var(--tinta); border-radius: 0; }
+
+/* colunas com valores negativos (saldo mês a mês) */
+.col-div { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; height: 15rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.col-div li { position: relative; height: 100%; }
+.col-div li:hover .col-cheia, .col-div li:focus-visible .col-cheia { filter: brightness(1.2); }
+.col-cheia { position: absolute; left: 0; right: 0; background: var(--cobalto); transition: transform 520ms var(--saida); }
+.col-cheia.pos { border-radius: 3px 3px 0 0; transform-origin: bottom; }
+.col-cheia.neg { border-radius: 0 0 3px 3px; transform-origin: top; background: var(--abaixo); }
+.col-div .linha-zero { position: absolute; left: 0; right: 0; border-top: 1.5px solid var(--tinta); pointer-events: none; }
+.col-valor { position: absolute; left: 50%; transform: translateX(-50%); font-size: 0.6875rem; font-weight: 700; white-space: nowrap; display: none; }
+@media (min-width: 40rem) { .col-valor { display: block; } }
+
+/* ferramenta de ocupações */
+.busca-controles { display: grid; gap: 0.75rem; margin-bottom: 1rem; }
+@media (min-width: 44rem) { .busca-controles { grid-template-columns: 1.4fr 1fr; align-items: end; } }
+.busca-linha2 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin-bottom: 0.75rem; }
+.contagem { font-size: var(--mini); color: var(--grafite); margin: 0; max-width: none; }
+table.por-setor .so-todos { display: none; }
+.selo { display: inline-block; margin-left: 0.4rem; padding: 0 0.4rem; border-radius: 3px; background: var(--marca-texto); color: var(--tinta); font-size: 0.6875rem; font-weight: 700; vertical-align: 0.1em; }
+td.pos { font-weight: 650; }
+td.neg { color: var(--grafite); }
+
+/* recomendação */
+.recomendo { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 52rem) { .recomendo { grid-template-columns: 1fr 1fr; } }
+.recomendo > li { background: var(--folha); border: 1px solid var(--linha); border-radius: var(--raio); padding: clamp(1rem, 0.75rem + 1vw, 1.5rem); }
+.recomendo h3 { font-size: 1.25rem; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+.recomendo ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; }
+.recomendo li li { font-size: var(--pequeno); color: var(--tinta); line-height: 1.5; }
+.recomendo li li::marker { font-weight: 700; color: var(--cobalto); }
+.aviso { margin: 1rem 0 0; font-size: var(--mini); color: var(--grafite); max-width: 70ch; }
+/* ---- contracheque do topo ---- */
+.cheque { margin: 2rem 0 0; background: var(--folha); border: 1px solid var(--linha-forte); box-shadow: 6px 6px 0 var(--papel-2); }
+.cq-cabeca { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; padding: 0.7rem 1.1rem; border-bottom: 1px dashed var(--linha-forte); font-family: var(--mono); font-size: 0.75rem; color: var(--grafite); text-transform: uppercase; letter-spacing: 0.05em; }
+.cq-corpo { display: grid; gap: 1.5rem; padding: clamp(1.1rem, 0.8rem + 1.5vw, 2rem); }
+@media (min-width: 56rem) { .cq-corpo { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem; } }
+.cq-pergunta { font-family: var(--serifa); font-size: clamp(1.2rem, 1rem + 0.8vw, 1.6rem); line-height: 1.25; margin: 0 0 1rem; }
+.cq-valor { display: block; font-size: clamp(2.6rem, 1.8rem + 3.5vw, 4.4rem); font-weight: 600; color: var(--marca-texto); line-height: 1; margin: 0.2rem 0 0.6rem; }
+.cq-sub { font-size: var(--pequeno); color: var(--grafite); max-width: 44ch; }
+.cq-linhas { margin: 0; padding: 0; list-style: none; font-size: var(--pequeno); }
+.cq-linha { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px dotted var(--linha-forte); }
+.cq-linha b { font-weight: 600; white-space: nowrap; }
+.cq-linha.total { border-bottom: 0; border-top: 2px solid var(--tinta); margin-top: 0.2rem; font-weight: 700; }
+.cq-linha.total b { color: var(--marca-texto); }
+/* halteres: mesma escolaridade, duas medianas */
+.halteres { margin: 0; padding: 0; list-style: none; display: grid; gap: 1.1rem; }
+.halter-nome { display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; font-size: var(--mini); margin-bottom: 0.35rem; }
+.halter-nome span { color: var(--grafite); font-family: var(--mono); }
+.halter-trilho { position: relative; height: 1.6rem; border-bottom: 1px solid var(--linha); }
+.halter-barra { position: absolute; top: 0.62rem; height: 0.36rem; background: var(--papel-2); border-radius: 1px; }
+.halter-ic { position: absolute; top: 0.35rem; height: 0.9rem; border-left: 1.5px solid var(--marca-texto); border-right: 1.5px solid var(--marca-texto); background: color-mix(in srgb, var(--marca-texto) 18%, transparent); }
+.halter-ponto { position: absolute; top: 0.4rem; width: 0.8rem; height: 0.8rem; margin-left: -0.4rem; border-radius: 50%; border: 2px solid var(--folha); }
+.halter-ponto.outras { background: var(--abaixo); }
+.halter-ponto.tec { background: var(--cobalto); }
+.halter-escala { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 0.6875rem; color: var(--grafite); margin-top: 0.3rem; }
+.legenda-media i.ic { background: color-mix(in srgb, var(--marca-texto) 18%, transparent); border-left: 1.5px solid var(--marca-texto); border-right: 1.5px solid var(--marca-texto); border-radius: 0; }
+.cq-rodape { padding: 0.8rem 1.1rem; border-top: 1px dashed var(--linha-forte); font-size: var(--mini); color: var(--grafite); }
+.cq-rodape p { max-width: none; margin: 0; }
+</style>
+<noscript><style>.so-com-js { display: none !important; }</style></noscript>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho">
+  <a class="marca" href="https://carvalhoo3.github.io/" aria-label="Luan Carvalho, voltar ao portfólio">
+    <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" fill="#1F6B4E"/><path d="M8 12h16M8 17h10M8 22h6" stroke="#FBF7EF" stroke-width="2.4"/></svg>
+    <span>Luan Carvalho <small>· portfólio</small></span>
+  </a>
+  <nav aria-label="Seções do painel">
+    <ul>
+      <li class="nav-secao"><a href="#resposta">Resposta</a></li>
+      <li class="nav-secao"><a href="#setores">Setores</a></li>
+      <li class="nav-secao"><a href="#ocupacoes">Ocupações</a></li>
+      <li class="nav-secao"><a href="#recomendacao">O que fazer</a></li>
+      <li><a href="https://github.com/CarvalhoO3/emprego-formal-campinas">Código</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo" class="miolo">
+  <section class="topo" aria-labelledby="titulo">
+    <h1 id="titulo">Com o mesmo diploma, quanto a mais paga entrar em tecnologia em Campinas?</h1>
+    <p class="lide">Olhei as 256.198 admissões com carteira assinada de Campinas de nov/25 a out/26 no Novo CAGED. Para quem tem superior completo, entrar numa ocupação de tecnologia e dados rendeu <span class="grifo">R$ 3.217 a mais de salário mediano</span> do que entrar em qualquer outra.</p>
+
+    <div class="cheque" id="resposta" role="group" aria-labelledby="cq-titulo">
+      <div class="cq-cabeca" aria-hidden="true"><span>Campinas/SP · admissões de jornada cheia</span><span>competências nov/25 a out/26</span></div>
+      <div class="cq-corpo">
+        <div>
+          <h2 class="cq-pergunta" id="cq-titulo">Superior completo, salário mediano de entrada</h2>
+          <ul class="cq-linhas">
+            <li class="cq-linha"><span>Outras ocupações (23.637 admissões)</span><b>R$ 3.783</b></li>
+            <li class="cq-linha"><span>Tecnologia e dados (2.709 admissões)</span><b>R$ 7.000</b></li>
+            <li class="cq-linha total"><span>Diferença</span><b>+R$ 3.217</b></li>
+          </ul>
+          <p class="cq-sub" style="margin-top:1rem">Intervalo de 95% por bootstrap (2.000 reamostragens): <strong>R$ 2.911 a R$ 3.300</strong>. Teste de Mann-Whitney: p &lt; 0,001. Numa dupla sorteada ao acaso, o salário de tecnologia é o maior em 73% das vezes.</p>
+        </div>
+        <div>
+          <p class="painel-titulo">Mediana de entrada por escolaridade <span>Ponto cinza: outras ocupações. Ponto verde: tecnologia e dados. Faixa terracota: intervalo de 95% da diferença, contado a partir da mediana das outras.</span></p>
+          <ul class="halteres" id="graf-diploma" aria-label="Salário mediano de entrada por escolaridade, tecnologia contra outras ocupações"></ul>
+          <img class="reserva-img" src="graficos/tecnologia_mesmo_diploma.png" alt="Salário mediano de entrada em Campinas por escolaridade: tecnologia e dados contra outras ocupações" loading="lazy">
+        </div>
+      </div>
+      <div class="cq-rodape"><p>Por que no mesmo diploma: 60,5% dos admitidos de tecnologia têm superior completo, contra 10,0% nas outras ocupações. Na regressão com setor, idade e escolaridade iguais, tecnologia sai 47,3% acima (intervalo de 95%: 44,8% a 49,8%).</p></div>
+    </div>
+
+    <div class="cem" role="group" aria-labelledby="cem-titulo">
+      <h2 id="cem-titulo">De cada 100 admissões em Campinas</h2>
+      <div class="faixa" aria-hidden="true">
+        <span class="p-novas" style="flex: 2.2"></span>
+        <span class="p-repoe" style="flex: 97.8"></span>
+      </div>
+      <ul class="faixa-legenda duas">
+        <li><i class="p-novas"></i><span><b>2,2</b> viraram vaga nova (o saldo do período)</span></li>
+        <li><i class="p-repoe"></i><span><b>97,8</b> repuseram alguém que saiu</span></li>
+      </ul>
+      <p class="cem-nota">Quase toda contratação é reposição. Por isso este painel olha o <strong>saldo</strong> (admissões menos desligamentos) para dizer onde o emprego cresce, e o volume de admissões para dizer onde há mais portas abertas.</p>
+    </div>
+
+    <ul class="indicadores" aria-label="Indicadores do período">
+      <li><span class="ind-rotulo">Saldo de empregos formais</span><span class="ind-valor">+5.694</span><span class="ind-contexto">Na Região Metropolitana inteira: +10.190. Campinas teve 39,2% das admissões da região.</span></li>
+      <li><span class="ind-rotulo">Salário mediano de entrada</span><span class="ind-valor">R$ 2.164</span><span class="ind-contexto">Metade dos admitidos em jornada de 30 horas ou mais entrou ganhando menos que isso.</span></li>
+      <li><span class="ind-rotulo">Tecnologia e dados</span><span class="ind-valor">R$ 5.000</span><span class="ind-contexto">Salário mediano de entrada, 2,3 vezes a mediana da cidade, em 5.599 admissões.</span></li>
+      <li><span class="ind-rotulo">Jovens de 18 a 24 anos</span><span class="ind-valor">26,0<small>%</small></span><span class="ind-contexto">das admissões, com entrada mediana de R$ 2.102.</span></li>
+      <li><span class="ind-rotulo">Saíram a pedido</span><span class="ind-valor">41,7<small>%</small></span><span class="ind-contexto">dos desligamentos foram pedido do trabalhador; 35,1% foram sem justa causa.</span></li>
+    </ul>
+  </section>
+
+  <section class="secao" id="setores" aria-labelledby="s1">
+    <div class="secao-cabeca">
+      <span class="num">01 · setores</span>
+      <h2 id="s1">Que setores mais abrem vagas?</h2>
+      <p class="resposta"><strong>Atividades Administrativas e Serviços Complementares</strong> teve o maior saldo (+3.524), seguido de Atividades Profissionais, Científicas e Técnicas (+1.593). O menor foi Construção (-1.780).</p>
+      <p class="apoio">Entre os setores com mil admissões ou mais, a maior entrada mediana é a de Informação e Comunicação (R$ 3.468).</p>
+      <p class="apoio so-com-js">Troque a medida para ver admissões, salário de entrada e giro. Toque num setor para abrir as ocupações dele.</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="medida-setor">
+          <legend>Medida do gráfico de setores</legend>
+          <button type="button" class="chip" data-medida="saldo" aria-pressed="true">Saldo</button>
+          <button type="button" class="chip" data-medida="admissoes" aria-pressed="false">Admissões</button>
+          <button type="button" class="chip" data-medida="salario_mediano" aria-pressed="false">Salário de entrada</button>
+          <button type="button" class="chip" data-medida="giro" aria-pressed="false">Giro</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="setor-titulo" aria-live="polite"></p>
+      <ul class="barras largas" id="graf-setor" aria-describedby="setor-titulo"></ul>
+      <div class="legenda-media so-com-js" id="setor-legenda"></div>
+      <img class="reserva-img" src="graficos/saldo_por_setor.png" alt="Saldo de empregos formais por setor em Campinas, com o salário mediano de entrada" loading="lazy">
+      <details class="ver-tabela so-com-js">
+        <summary>Ver todos os setores em tabela</summary>
+        <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Tabela de setores, com rolagem">
+          <table id="tab-setor">
+            <caption class="so-leitor">Setores de Campinas com 100 admissões ou mais. Use os botões do cabeçalho para ordenar.</caption>
+            <thead><tr>
+              <th scope="col" data-campo="setor" data-tipo="texto"><button type="button">Setor<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="admissoes"><button type="button">Admissões<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="desligamentos"><button type="button">Desligamentos<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="saldo"><button type="button">Saldo<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="salario_mediano"><button type="button">Entrada (mediana)<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="giro"><button type="button">Giro<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="pct_desl_a_pedido"><button type="button">Saíram a pedido<span class="seta" aria-hidden="true"></span></button></th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="nota-tabela">Giro = desligamentos para cada 100 admissões. Perto de 100, o setor contrata muito mas também perde quase o mesmo tanto.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="secao" id="ocupacoes" aria-labelledby="s2">
+    <div class="secao-cabeca">
+      <span class="num">02 · busca de ocupação</span>
+      <h2 id="s2">Que ocupações contratam, e quanto pagam?</h2>
+      <p class="resposta"><strong>Faxineiro</strong> lidera o saldo (+2.413, entrada de R$ 1.837). Entre as que crescem e pagam acima da mediana, se destacam Vigilante (R$ 2.272) e Analista de desenvolvimento de sistemas (R$ 7.458).</p>
+      <p class="apoio">Busque a sua ocupação ou escolha um setor. A barra da coluna de salário mostra a distância até a mediana da cidade (R$ 2.164, o traço escuro).</p>
+    </div>
+    <div class="painel">
+      <div class="so-com-js">
+        <div class="busca-controles">
+          <div class="campo">
+            <label for="busca-ocup">Buscar ocupação</label>
+            <input type="search" id="busca-ocup" placeholder="Ex.: analista, vendedor, enfermeiro" autocomplete="off">
+          </div>
+          <div class="campo">
+            <label for="sel-setor">Setor</label>
+            <select id="sel-setor"><option value="">Todos os setores</option></select>
+          </div>
+        </div>
+        <div class="busca-linha2">
+          <label class="opcao"><input type="checkbox" id="so-tec"> Só tecnologia e dados</label>
+          <p class="contagem" id="contagem" aria-live="polite"></p>
+        </div>
+        <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Ocupações, com rolagem">
+          <table id="tab-ocup">
+            <caption class="so-leitor">Ocupações em Campinas. Use os botões do cabeçalho para ordenar.</caption>
+            <thead><tr>
+              <th scope="col" data-campo="ocupacao" data-tipo="texto"><button type="button">Ocupação<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="admissoes"><button type="button">Admissões<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="saldo"><button type="button">Saldo<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" data-campo="salario_mediano"><button type="button">Entrada (mediana)<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num so-todos" data-campo="idade_mediana"><button type="button">Idade mediana<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num so-todos" data-campo="pct_superior"><button type="button">Com superior<span class="seta" aria-hidden="true"></span></button></th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="nota-tabela" id="nota-ocup">Ocupações com 50 admissões ou mais no período. Entrada = salário mediano de admissão em jornada de 30 horas ou mais, sem trabalho intermitente ou parcial. Com um setor escolhido, aparecem as 8 ocupações que mais admitiram nele (com 30 admissões ou mais).</p>
+      </div>
+      <img class="reserva-img" src="graficos/ocupacoes_saldo.png" alt="15 ocupações com maior saldo de empregos em Campinas" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="tecnologia" aria-labelledby="s3">
+    <div class="secao-cabeca">
+      <span class="num">03 · tecnologia</span>
+      <h2 id="s3">E tecnologia e dados?</h2>
+      <p class="resposta">Foram <strong>5.599 admissões</strong> (2,2% do total), saldo de +853 e entrada mediana de <strong>R$ 5.000</strong>.</p>
+      <p class="apoio">A ocupação do grupo que mais admitiu foi Analista de desenvolvimento de sistemas (2.518 admissões, entrada de R$ 7.458). O grupo junta estatísticos, engenheiros, administradores e analistas de TI, programadores e suporte.</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="medida-tec">
+          <legend>Medida do gráfico de tecnologia</legend>
+          <button type="button" class="chip" data-medida="admissoes" aria-pressed="true">Admissões</button>
+          <button type="button" class="chip" data-medida="salario_mediano" aria-pressed="false">Salário de entrada</button>
+          <button type="button" class="chip" data-medida="saldo" aria-pressed="false">Saldo</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="tec-titulo" aria-live="polite"></p>
+      <ul class="barras largas" id="graf-tec" aria-describedby="tec-titulo"></ul>
+      <div class="legenda-media so-com-js" id="tec-legenda"></div>
+      <img class="reserva-img" src="graficos/tecnologia_dados.png" alt="Admissões nas ocupações de tecnologia e dados em Campinas" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="escolaridade" aria-labelledby="s4">
+    <div class="secao-cabeca">
+      <span class="num">04 · escolaridade</span>
+      <h2 id="s4">Estudar mais muda o salário de entrada?</h2>
+      <p class="resposta">Muda. Com superior completo, a entrada mediana é R$ 4.000; com médio completo, R$ 2.121. No mesmo setor e na mesma idade, a diferença estimada é de <strong>64,1%</strong>.</p>
+      <p class="apoio">Regressão linear do logaritmo do salário com 237.377 admissões, controlando setor e faixa de idade. Intervalo de 95%: 63,0% a 65,2%. Experiência e ocupação não entram no modelo, e as duas andam junto com o diploma.</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="visao-esc">
+          <legend>Visão do gráfico de escolaridade</legend>
+          <button type="button" class="chip" data-visao="salario" aria-pressed="true">Salário mediano</button>
+          <button type="button" class="chip" data-visao="regressao" aria-pressed="false">Mesmo setor e idade</button>
+          <button type="button" class="chip" data-visao="idade" aria-pressed="false">Por idade</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="esc-titulo" aria-live="polite"></p>
+      <ul class="barras largas" id="graf-esc" aria-describedby="esc-titulo"></ul>
+      <div class="legenda-media so-com-js" id="esc-legenda"></div>
+      <img class="reserva-img" src="graficos/escolaridade_salario.png" alt="Salário mediano de entrada por escolaridade e diferença estimada pela regressão" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="mensal" aria-labelledby="s5">
+    <div class="secao-cabeca">
+      <span class="num">05 · ritmo do ano</span>
+      <h2 id="s5">Em que meses o emprego cresce?</h2>
+      <p class="resposta">O melhor mês foi fev/26 (+2.952) e o pior, dez/25 (-6.181).</p>
+      <p class="apoio">Com só 12 meses não dá para separar sazonalidade de tendência; a comparação mostra o ritmo deste período. Na região, o maior saldo depois de Campinas foi o de Hortolândia (+1.629).</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="visao-mes">
+          <legend>Recorte do gráfico mensal</legend>
+          <button type="button" class="chip" data-visao="campinas" aria-pressed="true">Campinas</button>
+          <button type="button" class="chip" data-visao="rmc" aria-pressed="false">Região Metropolitana</button>
+          <button type="button" class="chip" data-visao="municipios" aria-pressed="false">Por município</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="mes-titulo" aria-live="polite"></p>
+      <div id="graf-mes"></div>
+      <div class="legenda-media so-com-js" id="mes-legenda"></div>
+      <img class="reserva-img" src="graficos/saldo_mensal.png" alt="Saldo de empregos formais em Campinas mês a mês" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="recomendacao" aria-labelledby="s6">
+    <div class="secao-cabeca">
+      <span class="num">06 · leitura prática</span>
+      <h2 id="s6">Para os dois lados da vaga</h2>
+      <p class="apoio">Leitura dos números deste período, para dois lados da mesma vaga. São dados históricos e servem para orientar a busca, sem garantia de vaga.</p>
+    </div>
+    <div>
+      <ul class="recomendo">
+        <li>
+          <h3>Para quem procura emprego</h3>
+          <ol>
+            <li>Volume de portas abertas está em Atividades Administrativas e Serviços Complementares (+3.524 de saldo). É onde a chance de ser chamado é maior.</li>
+            <li>Para entrar ganhando acima de R$ 2.164, mire nas ocupações que crescem e pagam acima da mediana: Vigilante (R$ 2.272) e Analista de desenvolvimento de sistemas (R$ 7.458) lideram uma lista de 32.</li>
+            <li>Terminar o superior pesa: 64,1% a mais na entrada, comparando gente do mesmo setor e idade.</li>
+            <li>Em tecnologia e dados a entrada mediana é R$ 5.000, e com superior completo a diferença para outras ocupações é de R$ 3.217. São 5.599 admissões em 12 meses: vale combinar a busca com setores de volume.</li>
+          </ol>
+        </li>
+        <li>
+          <h3>Para quem contrata</h3>
+          <ol>
+            <li>Indústria: saldo de +30, giro de 99,8 desligamentos por 100 admissões e 36,5% de saídas a pedido.</li>
+            <li>Saúde: saldo de +581, giro de 96,3 e 52,3% de saídas a pedido.</li>
+            <li>Logística (transporte e armazenagem): saldo de +878, giro de 94,0 e 41,1% de saídas a pedido.</li>
+            <li>Energia (eletricidade e gás): 453 admissões e saldo de -66, com entrada mediana de R$ 4.560.</li>
+            <li>Onde a saída a pedido é alta, reter custa menos que repor: revisar salário de entrada contra a mediana da ocupação nesta tabela é um primeiro passo barato.</li>
+          </ol>
+        </li>
+      </ul>
+      <p class="aviso">Saldo, giro e saídas a pedido vêm da tabela de setores (resultados/02_setores.csv).</p>
+    </div>
+  </section>
+
+  <section class="secao" id="como-foi-feito" aria-labelledby="s7">
+    <div class="secao-cabeca">
+      <span class="num">07 · método</span>
+      <h2 id="s7">De onde vêm os números</h2>
+      <p class="apoio">Cada valor desta página vem de um arquivo em resultados/, que o analise.py gera a partir das consultas da pasta sql/.</p>
+    </div>
+    <div>
+      <dl class="feito">
+        <div><dt>Fonte</dt><dd>Microdados do <a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/microdados-rais-e-caged">Novo CAGED</a> (Ministério do Trabalho e Emprego, PDET), arquivos de movimentação, fora do prazo e exclusões.</dd></div>
+        <div><dt>Licença</dt><dd>A página do PDET não nomeia licença para os microdados. Vale o <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm">Decreto 8.777/2016</a>: dados do Poder Executivo federal são de livre utilização, citando a fonte.</dd></div>
+        <div><dt>Período</dt><dd>12 competências, de nov/25 a out/26. Só Campinas (código 350950) e os outros 19 municípios da Região Metropolitana foram guardados num banco SQLite.</dd></div>
+        <div><dt>Saldo</dt><dd>Admissões menos desligamentos, já somando as declarações fora do prazo e tirando as exclusões publicadas até out/2026. Declarações que chegarem depois não entram.</dd></div>
+        <div><dt>Salário</dt><dd>Mediana do salário declarado na admissão, só em jornada de 30 horas ou mais e sem trabalho intermitente ou parcial. Valores em reais da época, sem correção pela inflação.</dd></div>
+        <div><dt>Intervalo e teste</dt><dd>Bootstrap da diferença de medianas: cada grupo é reamostrado com reposição 2.000 vezes (semente 1412) e o intervalo pega os percentis 2,5 e 97,5. Mann-Whitney com correção de empates, escrito no próprio script.</dd></div>
+        <div><dt>Cuidados</dt><dd>Só emprego com carteira assinada: informal e autônomo não aparecem. Saldo mede só o fluxo do período (quem entrou menos quem saiu). As comparações medem diferença entre grupos, sem provar o motivo dela. Nenhum dado pessoal: os microdados já vêm sem identificação e aqui só ficam totais.</dd></div>
+      </dl>
+      <div class="acoes">
+        <a class="botao botao-principal" href="https://github.com/CarvalhoO3/emprego-formal-campinas">Ver o código no GitHub</a>
+        <a class="botao" href="https://carvalhoo3.github.io/">Voltar ao portfólio</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <p>Fonte: Novo CAGED, Ministério do Trabalho e Emprego (PDET), uso livre pelo Decreto 8.777/2016. Análise de dados históricos.</p>
+    <p>Luan Carvalho · SQL (SQLite, CTE e funções de janela) · Python (pandas, NumPy, matplotlib)</p>
+  </footer>
+</main>
+
+<div class="dica" id="dica" aria-hidden="true"></div>
+
+<script id="dados" type="application/json">{"mediana": 2163.67, "mensal": [{"mes": "202511", "admissoes": 19129, "desligamentos": 18484, "saldo": 645, "saldo_acumulado": 645, "saldo_rmc": -929}, {"mes": "202512", "admissoes": 14669, "desligamentos": 20850, "saldo": -6181, "saldo_acumulado": -5536, "saldo_rmc": -21612}, {"mes": "202601", "admissoes": 21864, "desligamentos": 21421, "saldo": 443, "saldo_acumulado": -5093, "saldo_rmc": 2851}, {"mes": "202602", "admissoes": 23701, "desligamentos": 20749, "saldo": 2952, "saldo_acumulado": -2141, "saldo_rmc": 10210}, {"mes": "202603", "admissoes": 24758, "desligamentos": 22308, "saldo": 2450, "saldo_acumulado": 309, "saldo_rmc": 7078}, {"mes": "202604", "admissoes": 22407, "desligamentos": 21985, "saldo": 422, "saldo_acumulado": 731, "saldo_rmc": 3295}, {"mes": "202605", "admissoes": 22299, "desligamentos": 20965, "saldo": 1334, "saldo_acumulado": 2065, "saldo_rmc": 244}, {"mes": "202606", "admissoes": 21878, "desligamentos": 20988, "saldo": 890, "saldo_acumulado": 2955, "saldo_rmc": 685}, {"mes": "202607", "admissoes": 21377, "desligamentos": 20930, "saldo": 447, "saldo_acumulado": 3402, "saldo_rmc": -173}, {"mes": "202608", "admissoes": 21773, "desligamentos": 20407, "saldo": 1366, "saldo_acumulado": 4768, "saldo_rmc": 3999}, {"mes": "202609", "admissoes": 21816, "desligamentos": 20652, "saldo": 1164, "saldo_acumulado": 5932, "saldo_rmc": 3961}, {"mes": "202610", "admissoes": 20527, "desligamentos": 20765, "saldo": -238, "saldo_acumulado": 5694, "saldo_rmc": 581}], "setores": [{"secao": "N", "setor": "Atividades Administrativas e Serviços Complementares", "admissoes": 73981, "desligamentos": 70457, "saldo": 3524, "pct_admissoes": 28.9, "giro": 95.2, "pct_desl_a_pedido": 38.7, "salario_mediano": 2063.98}, {"secao": "M", "setor": "Atividades Profissionais, Científicas e Técnicas", "admissoes": 11458, "desligamentos": 9865, "saldo": 1593, "pct_admissoes": 4.5, "giro": 86.1, "pct_desl_a_pedido": 44.6, "salario_mediano": 2488.63}, {"secao": "P", "setor": "Educação", "admissoes": 12125, "desligamentos": 11174, "saldo": 951, "pct_admissoes": 4.7, "giro": 92.2, "pct_desl_a_pedido": 38.9, "salario_mediano": 2090.0}, {"secao": "H", "setor": "Transporte, Armazenagem e Correio", "admissoes": 14516, "desligamentos": 13638, "saldo": 878, "pct_admissoes": 5.7, "giro": 94.0, "pct_desl_a_pedido": 41.1, "salario_mediano": 2225.35}, {"secao": "I", "setor": "Alojamento e Alimentação", "admissoes": 21761, "desligamentos": 21002, "saldo": 759, "pct_admissoes": 8.5, "giro": 96.5, "pct_desl_a_pedido": 49.1, "salario_mediano": 2021.0}, {"secao": "Q", "setor": "Saúde Humana e Serviços Sociais", "admissoes": 15691, "desligamentos": 15110, "saldo": 581, "pct_admissoes": 6.1, "giro": 96.3, "pct_desl_a_pedido": 52.3, "salario_mediano": 2234.0}, {"secao": "J", "setor": "Informação e Comunicação", "admissoes": 6588, "desligamentos": 6454, "saldo": 134, "pct_admissoes": 2.6, "giro": 98.0, "pct_desl_a_pedido": 46.7, "salario_mediano": 3467.9}, {"secao": "R", "setor": "Artes, Cultura, Esporte e Recreação", "admissoes": 2065, "desligamentos": 1986, "saldo": 79, "pct_admissoes": 0.8, "giro": 96.2, "pct_desl_a_pedido": 50.2, "salario_mediano": 1908.0}, {"secao": "L", "setor": "Atividades Imobiliárias", "admissoes": 619, "desligamentos": 556, "saldo": 63, "pct_admissoes": 0.2, "giro": 89.8, "pct_desl_a_pedido": 40.3, "salario_mediano": 2271.74}, {"secao": "C", "setor": "Indústrias de Transformação", "admissoes": 13181, "desligamentos": 13151, "saldo": 30, "pct_admissoes": 5.1, "giro": 99.8, "pct_desl_a_pedido": 36.5, "salario_mediano": 2470.3}, {"secao": "E", "setor": "Água, Esgoto, Atividades de Gestão de Resíduos e Descontaminação", "admissoes": 401, "desligamentos": 372, "saldo": 29, "pct_admissoes": 0.2, "giro": 92.8, "pct_desl_a_pedido": 28.0, "salario_mediano": 2208.35}, {"secao": "A", "setor": "Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura", "admissoes": 772, "desligamentos": 765, "saldo": 7, "pct_admissoes": 0.3, "giro": 99.1, "pct_desl_a_pedido": 33.5, "salario_mediano": 1961.08}, {"secao": "S", "setor": "Outras Atividades de Serviços", "admissoes": 2853, "desligamentos": 2909, "saldo": -56, "pct_admissoes": 1.1, "giro": 102.0, "pct_desl_a_pedido": 38.1, "salario_mediano": 2147.72}, {"secao": "D", "setor": "Eletricidade e Gás", "admissoes": 453, "desligamentos": 519, "saldo": -66, "pct_admissoes": 0.2, "giro": 114.6, "pct_desl_a_pedido": 48.6, "salario_mediano": 4559.5}, {"secao": "K", "setor": "Atividades Financeiras, de Seguros e Serviços Relacionados", "admissoes": 2564, "desligamentos": 2772, "saldo": -208, "pct_admissoes": 1.0, "giro": 108.1, "pct_desl_a_pedido": 42.8, "salario_mediano": 3081.95}, {"secao": "G", "setor": "Comércio, Reparação de Veículos Automotores e Motocicletas", "admissoes": 56250, "desligamentos": 57023, "saldo": -773, "pct_admissoes": 22.0, "giro": 101.4, "pct_desl_a_pedido": 45.9, "salario_mediano": 2113.0}, {"secao": "F", "setor": "Construção", "admissoes": 20788, "desligamentos": 22568, "saldo": -1780, "pct_admissoes": 8.1, "giro": 108.6, "pct_desl_a_pedido": 28.9, "salario_mediano": 2664.2}], "ocupacoes": [{"cbo": 514320, "ocupacao": "Faxineiro", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 21930, "desligamentos": 19517, "saldo": 2413, "salario_mediano": 1837.4, "idade_mediana": 41.0, "pct_superior": 0.7}, {"cbo": 517330, "ocupacao": "Vigilante", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 4317, "desligamentos": 2768, "saldo": 1549, "salario_mediano": 2271.74, "idade_mediana": 41.0, "pct_superior": 4.1}, {"cbo": 331110, "ocupacao": "Auxiliar de desenvolvimento infantil", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 4033, "desligamentos": 2920, "saldo": 1113, "salario_mediano": 2000.0, "idade_mediana": 32.0, "pct_superior": 13.1}, {"cbo": 513505, "ocupacao": "Auxiliar nos serviços de alimentação", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 6230, "desligamentos": 5605, "saldo": 625, "salario_mediano": 2021.0, "idade_mediana": 33.0, "pct_superior": 1.3}, {"cbo": 414140, "ocupacao": "Auxiliar de logistica", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 5547, "desligamentos": 5050, "saldo": 497, "salario_mediano": 2100.0, "idade_mediana": 26.0, "pct_superior": 3.7}, {"cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 8047, "desligamentos": 7632, "saldo": 415, "salario_mediano": 2000.0, "idade_mediana": 20.0, "pct_superior": 7.9}, {"cbo": 422105, "ocupacao": "Recepcionista, em geral", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 4289, "desligamentos": 3876, "saldo": 413, "salario_mediano": 1954.92, "idade_mediana": 26.0, "pct_superior": 6.5}, {"cbo": 212405, "ocupacao": "Analista de desenvolvimento de sistemas", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 2518, "desligamentos": 2131, "saldo": 387, "salario_mediano": 7458.13, "idade_mediana": 30.0, "pct_superior": 72.6}, {"cbo": 521140, "ocupacao": "Atendente de lojas e mercados", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 7996, "desligamentos": 7643, "saldo": 353, "salario_mediano": 2102.0, "idade_mediana": 25.0, "pct_superior": 2.2}, {"cbo": 517410, "ocupacao": "Porteiro de edificios", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 4315, "desligamentos": 3967, "saldo": 348, "salario_mediano": 2031.57, "idade_mediana": 35.0, "pct_superior": 1.3}, {"cbo": 513435, "ocupacao": "Atendente de lanchonete", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 5725, "desligamentos": 5409, "saldo": 316, "salario_mediano": 2021.0, "idade_mediana": 23.0, "pct_superior": 1.3}, {"cbo": 422315, "ocupacao": "Operador de telemarketing receptivo", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 1182, "desligamentos": 880, "saldo": 302, "salario_mediano": 1625.28, "idade_mediana": 24.0, "pct_superior": 5.2}, {"cbo": 721215, "ocupacao": "Operador de maquinas-ferramenta convencionais", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 891, "desligamentos": 610, "saldo": 281, "salario_mediano": 2534.7, "idade_mediana": 31.0, "pct_superior": 4.5}, {"cbo": 421125, "ocupacao": "Operador de caixa", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 5638, "desligamentos": 5366, "saldo": 272, "salario_mediano": 2102.0, "idade_mediana": 29.0, "pct_superior": 3.6}, {"cbo": 342535, "ocupacao": "Operador de atendimento aeroviario", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 648, "desligamentos": 433, "saldo": 215, "salario_mediano": 2121.01, "idade_mediana": 37.0, "pct_superior": 6.5}, {"cbo": 414125, "ocupacao": "Estoquista", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 1713, "desligamentos": 1505, "saldo": 208, "salario_mediano": 2102.0, "idade_mediana": 25.0, "pct_superior": 3.7}, {"cbo": 516210, "ocupacao": "Cuidador de idosos", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1156, "desligamentos": 952, "saldo": 204, "salario_mediano": 1875.0, "idade_mediana": 35.0, "pct_superior": 4.2}, {"cbo": 521125, "ocupacao": "Repositor de mercadorias", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 4144, "desligamentos": 3940, "saldo": 204, "salario_mediano": 2102.0, "idade_mediana": 25.0, "pct_superior": 2.2}, {"cbo": 521130, "ocupacao": "Atendente de farmacia - balconista", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1163, "desligamentos": 979, "saldo": 184, "salario_mediano": 1963.0, "idade_mediana": 25.0, "pct_superior": 4.7}, {"cbo": 724205, "ocupacao": "Montador de estruturas metalicas", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 1304, "desligamentos": 1123, "saldo": 181, "salario_mediano": 2642.0, "idade_mediana": 29.0, "pct_superior": 0.2}, {"cbo": 317110, "ocupacao": "Programador de sistemas de informacao", "grande_grupo": 3.0, "tec_dados": 1.0, "admissoes": 522, "desligamentos": 355, "saldo": 167, "salario_mediano": 4500.0, "idade_mediana": 26.0, "pct_superior": 37.7}, {"cbo": 411010, "ocupacao": "Assistente administrativo", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 6995, "desligamentos": 6839, "saldo": 156, "salario_mediano": 2482.27, "idade_mediana": 26.0, "pct_superior": 21.5}, {"cbo": 351430, "ocupacao": "Auxiliar de servicos juridicos", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 307, "desligamentos": 162, "saldo": 145, "salario_mediano": 2100.0, "idade_mediana": 25.0, "pct_superior": 54.1}, {"cbo": 515325, "ocupacao": "Socioeducador", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 224, "desligamentos": 89, "saldo": 135, "salario_mediano": 1900.0, "idade_mediana": 36.0, "pct_superior": 15.2}, {"cbo": 783225, "ocupacao": "Ajudante de motorista", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 1936, "desligamentos": 1808, "saldo": 128, "salario_mediano": 1965.37, "idade_mediana": 29.0, "pct_superior": 0.7}, {"cbo": 212420, "ocupacao": "Analista de suporte computacional", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 641, "desligamentos": 515, "saldo": 126, "salario_mediano": 3527.29, "idade_mediana": 29.0, "pct_superior": 51.8}, {"cbo": 731205, "ocupacao": "Montador de equipamentos eletronicos (estacao de radio, tv e equipamentos de radar)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 396, "desligamentos": 271, "saldo": 125, "salario_mediano": 1631.0, "idade_mediana": 28.0, "pct_superior": 1.8}, {"cbo": 513415, "ocupacao": "Cumim", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 485, "desligamentos": 363, "saldo": 122, "salario_mediano": 2021.0, "idade_mediana": 23.0, "pct_superior": 1.9}, {"cbo": 513425, "ocupacao": "Copeiro", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 893, "desligamentos": 783, "saldo": 110, "salario_mediano": 1940.0, "idade_mediana": 37.0, "pct_superior": 1.8}, {"cbo": 517415, "ocupacao": "Porteiro de locais de diversao", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 693, "desligamentos": 587, "saldo": 106, "salario_mediano": 2031.57, "idade_mediana": 35.0, "pct_superior": 1.0}, {"cbo": 334110, "ocupacao": "Inspetor de alunos de escola publica", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 230, "desligamentos": 134, "saldo": 96, "salario_mediano": 2138.0, "idade_mediana": 33.0, "pct_superior": 19.6}, {"cbo": 411045, "ocupacao": "Auxiliar de servicos de importacao e exportacao", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 207, "desligamentos": 111, "saldo": 96, "salario_mediano": 2120.0, "idade_mediana": 22.0, "pct_superior": 18.8}, {"cbo": 811715, "ocupacao": "Confeccionador de pneumaticos", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 287, "desligamentos": 192, "saldo": 95, "salario_mediano": 2480.3, "idade_mediana": 28.0, "pct_superior": 3.8}, {"cbo": 862305, "ocupacao": "Operador de estacao de tratamento de agua e efluentes", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 231, "desligamentos": 136, "saldo": 95, "salario_mediano": 2407.5, "idade_mediana": 35.0, "pct_superior": 2.6}, {"cbo": 231110, "ocupacao": "Professor de nivel superior na educacao infantil (zero a tres anos)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 552, "desligamentos": 459, "saldo": 93, "salario_mediano": 3193.8, "idade_mediana": 37.0, "pct_superior": 91.5}, {"cbo": 322205, "ocupacao": "Tecnico de enfermagem", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 2647, "desligamentos": 2556, "saldo": 91, "salario_mediano": 3070.24, "idade_mediana": 34.0, "pct_superior": 7.6}, {"cbo": 782405, "ocupacao": "Motorista de onibus rodoviario", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 653, "desligamentos": 565, "saldo": 88, "salario_mediano": 3500.2, "idade_mediana": 46.0, "pct_superior": 1.5}, {"cbo": 422110, "ocupacao": "Recepcionista de consultorio medico ou dentario", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 1001, "desligamentos": 915, "saldo": 86, "salario_mediano": 1930.45, "idade_mediana": 25.0, "pct_superior": 7.7}, {"cbo": 354150, "ocupacao": "Propagandista de produtos famaceuticos", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 327, "desligamentos": 245, "saldo": 82, "salario_mediano": 5424.62, "idade_mediana": 37.0, "pct_superior": 88.1}, {"cbo": 521115, "ocupacao": "Promotor de vendas", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1947, "desligamentos": 1865, "saldo": 82, "salario_mediano": 2000.0, "idade_mediana": 34.0, "pct_superior": 11.9}, {"cbo": 773110, "ocupacao": "Operador de serras no desdobramento de madeira", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 180, "desligamentos": 99, "saldo": 81, "salario_mediano": 2701.0, "idade_mediana": 29.0, "pct_superior": 3.3}, {"cbo": 951315, "ocupacao": "Monitor de sistemas eletronicos de seguranca interno", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 393, "desligamentos": 313, "saldo": 80, "salario_mediano": 2162.0, "idade_mediana": 32.0, "pct_superior": 4.8}, {"cbo": 223405, "ocupacao": "Farmaceutico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 570, "desligamentos": 492, "saldo": 78, "salario_mediano": 4722.0, "idade_mediana": 35.0, "pct_superior": 90.4}, {"cbo": 342550, "ocupacao": "Agente de protecao de aviacao civil", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 321, "desligamentos": 243, "saldo": 78, "salario_mediano": 2106.03, "idade_mediana": 28.0, "pct_superior": 4.4}, {"cbo": 725010, "ocupacao": "Ajustador mecanico", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 214, "desligamentos": 137, "saldo": 77, "salario_mediano": 1676.4, "idade_mediana": 19.0, "pct_superior": 0.5}, {"cbo": 241005, "ocupacao": "Advogado", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 379, "desligamentos": 304, "saldo": 75, "salario_mediano": 4750.0, "idade_mediana": 28.0, "pct_superior": 92.3}, {"cbo": 514110, "ocupacao": "Garagista", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1003, "desligamentos": 929, "saldo": 74, "salario_mediano": 2107.83, "idade_mediana": 34.0, "pct_superior": 2.3}, {"cbo": 783215, "ocupacao": "Carregador (veiculos de transportes terrestres)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 466, "desligamentos": 393, "saldo": 73, "salario_mediano": 2128.81, "idade_mediana": 29.0, "pct_superior": 0.4}, {"cbo": 521135, "ocupacao": "Frentista", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1256, "desligamentos": 1184, "saldo": 72, "salario_mediano": 1870.0, "idade_mediana": 33.0, "pct_superior": 0.9}, {"cbo": 252715, "ocupacao": "Analista de logistica", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 270, "desligamentos": 201, "saldo": 69, "salario_mediano": 4000.0, "idade_mediana": 30.0, "pct_superior": 54.8}, {"cbo": 391115, "ocupacao": "Controlador de entrada e saida", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 458, "desligamentos": 390, "saldo": 68, "salario_mediano": 2031.57, "idade_mediana": 34.5, "pct_superior": 1.5}, {"cbo": 519925, "ocupacao": "Guardador de veiculos", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 512, "desligamentos": 444, "saldo": 68, "salario_mediano": 2107.83, "idade_mediana": 35.0, "pct_superior": 5.1}, {"cbo": 782310, "ocupacao": "Motorista de furgao ou veiculo similar", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 848, "desligamentos": 781, "saldo": 67, "salario_mediano": 2500.0, "idade_mediana": 41.0, "pct_superior": 1.5}, {"cbo": 414105, "ocupacao": "Almoxarife", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 2425, "desligamentos": 2359, "saldo": 66, "salario_mediano": 2292.92, "idade_mediana": 26.0, "pct_superior": 5.1}, {"cbo": 314310, "ocupacao": "Tecnico mecanico (aeronaves)", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 173, "desligamentos": 108, "saldo": 65, "salario_mediano": 2772.98, "idade_mediana": 32.0, "pct_superior": 15.6}, {"cbo": 519935, "ocupacao": "Lavador de veiculos", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 620, "desligamentos": 558, "saldo": 62, "salario_mediano": 1898.4, "idade_mediana": 26.0, "pct_superior": 0.8}, {"cbo": 422310, "ocupacao": "Operador de telemarketing ativo e receptivo", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 2533, "desligamentos": 2472, "saldo": 61, "salario_mediano": 1625.28, "idade_mediana": 26.0, "pct_superior": 2.9}, {"cbo": 514325, "ocupacao": "Trabalhador da manutenção de edificações", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1451, "desligamentos": 1390, "saldo": 61, "salario_mediano": 2268.31, "idade_mediana": 37.0, "pct_superior": 2.5}, {"cbo": 515215, "ocupacao": "Auxiliar de laboratorio de analises clinicas", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 272, "desligamentos": 211, "saldo": 61, "salario_mediano": 2178.11, "idade_mediana": 28.0, "pct_superior": 35.3}, {"cbo": 622010, "ocupacao": "Jardineiro", "grande_grupo": 6.0, "tec_dados": 0.0, "admissoes": 926, "desligamentos": 866, "saldo": 60, "salario_mediano": 1850.0, "idade_mediana": 36.0, "pct_superior": 0.4}, {"cbo": 342120, "ocupacao": "Afretador", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 152, "desligamentos": 96, "saldo": 56, "salario_mediano": 2155.32, "idade_mediana": 26.0, "pct_superior": 8.6}, {"cbo": 395105, "ocupacao": "Tecnico de apoio em pesquisa e desenvolvimento (exceto agropecuario e florestal)", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 191, "desligamentos": 136, "saldo": 55, "salario_mediano": 5263.0, "idade_mediana": 27.0, "pct_superior": 68.6}, {"cbo": 514310, "ocupacao": "Auxiliar de manutenção predial", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 908, "desligamentos": 853, "saldo": 55, "salario_mediano": 2205.72, "idade_mediana": 33.0, "pct_superior": 4.4}, {"cbo": 212320, "ocupacao": "Administrador em segurança da informação", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 148, "desligamentos": 94, "saldo": 54, "salario_mediano": 6629.52, "idade_mediana": 29.0, "pct_superior": 78.4}, {"cbo": 352205, "ocupacao": "Agente de defesa ambiental", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 140, "desligamentos": 87, "saldo": 53, "salario_mediano": 1895.0, "idade_mediana": 32.0, "pct_superior": 30.0}, {"cbo": 334105, "ocupacao": "Inspetor de alunos de escola privada", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 255, "desligamentos": 203, "saldo": 52, "salario_mediano": 2090.0, "idade_mediana": 29.0, "pct_superior": 19.2}, {"cbo": 342540, "ocupacao": "Supervisor da administracao de aeroportos", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 84, "desligamentos": 32, "saldo": 52, "salario_mediano": 2652.45, "idade_mediana": 32.0, "pct_superior": 3.6}, {"cbo": 414110, "ocupacao": "Armazenista", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 1301, "desligamentos": 1249, "saldo": 52, "salario_mediano": 2142.36, "idade_mediana": 27.0, "pct_superior": 3.0}, {"cbo": 223505, "ocupacao": "Enfermeiro", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 1008, "desligamentos": 957, "saldo": 51, "salario_mediano": 4915.33, "idade_mediana": 35.0, "pct_superior": 93.2}, {"cbo": 212310, "ocupacao": "Administrador de redes", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 113, "desligamentos": 65, "saldo": 48, "salario_mediano": 4097.5, "idade_mediana": 34.0, "pct_superior": 58.4}, {"cbo": 715535, "ocupacao": "Carpinteiro de formas para concreto", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 170, "desligamentos": 122, "saldo": 48, "salario_mediano": 2567.0, "idade_mediana": 28.0, "pct_superior": 0.0}, {"cbo": 724110, "ocupacao": "Encanador", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 584, "desligamentos": 536, "saldo": 48, "salario_mediano": 2801.98, "idade_mediana": 38.0, "pct_superior": 0.7}, {"cbo": 784105, "ocupacao": "Embalador, a mao", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 932, "desligamentos": 884, "saldo": 48, "salario_mediano": 1805.43, "idade_mediana": 25.0, "pct_superior": 1.2}, {"cbo": 421105, "ocupacao": "Atendente comercial (agencia postal)", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 211, "desligamentos": 164, "saldo": 47, "salario_mediano": 1805.43, "idade_mediana": 23.0, "pct_superior": 5.2}, {"cbo": 992225, "ocupacao": "Auxiliar geral de conservacao de vias permanentes (exceto trilhos)", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 211, "desligamentos": 164, "saldo": 47, "salario_mediano": 1806.0, "idade_mediana": 38.0, "pct_superior": 0.9}, {"cbo": 354125, "ocupacao": "Assistente de vendas", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 2218, "desligamentos": 2172, "saldo": 46, "salario_mediano": 2102.0, "idade_mediana": 26.0, "pct_superior": 11.7}, {"cbo": 413110, "ocupacao": "Auxiliar de contabilidade", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 887, "desligamentos": 843, "saldo": 44, "salario_mediano": 2627.78, "idade_mediana": 28.0, "pct_superior": 30.2}, {"cbo": 514215, "ocupacao": "Varredor de rua", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 127, "desligamentos": 83, "saldo": 44, "salario_mediano": 2025.0, "idade_mediana": 40.0, "pct_superior": 0.0}, {"cbo": 813125, "ocupacao": "Operador de producao (quimica, petroquimica e afins)", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 497, "desligamentos": 454, "saldo": 43, "salario_mediano": 2504.24, "idade_mediana": 31.0, "pct_superior": 3.8}, {"cbo": 513430, "ocupacao": "Copeiro de hospital", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 306, "desligamentos": 264, "saldo": 42, "salario_mediano": 1940.0, "idade_mediana": 42.0, "pct_superior": 0.7}, {"cbo": 514120, "ocupacao": "Zelador de edificio", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 470, "desligamentos": 430, "saldo": 40, "salario_mediano": 2270.81, "idade_mediana": 44.0, "pct_superior": 1.3}, {"cbo": 391125, "ocupacao": "Tecnico de planejamento de producao", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 236, "desligamentos": 199, "saldo": 37, "salario_mediano": 2701.0, "idade_mediana": 28.5, "pct_superior": 21.6}, {"cbo": 342110, "ocupacao": "Operador de transporte multimodal", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 117, "desligamentos": 81, "saldo": 36, "salario_mediano": 2100.0, "idade_mediana": 25.0, "pct_superior": 6.8}, {"cbo": 780105, "ocupacao": "Supervisor de embalagem e etiquetagem", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 165, "desligamentos": 129, "saldo": 36, "salario_mediano": 2479.4, "idade_mediana": 31.0, "pct_superior": 2.4}, {"cbo": 223710, "ocupacao": "Nutricionista", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 226, "desligamentos": 191, "saldo": 35, "salario_mediano": 4500.0, "idade_mediana": 33.0, "pct_superior": 85.4}, {"cbo": 142335, "ocupacao": "Analista de pesquisa de mercado (a)", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 548, "desligamentos": 515, "saldo": 33, "salario_mediano": 4500.0, "idade_mediana": 28.0, "pct_superior": 68.1}, {"cbo": 203210, "ocupacao": "Pesquisador de engenharia e tecnologia (outras areas da engenharia)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 91, "desligamentos": 58, "saldo": 33, "salario_mediano": 11458.0, "idade_mediana": 35.0, "pct_superior": 95.6}, {"cbo": 524215, "ocupacao": "Vendedor permissionario", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 62, "desligamentos": 29, "saldo": 33, "salario_mediano": 2206.0, "idade_mediana": 42.0, "pct_superior": 33.9}, {"cbo": 212305, "ocupacao": "Administrador de banco de dados", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 151, "desligamentos": 119, "saldo": 32, "salario_mediano": 8500.0, "idade_mediana": 32.0, "pct_superior": 78.8}, {"cbo": 231210, "ocupacao": "Professor de nivel superior do ensino fundamental (primeira a quarta serie)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 209, "desligamentos": 177, "saldo": 32, "salario_mediano": 4396.95, "idade_mediana": 38.0, "pct_superior": 92.8}, {"cbo": 324205, "ocupacao": "Tecnico em patologia clinica", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 351, "desligamentos": 320, "saldo": 31, "salario_mediano": 2316.01, "idade_mediana": 26.0, "pct_superior": 47.3}, {"cbo": 782320, "ocupacao": "Condutor de ambulancia", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 97, "desligamentos": 67, "saldo": 30, "salario_mediano": 2120.52, "idade_mediana": 41.0, "pct_superior": 3.1}, {"cbo": 715615, "ocupacao": "Eletricista de instalacoes", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 746, "desligamentos": 717, "saldo": 29, "salario_mediano": 2664.75, "idade_mediana": 35.0, "pct_superior": 4.2}, {"cbo": 519305, "ocupacao": "Auxiliar de veterinario", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 105, "desligamentos": 77, "saldo": 28, "salario_mediano": 2102.0, "idade_mediana": 23.0, "pct_superior": 14.3}, {"cbo": 862155, "ocupacao": "Operador de utilidade (producao e distribuicao de vapor, gas, oleo, combustivel, energia, oxigenio)", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 203, "desligamentos": 176, "saldo": 27, "salario_mediano": 2132.0, "idade_mediana": 29.0, "pct_superior": 2.0}, {"cbo": 311105, "ocupacao": "Tecnico quimico", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 216, "desligamentos": 190, "saldo": 26, "salario_mediano": 2972.51, "idade_mediana": 26.0, "pct_superior": 48.1}, {"cbo": 411025, "ocupacao": "Auxiliar de cartorio", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 123, "desligamentos": 97, "saldo": 26, "salario_mediano": 2000.0, "idade_mediana": 25.0, "pct_superior": 23.6}, {"cbo": 411030, "ocupacao": "Auxiliar de pessoal", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 357, "desligamentos": 331, "saldo": 26, "salario_mediano": 2500.0, "idade_mediana": 26.0, "pct_superior": 35.0}, {"cbo": 818110, "ocupacao": "Auxiliar de laboratorio de analises fisico-quimicas", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 94, "desligamentos": 68, "saldo": 26, "salario_mediano": 2267.54, "idade_mediana": 26.0, "pct_superior": 20.2}, {"cbo": 761005, "ocupacao": "Operador polivalente da industria textil", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 87, "desligamentos": 62, "saldo": 25, "salario_mediano": 2566.77, "idade_mediana": 30.0, "pct_superior": 1.1}, {"cbo": 142360, "ocupacao": "Ocupação 142360", "grande_grupo": null, "tec_dados": null, "admissoes": 91, "desligamentos": 67, "saldo": 24, "salario_mediano": 3300.0, "idade_mediana": 30.0, "pct_superior": 57.1}, {"cbo": 212415, "ocupacao": "Analista de sistemas de automacao", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 60, "desligamentos": 36, "saldo": 24, "salario_mediano": 4150.0, "idade_mediana": 27.0, "pct_superior": 46.7}, {"cbo": 300105, "ocupacao": "Tecnico em mecatronica - automacao da manufatura", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 70, "desligamentos": 46, "saldo": 24, "salario_mediano": 3500.0, "idade_mediana": 29.0, "pct_superior": 30.0}, {"cbo": 325210, "ocupacao": "Técnico em nutrição e dietética", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 138, "desligamentos": 114, "saldo": 24, "salario_mediano": 2968.42, "idade_mediana": 38.0, "pct_superior": 20.3}, {"cbo": 725105, "ocupacao": "Montador de maquinas, motores e acessorios (montagem em serie)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 811, "desligamentos": 787, "saldo": 24, "salario_mediano": 2054.33, "idade_mediana": 27.0, "pct_superior": 0.9}, {"cbo": 731110, "ocupacao": "Montador de equipamentos eletronicos (computadores e equipamentos auxiliares)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 51, "desligamentos": 30, "saldo": 21, "salario_mediano": 3000.0, "idade_mediana": 30.0, "pct_superior": 0.0}, {"cbo": 811805, "ocupacao": "Operador de maquina de produtos farmaceuticos", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 67, "desligamentos": 46, "saldo": 21, "salario_mediano": 3190.29, "idade_mediana": 31.0, "pct_superior": 4.5}, {"cbo": 142125, "ocupacao": "Analista de compliance", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 89, "desligamentos": 69, "saldo": 20, "salario_mediano": 4916.41, "idade_mediana": 26.0, "pct_superior": 76.4}, {"cbo": 325115, "ocupacao": "Técnico em farmácia", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 131, "desligamentos": 111, "saldo": 20, "salario_mediano": 2873.21, "idade_mediana": 30.0, "pct_superior": 3.8}, {"cbo": 391215, "ocupacao": "Operador de inspecao de qualidade", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 173, "desligamentos": 153, "saldo": 20, "salario_mediano": 2500.0, "idade_mediana": 29.0, "pct_superior": 19.7}, {"cbo": 763125, "ocupacao": "Ajudante de confecção", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 222, "desligamentos": 202, "saldo": 20, "salario_mediano": 1985.6, "idade_mediana": 28.0, "pct_superior": 0.9}, {"cbo": 142415, "ocupacao": "Gerente de almoxarifado", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 80, "desligamentos": 61, "saldo": 19, "salario_mediano": 3120.6, "idade_mediana": 30.0, "pct_superior": 5.0}, {"cbo": 322215, "ocupacao": "Tecnico de enfermagem do trabalho", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 51, "desligamentos": 32, "saldo": 19, "salario_mediano": 3539.5, "idade_mediana": 41.0, "pct_superior": 25.5}, {"cbo": 212430, "ocupacao": "Analista de testes de tecnologia da informação", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 144, "desligamentos": 126, "saldo": 18, "salario_mediano": 7000.0, "idade_mediana": 31.0, "pct_superior": 72.9}, {"cbo": 251215, "ocupacao": "Economista financeiro", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 199, "desligamentos": 181, "saldo": 18, "salario_mediano": 4550.0, "idade_mediana": 33.0, "pct_superior": 71.9}, {"cbo": 314410, "ocupacao": "Tecnico em manutencao de maquinas", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 146, "desligamentos": 128, "saldo": 18, "salario_mediano": 3517.81, "idade_mediana": 33.0, "pct_superior": 11.0}, {"cbo": 351315, "ocupacao": "Agente de recrutamento e selecao", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 79, "desligamentos": 61, "saldo": 18, "salario_mediano": 2200.0, "idade_mediana": 27.0, "pct_superior": 32.9}, {"cbo": 391210, "ocupacao": "Tecnico de garantia da qualidade", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 254, "desligamentos": 236, "saldo": 18, "salario_mediano": 4500.0, "idade_mediana": 31.0, "pct_superior": 57.9}, {"cbo": 722215, "ocupacao": "Operador de acabamento de pecas fundidas", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 127, "desligamentos": 109, "saldo": 18, "salario_mediano": 2402.08, "idade_mediana": 33.0, "pct_superior": 2.4}, {"cbo": 784120, "ocupacao": "Operador de maquina de envasar liquidos", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 114, "desligamentos": 96, "saldo": 18, "salario_mediano": 2107.6, "idade_mediana": 30.0, "pct_superior": 0.9}, {"cbo": 251225, "ocupacao": "Economista do setor publico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 95, "desligamentos": 78, "saldo": 17, "salario_mediano": 4000.0, "idade_mediana": 36.0, "pct_superior": 51.6}, {"cbo": 511210, "ocupacao": "Despachante de transportes coletivos (exceto trem)", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 68, "desligamentos": 51, "saldo": 17, "salario_mediano": 1650.0, "idade_mediana": 28.0, "pct_superior": 0.0}, {"cbo": 715525, "ocupacao": "Carpinteiro de obras", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 391, "desligamentos": 374, "saldo": 17, "salario_mediano": 2664.75, "idade_mediana": 37.0, "pct_superior": 0.0}, {"cbo": 841468, "ocupacao": "Preparador de racoes", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 153, "desligamentos": 136, "saldo": 17, "salario_mediano": 2158.2, "idade_mediana": 26.0, "pct_superior": 0.7}, {"cbo": 954105, "ocupacao": "Eletromecanico de manutencao de elevadores", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 83, "desligamentos": 66, "saldo": 17, "salario_mediano": 3540.75, "idade_mediana": 34.0, "pct_superior": 7.2}, {"cbo": 224140, "ocupacao": "Profissional de educação física na saúde", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 75, "desligamentos": 59, "saldo": 16, "salario_mediano": 2992.2, "idade_mediana": 31.0, "pct_superior": 70.7}, {"cbo": 811770, "ocupacao": "Moldador de plastico por injecao", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 184, "desligamentos": 168, "saldo": 16, "salario_mediano": 2406.8, "idade_mediana": 32.0, "pct_superior": 2.2}, {"cbo": 313220, "ocupacao": "Tecnico em manutencao de equipamentos de informatica", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 135, "desligamentos": 120, "saldo": 15, "salario_mediano": 2459.57, "idade_mediana": 26.0, "pct_superior": 27.4}, {"cbo": 317210, "ocupacao": "Tecnico de apoio ao usuario de informatica (helpdesk)", "grande_grupo": 3.0, "tec_dados": 1.0, "admissoes": 485, "desligamentos": 470, "saldo": 15, "salario_mediano": 2500.0, "idade_mediana": 25.0, "pct_superior": 36.1}, {"cbo": 413205, "ocupacao": "Atendente de agencia", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 68, "desligamentos": 53, "saldo": 15, "salario_mediano": 2594.12, "idade_mediana": 30.0, "pct_superior": 38.2}, {"cbo": 422205, "ocupacao": "Telefonista", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 90, "desligamentos": 75, "saldo": 15, "salario_mediano": 2028.5, "idade_mediana": 32.0, "pct_superior": 16.7}, {"cbo": 514230, "ocupacao": "Coletor de resíduos sólidos de serviços de saúde", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 56, "desligamentos": 41, "saldo": 15, "salario_mediano": 1837.4, "idade_mediana": 44.5, "pct_superior": 1.8}, {"cbo": 818105, "ocupacao": "Assistente de laboratorio industrial", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 69, "desligamentos": 54, "saldo": 15, "salario_mediano": 2555.0, "idade_mediana": 28.0, "pct_superior": 20.3}, {"cbo": 515310, "ocupacao": "Agente de ação social", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 51, "desligamentos": 37, "saldo": 14, "salario_mediano": 3587.0, "idade_mediana": 33.0, "pct_superior": 33.3}, {"cbo": 721105, "ocupacao": "Ferramenteiro", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 57, "desligamentos": 43, "saldo": 14, "salario_mediano": 2650.3, "idade_mediana": 24.5, "pct_superior": 12.3}, {"cbo": 515225, "ocupacao": "Auxiliar de producao farmaceutica", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 55, "desligamentos": 42, "saldo": 13, "salario_mediano": 1985.51, "idade_mediana": 29.0, "pct_superior": 7.3}, {"cbo": 724220, "ocupacao": "Preparador de estruturas metalicas", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 159, "desligamentos": 146, "saldo": 13, "salario_mediano": 2167.0, "idade_mediana": 27.0, "pct_superior": 0.6}, {"cbo": 911120, "ocupacao": "Mecanico de manutencao de motores diesel (exceto de veiculos automotores)", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 52, "desligamentos": 39, "saldo": 13, "salario_mediano": 2385.2, "idade_mediana": 30.5, "pct_superior": 0.0}, {"cbo": 354140, "ocupacao": "Tecnico em atendimento e vendas", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 247, "desligamentos": 235, "saldo": 12, "salario_mediano": 2301.91, "idade_mediana": 29.0, "pct_superior": 30.4}, {"cbo": 515210, "ocupacao": "Auxiliar de farmacia de manipulacao", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 176, "desligamentos": 164, "saldo": 12, "salario_mediano": 2200.0, "idade_mediana": 22.5, "pct_superior": 3.4}, {"cbo": 784110, "ocupacao": "Embalador, a maquina", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 167, "desligamentos": 155, "saldo": 12, "salario_mediano": 2354.98, "idade_mediana": 27.0, "pct_superior": 0.6}, {"cbo": 821445, "ocupacao": "Preparador de sucata e aparas", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 230, "desligamentos": 218, "saldo": 12, "salario_mediano": 1805.43, "idade_mediana": 33.0, "pct_superior": 0.9}, {"cbo": 914425, "ocupacao": "Mecanico de veiculos automotores a diesel (exceto tratores)", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 187, "desligamentos": 175, "saldo": 12, "salario_mediano": 3500.0, "idade_mediana": 34.0, "pct_superior": 4.8}, {"cbo": 234616, "ocupacao": "Professor de lingua inglesa", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 99, "desligamentos": 88, "saldo": 11, "salario_mediano": 4800.0, "idade_mediana": 31.0, "pct_superior": 69.7}, {"cbo": 252210, "ocupacao": "Contador", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 752, "desligamentos": 741, "saldo": 11, "salario_mediano": 4728.0, "idade_mediana": 34.0, "pct_superior": 68.8}, {"cbo": 354135, "ocupacao": "Tecnico de vendas", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 437, "desligamentos": 426, "saldo": 11, "salario_mediano": 3150.0, "idade_mediana": 31.0, "pct_superior": 50.3}, {"cbo": 521120, "ocupacao": "Demonstrador de mercadorias", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 152, "desligamentos": 141, "saldo": 11, "salario_mediano": 2102.0, "idade_mediana": 25.0, "pct_superior": 0.7}, {"cbo": 223510, "ocupacao": "Enfermeiro auditor", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 60, "desligamentos": 50, "saldo": 10, "salario_mediano": 5558.7, "idade_mediana": 37.0, "pct_superior": 85.0}, {"cbo": 377110, "ocupacao": "Atleta profissional de futebol", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 86, "desligamentos": 76, "saldo": 10, "salario_mediano": 15000.0, "idade_mediana": 24.0, "pct_superior": 0.0}, {"cbo": 715230, "ocupacao": "Pedreiro de edificacoes", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 148, "desligamentos": 138, "saldo": 10, "salario_mediano": 2666.4, "idade_mediana": 39.0, "pct_superior": 0.0}, {"cbo": 724510, "ocupacao": "Operador de maquina de dobrar chapas", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 72, "desligamentos": 62, "saldo": 10, "salario_mediano": 2600.0, "idade_mediana": 31.0, "pct_superior": 1.4}, {"cbo": 354130, "ocupacao": "Promotor de vendas especializado", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 310, "desligamentos": 301, "saldo": 9, "salario_mediano": 2264.0, "idade_mediana": 33.0, "pct_superior": 26.5}, {"cbo": 421115, "ocupacao": "Bilheteiro no servico de diversoes", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 107, "desligamentos": 98, "saldo": 9, "salario_mediano": 1621.0, "idade_mediana": 20.0, "pct_superior": 1.9}, {"cbo": 725205, "ocupacao": "Montador de maquinas", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 106, "desligamentos": 97, "saldo": 9, "salario_mediano": 3151.05, "idade_mediana": 35.0, "pct_superior": 2.8}, {"cbo": 953115, "ocupacao": "Eletricista de instalacoes (veiculos automotores e maquinas operatrizes, exceto aeronaves e embarcacoes)", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 57, "desligamentos": 48, "saldo": 9, "salario_mediano": 3498.05, "idade_mediana": 37.0, "pct_superior": 5.3}, {"cbo": 301105, "ocupacao": "Tecnico de laboratorio industrial", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 62, "desligamentos": 54, "saldo": 8, "salario_mediano": 3676.98, "idade_mediana": 27.0, "pct_superior": 43.5}, {"cbo": 312105, "ocupacao": "Tecnico de obras civis", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 274, "desligamentos": 266, "saldo": 8, "salario_mediano": 3461.63, "idade_mediana": 28.0, "pct_superior": 34.7}, {"cbo": 351105, "ocupacao": "Tecnico de contabilidade", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 74, "desligamentos": 66, "saldo": 8, "salario_mediano": 4200.0, "idade_mediana": 30.0, "pct_superior": 71.6}, {"cbo": 622110, "ocupacao": "Trabalhador da cultura de cana-de-acucar", "grande_grupo": 6.0, "tec_dados": 0.0, "admissoes": 55, "desligamentos": 47, "saldo": 8, "salario_mediano": 2120.0, "idade_mediana": 28.0, "pct_superior": 3.6}, {"cbo": 813120, "ocupacao": "Operador de processo (quimica, petroquimica e afins)", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 69, "desligamentos": 61, "saldo": 8, "salario_mediano": 2406.8, "idade_mediana": 27.0, "pct_superior": 0.0}, {"cbo": 954125, "ocupacao": "Operador eletromecanico", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 96, "desligamentos": 88, "saldo": 8, "salario_mediano": 3199.64, "idade_mediana": 34.0, "pct_superior": 8.3}, {"cbo": 224120, "ocupacao": "Preparador fisico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 276, "desligamentos": 269, "saldo": 7, "salario_mediano": 3187.0, "idade_mediana": 32.0, "pct_superior": 82.2}, {"cbo": 251530, "ocupacao": "Psicologo social", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 60, "desligamentos": 53, "saldo": 7, "salario_mediano": 4326.08, "idade_mediana": 29.0, "pct_superior": 93.3}, {"cbo": 391130, "ocupacao": "Tecnico de planejamento e programacao da manutencao", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 101, "desligamentos": 94, "saldo": 7, "salario_mediano": 4040.14, "idade_mediana": 30.0, "pct_superior": 43.6}, {"cbo": 514205, "ocupacao": "Coletor de lixo domiciliar", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 510, "desligamentos": 503, "saldo": 7, "salario_mediano": 2208.35, "idade_mediana": 26.0, "pct_superior": 0.2}, {"cbo": 641015, "ocupacao": "Tratorista agricola", "grande_grupo": 6.0, "tec_dados": 0.0, "admissoes": 74, "desligamentos": 67, "saldo": 7, "salario_mediano": 2178.72, "idade_mediana": 38.5, "pct_superior": 0.0}, {"cbo": 331205, "ocupacao": "Professor de nivel medio no ensino fundamental", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 78, "desligamentos": 72, "saldo": 6, "salario_mediano": 3031.52, "idade_mediana": 37.0, "pct_superior": 78.2}, {"cbo": 231205, "ocupacao": "Professor da educacao de jovens e adultos do ensino fundamental (primeira a quarta serie)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 69, "desligamentos": 64, "saldo": 5, "salario_mediano": 2430.64, "idade_mediana": 36.0, "pct_superior": 94.2}, {"cbo": 234510, "ocupacao": "Professor de ensino superior na area de orientacao educacional", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 60, "desligamentos": 55, "saldo": 5, "salario_mediano": 8357.8, "idade_mediana": 40.0, "pct_superior": 98.3}, {"cbo": 314110, "ocupacao": "Tecnico mecanico", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 159, "desligamentos": 154, "saldo": 5, "salario_mediano": 3700.0, "idade_mediana": 31.0, "pct_superior": 12.6}, {"cbo": 351715, "ocupacao": "Assistente comercial de seguros", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 58, "desligamentos": 53, "saldo": 5, "salario_mediano": 2100.0, "idade_mediana": 28.0, "pct_superior": 15.5}, {"cbo": 513610, "ocupacao": "Pizzaiolo", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 177, "desligamentos": 172, "saldo": 5, "salario_mediano": 2200.0, "idade_mediana": 30.0, "pct_superior": 3.4}, {"cbo": 516215, "ocupacao": "Mae social", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 52, "desligamentos": 47, "saldo": 5, "salario_mediano": 2880.15, "idade_mediana": 37.0, "pct_superior": 9.6}, {"cbo": 991310, "ocupacao": "Montador de veiculos (reparacao)", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 52, "desligamentos": 47, "saldo": 5, "salario_mediano": 3000.0, "idade_mediana": 32.0, "pct_superior": 0.0}, {"cbo": 252705, "ocupacao": "Analista de pcp (programacao e controle da producao)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 54, "desligamentos": 50, "saldo": 4, "salario_mediano": 4380.0, "idade_mediana": 32.0, "pct_superior": 50.0}, {"cbo": 301110, "ocupacao": "Tecnico de laboratorio de analises fisico-quimicas (materiais de construcao)", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 66, "desligamentos": 62, "saldo": 4, "salario_mediano": 2770.5, "idade_mediana": 31.5, "pct_superior": 7.6}, {"cbo": 414120, "ocupacao": "Conferente mercadoria (exceto carga e descarga)", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 130, "desligamentos": 126, "saldo": 4, "salario_mediano": 2500.0, "idade_mediana": 30.5, "pct_superior": 20.0}, {"cbo": 716510, "ocupacao": "Ladrilheiro", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 169, "desligamentos": 165, "saldo": 4, "salario_mediano": 2684.0, "idade_mediana": 35.0, "pct_superior": 0.6}, {"cbo": 723315, "ocupacao": "Pintor de estruturas metalicas", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 130, "desligamentos": 126, "saldo": 4, "salario_mediano": 2900.0, "idade_mediana": 38.0, "pct_superior": 3.8}, {"cbo": 516345, "ocupacao": "Auxiliar de lavanderia", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 229, "desligamentos": 226, "saldo": 3, "salario_mediano": 1900.0, "idade_mediana": 29.0, "pct_superior": 0.4}, {"cbo": 623020, "ocupacao": "Tratador de animais", "grande_grupo": 6.0, "tec_dados": 0.0, "admissoes": 52, "desligamentos": 49, "saldo": 3, "salario_mediano": 1802.0, "idade_mediana": 24.0, "pct_superior": 5.8}, {"cbo": 224105, "ocupacao": "Avaliador fisico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 69, "desligamentos": 67, "saldo": 2, "salario_mediano": 3238.4, "idade_mediana": 32.0, "pct_superior": 97.1}, {"cbo": 241040, "ocupacao": "Consultor juridico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 95, "desligamentos": 93, "saldo": 2, "salario_mediano": 2310.23, "idade_mediana": 29.0, "pct_superior": 36.8}, {"cbo": 253110, "ocupacao": "Redator de publicidade", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 61, "desligamentos": 59, "saldo": 2, "salario_mediano": 2500.0, "idade_mediana": 23.0, "pct_superior": 26.2}, {"cbo": 317205, "ocupacao": "Operador de computador (inclusive microcomputador)", "grande_grupo": 3.0, "tec_dados": 1.0, "admissoes": 269, "desligamentos": 267, "saldo": 2, "salario_mediano": 2581.17, "idade_mediana": 26.0, "pct_superior": 24.2}, {"cbo": 412205, "ocupacao": "Continuo", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 108, "desligamentos": 106, "saldo": 2, "salario_mediano": 1862.42, "idade_mediana": 22.0, "pct_superior": 1.9}, {"cbo": 721430, "ocupacao": "Operador de torno com comando numerico", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 79, "desligamentos": 77, "saldo": 2, "salario_mediano": 3163.6, "idade_mediana": 33.0, "pct_superior": 5.1}, {"cbo": 253115, "ocupacao": "Agente publicitario", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 62, "desligamentos": 61, "saldo": 1, "salario_mediano": 2600.0, "idade_mediana": 26.0, "pct_superior": 38.7}, {"cbo": 253225, "ocupacao": "Operador de negocios", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 211, "desligamentos": 210, "saldo": 1, "salario_mediano": 2102.0, "idade_mediana": 30.0, "pct_superior": 23.7}, {"cbo": 253405, "ocupacao": "Analista de mídias sociais", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 96, "desligamentos": 95, "saldo": 1, "salario_mediano": 2500.0, "idade_mediana": 24.0, "pct_superior": 28.1}, {"cbo": 354820, "ocupacao": "Organizador de evento", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 80, "desligamentos": 79, "saldo": 1, "salario_mediano": 2760.31, "idade_mediana": 28.0, "pct_superior": 21.3}, {"cbo": 911205, "ocupacao": "Mecanico de manutencao e instalacao de aparelhos de climatizacao e refrigeracao", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 187, "desligamentos": 186, "saldo": 1, "salario_mediano": 2272.0, "idade_mediana": 29.0, "pct_superior": 2.1}, {"cbo": 951320, "ocupacao": "Monitor de sistemas eletronicos de seguranca externo", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 99, "desligamentos": 98, "saldo": 1, "salario_mediano": 2031.57, "idade_mediana": 30.0, "pct_superior": 1.0}, {"cbo": 224125, "ocupacao": "Tecnico de desporto individual e coletivo (exceto futebol)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 76, "desligamentos": 76, "saldo": 0, "salario_mediano": 3794.45, "idade_mediana": 30.0, "pct_superior": 78.9}, {"cbo": 324115, "ocupacao": "Tecnico em radiologia e imagenologia", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 89, "desligamentos": 89, "saldo": 0, "salario_mediano": 2796.63, "idade_mediana": 40.0, "pct_superior": 22.5}, {"cbo": 351405, "ocupacao": "Escrevente", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 95, "desligamentos": 95, "saldo": 0, "salario_mediano": 3061.3, "idade_mediana": 32.0, "pct_superior": 47.4}, {"cbo": 414115, "ocupacao": "Balanceiro", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 97, "desligamentos": 97, "saldo": 0, "salario_mediano": 2354.98, "idade_mediana": 30.0, "pct_superior": 4.1}, {"cbo": 232115, "ocupacao": "Professor de disciplinas pedagogicas no ensino medio", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 70, "desligamentos": 71, "saldo": -1, "salario_mediano": 4943.4, "idade_mediana": 36.5, "pct_superior": 98.6}, {"cbo": 233210, "ocupacao": "Instrutor de aprendizagem e treinamento industrial", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 53, "desligamentos": 54, "saldo": -1, "salario_mediano": 3922.68, "idade_mediana": 40.0, "pct_superior": 66.0}, {"cbo": 333115, "ocupacao": "Professores de cursos livres", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 59, "desligamentos": 60, "saldo": -1, "salario_mediano": 2791.8, "idade_mediana": 28.0, "pct_superior": 64.4}, {"cbo": 763105, "ocupacao": "Auxiliar de corte (preparacao da confeccao de roupas)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 50, "desligamentos": 51, "saldo": -1, "salario_mediano": 2070.0, "idade_mediana": 26.5, "pct_superior": 2.0}, {"cbo": 914410, "ocupacao": "Mecanico de manutencao de empilhadeiras e outros veiculos de cargas leves", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 65, "desligamentos": 66, "saldo": -1, "salario_mediano": 3834.2, "idade_mediana": 34.0, "pct_superior": 1.5}, {"cbo": 991305, "ocupacao": "Funileiro de veiculos (reparacao)", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 77, "desligamentos": 78, "saldo": -1, "salario_mediano": 3399.5, "idade_mediana": 43.0, "pct_superior": 5.2}, {"cbo": 141615, "ocupacao": "Gerente de logistica (armazenagem e distribuicao)", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 92, "desligamentos": 94, "saldo": -2, "salario_mediano": 4000.0, "idade_mediana": 39.0, "pct_superior": 43.5}, {"cbo": 234505, "ocupacao": "Professor de ensino superior na area de didatica", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 113, "desligamentos": 115, "saldo": -2, "salario_mediano": 16869.6, "idade_mediana": 41.0, "pct_superior": 99.1}, {"cbo": 262410, "ocupacao": "Desenhista industrial grafico (designer grafico)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 165, "desligamentos": 167, "saldo": -2, "salario_mediano": 3056.0, "idade_mediana": 28.0, "pct_superior": 58.2}, {"cbo": 515305, "ocupacao": "Educador social", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 256, "desligamentos": 258, "saldo": -2, "salario_mediano": 2793.06, "idade_mediana": 33.0, "pct_superior": 37.1}, {"cbo": 715305, "ocupacao": "Armador de estrutura de concreto", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 284, "desligamentos": 286, "saldo": -2, "salario_mediano": 2664.75, "idade_mediana": 35.0, "pct_superior": 0.0}, {"cbo": 763215, "ocupacao": "Costureiro, a maquina na confeccao em serie", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 152, "desligamentos": 154, "saldo": -2, "salario_mediano": 2100.0, "idade_mediana": 31.0, "pct_superior": 1.3}, {"cbo": 239415, "ocupacao": "Pedagogo", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 71, "desligamentos": 74, "saldo": -3, "salario_mediano": 4200.0, "idade_mediana": 38.0, "pct_superior": 85.9}, {"cbo": 313105, "ocupacao": "Eletrotecnico", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 112, "desligamentos": 115, "saldo": -3, "salario_mediano": 3426.88, "idade_mediana": 31.0, "pct_superior": 8.0}, {"cbo": 313120, "ocupacao": "Tecnico de manutencao eletrica", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 135, "desligamentos": 138, "saldo": -3, "salario_mediano": 3001.57, "idade_mediana": 36.0, "pct_superior": 8.1}, {"cbo": 421205, "ocupacao": "Recebedor de apostas (loteria)", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 53, "desligamentos": 56, "saldo": -3, "salario_mediano": 1805.0, "idade_mediana": 31.0, "pct_superior": 0.0}, {"cbo": 721405, "ocupacao": "Operador de centro de usinagem com comando numerico", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 91, "desligamentos": 94, "saldo": -3, "salario_mediano": 2800.6, "idade_mediana": 30.0, "pct_superior": 9.9}, {"cbo": 766315, "ocupacao": "Operador de acabamento (industria grafica)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 66, "desligamentos": 69, "saldo": -3, "salario_mediano": 2527.35, "idade_mediana": 29.5, "pct_superior": 3.0}, {"cbo": 782515, "ocupacao": "Motorista operacional de guincho", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 102, "desligamentos": 105, "saldo": -3, "salario_mediano": 3360.0, "idade_mediana": 42.0, "pct_superior": 2.0}, {"cbo": 914415, "ocupacao": "Mecanico de manutencao de motocicletas", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 51, "desligamentos": 54, "saldo": -3, "salario_mediano": 2169.18, "idade_mediana": 24.0, "pct_superior": 3.9}, {"cbo": 212315, "ocupacao": "Administrador de sistemas operacionais", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 72, "desligamentos": 76, "saldo": -4, "salario_mediano": 5430.0, "idade_mediana": 32.0, "pct_superior": 63.9}, {"cbo": 300305, "ocupacao": "Tecnico em eletromecanica", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 69, "desligamentos": 73, "saldo": -4, "salario_mediano": 3511.26, "idade_mediana": 35.0, "pct_superior": 4.3}, {"cbo": 422120, "ocupacao": "Recepcionista de hotel", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 308, "desligamentos": 312, "saldo": -4, "salario_mediano": 2191.49, "idade_mediana": 29.0, "pct_superior": 16.2}, {"cbo": 715610, "ocupacao": "Eletricista de instalacoes (edificios)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 155, "desligamentos": 159, "saldo": -4, "salario_mediano": 2831.22, "idade_mediana": 38.5, "pct_superior": 2.6}, {"cbo": 783110, "ocupacao": "Manobrador", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 50, "desligamentos": 54, "saldo": -4, "salario_mediano": 2069.78, "idade_mediana": 37.5, "pct_superior": 2.0}, {"cbo": 142520, "ocupacao": "Gerente de projetos de tecnologia da informacao", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 283, "desligamentos": 288, "saldo": -5, "salario_mediano": 12031.0, "idade_mediana": 38.0, "pct_superior": 89.4}, {"cbo": 212410, "ocupacao": "Analista de redes e de comunicacao de dados", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 223, "desligamentos": 228, "saldo": -5, "salario_mediano": 4205.2, "idade_mediana": 31.0, "pct_superior": 62.8}, {"cbo": 512105, "ocupacao": "Empregado domestico nos servicos gerais", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 156, "desligamentos": 161, "saldo": -5, "salario_mediano": 1837.4, "idade_mediana": 40.0, "pct_superior": 0.6}, {"cbo": 771105, "ocupacao": "Marceneiro", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 234, "desligamentos": 239, "saldo": -5, "salario_mediano": 2431.5, "idade_mediana": 30.0, "pct_superior": 0.9}, {"cbo": 325105, "ocupacao": "Auxiliar tecnico em laboratorio de farmacia", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 50, "desligamentos": 56, "saldo": -6, "salario_mediano": 2356.1, "idade_mediana": 24.5, "pct_superior": 2.0}, {"cbo": 413115, "ocupacao": "Auxiliar de faturamento", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 272, "desligamentos": 278, "saldo": -6, "salario_mediano": 2574.73, "idade_mediana": 30.0, "pct_superior": 24.6}, {"cbo": 413105, "ocupacao": "Analista de folha de pagamento", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 227, "desligamentos": 234, "saldo": -7, "salario_mediano": 4000.0, "idade_mediana": 34.0, "pct_superior": 59.9}, {"cbo": 414135, "ocupacao": "Expedidor de mercadorias", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 554, "desligamentos": 561, "saldo": -7, "salario_mediano": 2113.0, "idade_mediana": 26.0, "pct_superior": 2.9}, {"cbo": 622020, "ocupacao": "Trabalhador volante da agricultura", "grande_grupo": 6.0, "tec_dados": 0.0, "admissoes": 150, "desligamentos": 157, "saldo": -7, "salario_mediano": 1985.01, "idade_mediana": 30.0, "pct_superior": 1.3}, {"cbo": 622425, "ocupacao": "Trabalhador no cultivo de plantas ornamentais", "grande_grupo": 6.0, "tec_dados": 0.0, "admissoes": 65, "desligamentos": 72, "saldo": -7, "salario_mediano": 1905.0, "idade_mediana": 28.0, "pct_superior": 3.1}, {"cbo": 724410, "ocupacao": "Caldeireiro (chapas de ferro e aco)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 199, "desligamentos": 206, "saldo": -7, "salario_mediano": 3558.03, "idade_mediana": 39.0, "pct_superior": 2.0}, {"cbo": 841456, "ocupacao": "Operador de camaras frias", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 65, "desligamentos": 72, "saldo": -7, "salario_mediano": 2228.0, "idade_mediana": 30.0, "pct_superior": 0.0}, {"cbo": 251605, "ocupacao": "Assistente social", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 150, "desligamentos": 158, "saldo": -8, "salario_mediano": 4157.01, "idade_mediana": 39.5, "pct_superior": 96.7}, {"cbo": 342215, "ocupacao": "Analista de desembaraco aduaneiro", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 52, "desligamentos": 60, "saldo": -8, "salario_mediano": 3985.56, "idade_mediana": 31.0, "pct_superior": 59.6}, {"cbo": 732105, "ocupacao": "Eletricista de manutencao de linhas eletricas, telefonicas e de comunicacao de dados", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 50, "desligamentos": 58, "saldo": -8, "salario_mediano": 2696.7, "idade_mediana": 33.0, "pct_superior": 0.0}, {"cbo": 212205, "ocupacao": "Engenheiro de aplicativos em computacao", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 56, "desligamentos": 65, "saldo": -9, "salario_mediano": 9000.0, "idade_mediana": 26.0, "pct_superior": 71.4}, {"cbo": 212215, "ocupacao": "Engenheiros de sistemas operacionais em computacao", "grande_grupo": 2.0, "tec_dados": 1.0, "admissoes": 89, "desligamentos": 98, "saldo": -9, "salario_mediano": 10000.0, "idade_mediana": 32.0, "pct_superior": 86.5}, {"cbo": 252545, "ocupacao": "Analista financeiro (instituicoes financeiras)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 333, "desligamentos": 342, "saldo": -9, "salario_mediano": 4000.0, "idade_mediana": 35.0, "pct_superior": 63.1}, {"cbo": 351305, "ocupacao": "Tecnico em administracao", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 135, "desligamentos": 144, "saldo": -9, "salario_mediano": 2800.0, "idade_mediana": 26.0, "pct_superior": 28.1}, {"cbo": 523110, "ocupacao": "Instalador de som e acessorios de veiculos", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 60, "desligamentos": 69, "saldo": -9, "salario_mediano": 2145.0, "idade_mediana": 30.0, "pct_superior": 0.0}, {"cbo": 731180, "ocupacao": "Operador de linha de montagem (aparelhos eletronicos)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 830, "desligamentos": 839, "saldo": -9, "salario_mediano": 2554.0, "idade_mediana": 31.0, "pct_superior": 2.4}, {"cbo": 231105, "ocupacao": "Professor de nivel superior na educacao infantil (quatro a seis anos)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 193, "desligamentos": 203, "saldo": -10, "salario_mediano": 3193.8, "idade_mediana": 38.0, "pct_superior": 82.4}, {"cbo": 517310, "ocupacao": "Agente de seguranca", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 59, "desligamentos": 69, "saldo": -10, "salario_mediano": 2102.0, "idade_mediana": 38.0, "pct_superior": 3.4}, {"cbo": 731160, "ocupacao": "Montador de equipamentos eletricos (transformadores)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 73, "desligamentos": 83, "saldo": -10, "salario_mediano": 2000.0, "idade_mediana": 28.0, "pct_superior": 0.0}, {"cbo": 314115, "ocupacao": "Tecnico mecanico (calefacao, ventilacao e refrigeracao)", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 68, "desligamentos": 79, "saldo": -11, "salario_mediano": 2352.0, "idade_mediana": 29.0, "pct_superior": 2.9}, {"cbo": 322230, "ocupacao": "Auxiliar de enfermagem", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 211, "desligamentos": 222, "saldo": -11, "salario_mediano": 2581.96, "idade_mediana": 32.0, "pct_superior": 10.0}, {"cbo": 782305, "ocupacao": "Motorista de carro de passeio", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 352, "desligamentos": 363, "saldo": -11, "salario_mediano": 2516.38, "idade_mediana": 41.0, "pct_superior": 2.8}, {"cbo": 221205, "ocupacao": "Biomédico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 111, "desligamentos": 123, "saldo": -12, "salario_mediano": 3426.01, "idade_mediana": 30.0, "pct_superior": 72.1}, {"cbo": 239405, "ocupacao": "Coordenador pedagogico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 145, "desligamentos": 157, "saldo": -12, "salario_mediano": 4500.0, "idade_mediana": 40.0, "pct_superior": 80.7}, {"cbo": 334115, "ocupacao": "Monitor de transporte escolar", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 111, "desligamentos": 123, "saldo": -12, "salario_mediano": 1864.24, "idade_mediana": 40.0, "pct_superior": 0.0}, {"cbo": 414210, "ocupacao": "Apontador de producao", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 283, "desligamentos": 295, "saldo": -12, "salario_mediano": 2207.1, "idade_mediana": 30.0, "pct_superior": 2.8}, {"cbo": 519910, "ocupacao": "Controlador de pragas", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 72, "desligamentos": 84, "saldo": -12, "salario_mediano": 2062.37, "idade_mediana": 34.0, "pct_superior": 2.8}, {"cbo": 252305, "ocupacao": "Secretaria executiva", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 112, "desligamentos": 125, "saldo": -13, "salario_mediano": 2500.0, "idade_mediana": 32.0, "pct_superior": 35.7}, {"cbo": 513440, "ocupacao": "Barista", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 129, "desligamentos": 142, "saldo": -13, "salario_mediano": 2021.0, "idade_mediana": 23.0, "pct_superior": 2.3}, {"cbo": 342105, "ocupacao": "Analista de transporte em comercio exterior", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 54, "desligamentos": 68, "saldo": -14, "salario_mediano": 3450.0, "idade_mediana": 31.0, "pct_superior": 31.5}, {"cbo": 513420, "ocupacao": "Barman", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 264, "desligamentos": 279, "saldo": -15, "salario_mediano": 2021.0, "idade_mediana": 26.0, "pct_superior": 2.3}, {"cbo": 715115, "ocupacao": "Operador de escavadeira", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 67, "desligamentos": 82, "saldo": -15, "salario_mediano": 4550.87, "idade_mediana": 38.0, "pct_superior": 1.5}, {"cbo": 322415, "ocupacao": "Auxiliar em saude bucal", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 154, "desligamentos": 170, "saldo": -16, "salario_mediano": 2095.33, "idade_mediana": 32.0, "pct_superior": 9.7}, {"cbo": 731175, "ocupacao": "Operador de linha de montagem (aparelhos eletricos)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 61, "desligamentos": 77, "saldo": -16, "salario_mediano": 2437.6, "idade_mediana": 26.0, "pct_superior": 1.6}, {"cbo": 331105, "ocupacao": "Professor de nivel medio na educacao infantil", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 50, "desligamentos": 67, "saldo": -17, "salario_mediano": 2357.28, "idade_mediana": 30.0, "pct_superior": 74.0}, {"cbo": 313215, "ocupacao": "Tecnico eletronico", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 245, "desligamentos": 263, "saldo": -18, "salario_mediano": 2899.62, "idade_mediana": 29.0, "pct_superior": 11.4}, {"cbo": 513605, "ocupacao": "Churrasqueiro", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 76, "desligamentos": 94, "saldo": -18, "salario_mediano": 2220.69, "idade_mediana": 33.0, "pct_superior": 0.0}, {"cbo": 721225, "ocupacao": "Preparador de maquinas-ferramenta", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 79, "desligamentos": 97, "saldo": -18, "salario_mediano": 3201.0, "idade_mediana": 31.0, "pct_superior": 7.6}, {"cbo": 725705, "ocupacao": "Mecanico de refrigeracao", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 83, "desligamentos": 101, "saldo": -18, "salario_mediano": 3000.0, "idade_mediana": 36.0, "pct_superior": 3.6}, {"cbo": 731325, "ocupacao": "Instalador-reparador de redes e cabos telefonicos", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 95, "desligamentos": 113, "saldo": -18, "salario_mediano": 1932.7, "idade_mediana": 28.0, "pct_superior": 8.4}, {"cbo": 141605, "ocupacao": "Gerente de operacoes de transportes", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 53, "desligamentos": 72, "saldo": -19, "salario_mediano": 3600.0, "idade_mediana": 39.0, "pct_superior": 54.7}, {"cbo": 214905, "ocupacao": "Engenheiro de producao", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 65, "desligamentos": 85, "saldo": -20, "salario_mediano": 11500.0, "idade_mediana": 33.0, "pct_superior": 90.8}, {"cbo": 354815, "ocupacao": "Agente de viagem", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 70, "desligamentos": 90, "saldo": -20, "salario_mediano": 2145.0, "idade_mediana": 33.0, "pct_superior": 30.0}, {"cbo": 914405, "ocupacao": "Mecanico de manutencao de automoveis, motocicletas e veiculos similares", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 868, "desligamentos": 888, "saldo": -20, "salario_mediano": 2395.31, "idade_mediana": 29.0, "pct_superior": 2.0}, {"cbo": 517425, "ocupacao": "Fiscal de loja", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 593, "desligamentos": 614, "saldo": -21, "salario_mediano": 2271.74, "idade_mediana": 41.0, "pct_superior": 5.9}, {"cbo": 513615, "ocupacao": "Sushiman", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 168, "desligamentos": 190, "saldo": -22, "salario_mediano": 2500.0, "idade_mediana": 27.5, "pct_superior": 0.6}, {"cbo": 142315, "ocupacao": "Gerente de marketing", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 138, "desligamentos": 161, "saldo": -23, "salario_mediano": 7550.0, "idade_mediana": 33.0, "pct_superior": 80.4}, {"cbo": 223605, "ocupacao": "Fisioterapeuta geral", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 109, "desligamentos": 133, "saldo": -24, "salario_mediano": 4400.0, "idade_mediana": 31.0, "pct_superior": 96.3}, {"cbo": 510135, "ocupacao": "Maître", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 74, "desligamentos": 98, "saldo": -24, "salario_mediano": 2364.0, "idade_mediana": 33.5, "pct_superior": 2.7}, {"cbo": 621005, "ocupacao": "Trabalhador agropecuario em geral", "grande_grupo": 6.0, "tec_dados": 0.0, "admissoes": 184, "desligamentos": 208, "saldo": -24, "salario_mediano": 1923.0, "idade_mediana": 31.0, "pct_superior": 0.0}, {"cbo": 222110, "ocupacao": "Engenheiro agronomo", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 50, "desligamentos": 75, "saldo": -25, "salario_mediano": 17350.0, "idade_mediana": 33.5, "pct_superior": 94.0}, {"cbo": 716405, "ocupacao": "Gesseiro", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 236, "desligamentos": 261, "saldo": -25, "salario_mediano": 2664.75, "idade_mediana": 36.0, "pct_superior": 0.4}, {"cbo": 783205, "ocupacao": "Carregador (aeronaves)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 1178, "desligamentos": 1203, "saldo": -25, "salario_mediano": 1764.79, "idade_mediana": 29.0, "pct_superior": 3.0}, {"cbo": 141515, "ocupacao": "Gerente de bar", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 53, "desligamentos": 79, "saldo": -26, "salario_mediano": 3000.0, "idade_mediana": 34.0, "pct_superior": 7.5}, {"cbo": 516220, "ocupacao": "Cuidador em saúde", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 226, "desligamentos": 252, "saldo": -26, "salario_mediano": 2123.84, "idade_mediana": 34.0, "pct_superior": 8.0}, {"cbo": 251510, "ocupacao": "Psicologo clinico", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 81, "desligamentos": 108, "saldo": -27, "salario_mediano": 4487.5, "idade_mediana": 29.0, "pct_superior": 97.5}, {"cbo": 410205, "ocupacao": "Supervisor de almoxarifado", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 52, "desligamentos": 79, "saldo": -27, "salario_mediano": 3500.0, "idade_mediana": 36.0, "pct_superior": 30.8}, {"cbo": 724440, "ocupacao": "Serralheiro", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 333, "desligamentos": 360, "saldo": -27, "salario_mediano": 2640.63, "idade_mediana": 33.0, "pct_superior": 0.9}, {"cbo": 951305, "ocupacao": "Instalador de sistemas eletroeletronicos de seguranca", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 83, "desligamentos": 110, "saldo": -27, "salario_mediano": 2184.12, "idade_mediana": 29.0, "pct_superior": 4.8}, {"cbo": 131305, "ocupacao": "Diretor de instituicao educacional da area privada", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 64, "desligamentos": 92, "saldo": -28, "salario_mediano": 6964.51, "idade_mediana": 46.0, "pct_superior": 93.8}, {"cbo": 510310, "ocupacao": "Supervisor de vigilantes", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 72, "desligamentos": 100, "saldo": -28, "salario_mediano": 3287.45, "idade_mediana": 40.0, "pct_superior": 18.1}, {"cbo": 520105, "ocupacao": "Supervisor de vendas de servicos", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 73, "desligamentos": 101, "saldo": -28, "salario_mediano": 3602.97, "idade_mediana": 35.0, "pct_superior": 32.9}, {"cbo": 763210, "ocupacao": "Costureiro na confeccao em serie", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 118, "desligamentos": 146, "saldo": -28, "salario_mediano": 2122.41, "idade_mediana": 45.0, "pct_superior": 3.4}, {"cbo": 783210, "ocupacao": "Carregador (armazem)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 812, "desligamentos": 840, "saldo": -28, "salario_mediano": 2091.0, "idade_mediana": 28.0, "pct_superior": 2.2}, {"cbo": 774105, "ocupacao": "Montador de moveis e artefatos de madeira", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 113, "desligamentos": 142, "saldo": -29, "salario_mediano": 2431.5, "idade_mediana": 33.0, "pct_superior": 1.8}, {"cbo": 142510, "ocupacao": "Gerente de desenvolvimento de sistemas", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 111, "desligamentos": 141, "saldo": -30, "salario_mediano": 18660.0, "idade_mediana": 36.0, "pct_superior": 88.3}, {"cbo": 252105, "ocupacao": "Administrador", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 1500, "desligamentos": 1530, "saldo": -30, "salario_mediano": 4100.0, "idade_mediana": 31.0, "pct_superior": 62.7}, {"cbo": 333110, "ocupacao": "Instrutor de cursos livres", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 157, "desligamentos": 187, "saldo": -30, "salario_mediano": 4400.0, "idade_mediana": 29.0, "pct_superior": 45.9}, {"cbo": 782410, "ocupacao": "Motorista de onibus urbano", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 252, "desligamentos": 282, "saldo": -30, "salario_mediano": 3904.48, "idade_mediana": 45.0, "pct_superior": 1.6}, {"cbo": 142330, "ocupacao": "Analista de negocios (a)", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 548, "desligamentos": 580, "saldo": -32, "salario_mediano": 4373.02, "idade_mediana": 31.0, "pct_superior": 61.3}, {"cbo": 234520, "ocupacao": "Professor de ensino superior na area de pratica de ensino", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 118, "desligamentos": 150, "saldo": -32, "salario_mediano": 8960.0, "idade_mediana": 39.0, "pct_superior": 98.3}, {"cbo": 214205, "ocupacao": "Engenheiro civil", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 64, "desligamentos": 97, "saldo": -33, "salario_mediano": 5826.0, "idade_mediana": 33.0, "pct_superior": 79.7}, {"cbo": 524105, "ocupacao": "Vendedor em domicilio", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 268, "desligamentos": 301, "saldo": -33, "salario_mediano": 2200.0, "idade_mediana": 31.0, "pct_superior": 19.8}, {"cbo": 848310, "ocupacao": "Confeiteiro", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 240, "desligamentos": 273, "saldo": -33, "salario_mediano": 2333.28, "idade_mediana": 33.0, "pct_superior": 3.3}, {"cbo": 354305, "ocupacao": "Analista de exportacao e importacao", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 323, "desligamentos": 357, "saldo": -34, "salario_mediano": 4589.13, "idade_mediana": 28.0, "pct_superior": 60.7}, {"cbo": 141410, "ocupacao": "Comerciante varejista", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 201, "desligamentos": 236, "saldo": -35, "salario_mediano": 2102.0, "idade_mediana": 34.0, "pct_superior": 5.0}, {"cbo": 322130, "ocupacao": "Esteticista", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 98, "desligamentos": 133, "saldo": -35, "salario_mediano": 2508.0, "idade_mediana": 29.0, "pct_superior": 60.2}, {"cbo": 414205, "ocupacao": "Apontador de mao-de-obra", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 73, "desligamentos": 108, "saldo": -35, "salario_mediano": 2025.0, "idade_mediana": 27.0, "pct_superior": 11.0}, {"cbo": 517420, "ocupacao": "Vigia", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 614, "desligamentos": 649, "saldo": -35, "salario_mediano": 2031.57, "idade_mediana": 39.0, "pct_superior": 2.3}, {"cbo": 841408, "ocupacao": "Cozinhador (conservacao de alimentos)", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 205, "desligamentos": 240, "saldo": -35, "salario_mediano": 1947.0, "idade_mediana": 32.0, "pct_superior": 2.4}, {"cbo": 239410, "ocupacao": "Orientador educacional", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 181, "desligamentos": 217, "saldo": -36, "salario_mediano": 4000.0, "idade_mediana": 38.0, "pct_superior": 81.8}, {"cbo": 313130, "ocupacao": "Tecnico eletricista", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 141, "desligamentos": 177, "saldo": -36, "salario_mediano": 3700.0, "idade_mediana": 30.0, "pct_superior": 4.3}, {"cbo": 715545, "ocupacao": "Montador de andaimes (edificacoes)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 102, "desligamentos": 139, "saldo": -37, "salario_mediano": 2704.61, "idade_mediana": 37.0, "pct_superior": 1.0}, {"cbo": 732130, "ocupacao": "Instalador-reparador de redes telefonicas e de comunicacao de dados", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 764, "desligamentos": 802, "saldo": -38, "salario_mediano": 2477.68, "idade_mediana": 32.0, "pct_superior": 2.5}, {"cbo": 313310, "ocupacao": "Tecnico de rede (telecomunicacoes)", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 147, "desligamentos": 186, "saldo": -39, "salario_mediano": 1916.74, "idade_mediana": 32.0, "pct_superior": 8.8}, {"cbo": 354120, "ocupacao": "Agente de vendas de servicos", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 839, "desligamentos": 878, "saldo": -39, "salario_mediano": 2100.0, "idade_mediana": 29.0, "pct_superior": 21.3}, {"cbo": 410240, "ocupacao": "Supervisor de logistica", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 125, "desligamentos": 164, "saldo": -39, "salario_mediano": 4500.0, "idade_mediana": 38.0, "pct_superior": 50.4}, {"cbo": 252205, "ocupacao": "Auditor (contadores e afins)", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 144, "desligamentos": 184, "saldo": -40, "salario_mediano": 4232.0, "idade_mediana": 30.0, "pct_superior": 67.4}, {"cbo": 513315, "ocupacao": "Camareiro de hotel", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 403, "desligamentos": 443, "saldo": -40, "salario_mediano": 2021.0, "idade_mediana": 36.0, "pct_superior": 1.2}, {"cbo": 354145, "ocupacao": "Vendedor pracista", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 106, "desligamentos": 147, "saldo": -41, "salario_mediano": 2350.0, "idade_mediana": 36.0, "pct_superior": 20.8}, {"cbo": 848305, "ocupacao": "Padeiro", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 305, "desligamentos": 346, "saldo": -41, "salario_mediano": 2793.36, "idade_mediana": 35.0, "pct_superior": 2.6}, {"cbo": 519110, "ocupacao": "Motociclista no transporte de documentos e pequenos volumes", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 636, "desligamentos": 678, "saldo": -42, "salario_mediano": 1684.33, "idade_mediana": 31.0, "pct_superior": 0.6}, {"cbo": 950110, "ocupacao": "Supervisor de manutencao eletromecanica industrial, comercial e predial", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 63, "desligamentos": 111, "saldo": -48, "salario_mediano": 5800.0, "idade_mediana": 42.0, "pct_superior": 69.8}, {"cbo": 142115, "ocupacao": "Gerente financeiro", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 82, "desligamentos": 133, "saldo": -51, "salario_mediano": 8400.0, "idade_mediana": 39.0, "pct_superior": 73.2}, {"cbo": 142205, "ocupacao": "Gerente de recursos humanos", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 97, "desligamentos": 149, "saldo": -52, "salario_mediano": 8000.0, "idade_mediana": 39.0, "pct_superior": 87.6}, {"cbo": 715125, "ocupacao": "Operador de maquinas de construcao civil e mineracao", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 205, "desligamentos": 257, "saldo": -52, "salario_mediano": 3609.5, "idade_mediana": 40.0, "pct_superior": 1.0}, {"cbo": 731135, "ocupacao": "Montador de equipamentos eletricos", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 287, "desligamentos": 339, "saldo": -52, "salario_mediano": 2500.0, "idade_mediana": 29.0, "pct_superior": 0.7}, {"cbo": 354205, "ocupacao": "Comprador", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 346, "desligamentos": 399, "saldo": -53, "salario_mediano": 4500.0, "idade_mediana": 34.0, "pct_superior": 54.9}, {"cbo": 513205, "ocupacao": "Cozinheiro geral", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 2858, "desligamentos": 2911, "saldo": -53, "salario_mediano": 2219.68, "idade_mediana": 41.0, "pct_superior": 1.7}, {"cbo": 141205, "ocupacao": "Gerente de producao e operacoes", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 118, "desligamentos": 172, "saldo": -54, "salario_mediano": 5000.0, "idade_mediana": 40.5, "pct_superior": 47.5}, {"cbo": 313205, "ocupacao": "Tecnico de manutencao eletronica", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 80, "desligamentos": 135, "saldo": -55, "salario_mediano": 2800.0, "idade_mediana": 32.0, "pct_superior": 3.8}, {"cbo": 715315, "ocupacao": "Armador de estrutura de concreto armado", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 539, "desligamentos": 594, "saldo": -55, "salario_mediano": 2664.75, "idade_mediana": 35.0, "pct_superior": 0.2}, {"cbo": 351605, "ocupacao": "Tecnico em seguranca no trabalho", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 761, "desligamentos": 817, "saldo": -56, "salario_mediano": 4712.24, "idade_mediana": 37.0, "pct_superior": 28.3}, {"cbo": 732110, "ocupacao": "Emendador de cabos eletricos e telefonicos (aereos e subterraneos)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 63, "desligamentos": 119, "saldo": -56, "salario_mediano": 2077.42, "idade_mediana": 29.0, "pct_superior": 0.0}, {"cbo": 510130, "ocupacao": "Chefe de bar", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 60, "desligamentos": 118, "saldo": -58, "salario_mediano": 2670.0, "idade_mediana": 33.0, "pct_superior": 3.3}, {"cbo": 421310, "ocupacao": "Cobrador interno", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 219, "desligamentos": 279, "saldo": -60, "salario_mediano": 2100.0, "idade_mediana": 31.0, "pct_superior": 15.5}, {"cbo": 252405, "ocupacao": "Analista de recursos humanos", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 817, "desligamentos": 878, "saldo": -61, "salario_mediano": 4000.0, "idade_mediana": 32.0, "pct_superior": 69.5}, {"cbo": 371410, "ocupacao": "Recreador", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 319, "desligamentos": 380, "saldo": -61, "salario_mediano": 2029.17, "idade_mediana": 25.0, "pct_superior": 11.3}, {"cbo": 721210, "ocupacao": "Operador de maquinas operatrizes", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 96, "desligamentos": 157, "saldo": -61, "salario_mediano": 2270.3, "idade_mediana": 33.0, "pct_superior": 3.1}, {"cbo": 841810, "ocupacao": "Operador de maquinas de fabricacao de doces, salgados e massas alimenticias", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 89, "desligamentos": 155, "saldo": -66, "salario_mediano": 2306.08, "idade_mediana": 29.5, "pct_superior": 3.4}, {"cbo": 391205, "ocupacao": "Inspetor de qualidade", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 560, "desligamentos": 630, "saldo": -70, "salario_mediano": 2678.13, "idade_mediana": 32.0, "pct_superior": 15.5}, {"cbo": 717020, "ocupacao": "Servente de obras", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 5345, "desligamentos": 5416, "saldo": -71, "salario_mediano": 2189.97, "idade_mediana": 29.0, "pct_superior": 0.2}, {"cbo": 420135, "ocupacao": "Supervisor de telemarketing e atendimento", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 109, "desligamentos": 181, "saldo": -72, "salario_mediano": 3130.0, "idade_mediana": 35.0, "pct_superior": 28.4}, {"cbo": 862150, "ocupacao": "Operador de maquinas fixas, em geral", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 490, "desligamentos": 565, "saldo": -75, "salario_mediano": 2627.83, "idade_mediana": 32.0, "pct_superior": 2.4}, {"cbo": 414215, "ocupacao": "Conferente de carga e descarga", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 653, "desligamentos": 744, "saldo": -91, "salario_mediano": 2337.36, "idade_mediana": 32.0, "pct_superior": 3.7}, {"cbo": 521105, "ocupacao": "Vendedor em comercio atacadista", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 893, "desligamentos": 985, "saldo": -92, "salario_mediano": 2400.0, "idade_mediana": 31.0, "pct_superior": 15.7}, {"cbo": 513405, "ocupacao": "Garcom", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1680, "desligamentos": 1775, "saldo": -95, "salario_mediano": 2021.0, "idade_mediana": 27.0, "pct_superior": 3.3}, {"cbo": 951105, "ocupacao": "Eletricista de manutencao eletroeletronica", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 321, "desligamentos": 416, "saldo": -95, "salario_mediano": 3039.78, "idade_mediana": 37.0, "pct_superior": 7.8}, {"cbo": 142705, "ocupacao": "Gerente de projetos e servicos de manutencao", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 100, "desligamentos": 200, "saldo": -100, "salario_mediano": 9500.0, "idade_mediana": 40.0, "pct_superior": 81.0}, {"cbo": 716610, "ocupacao": "Pintor de obras", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 745, "desligamentos": 849, "saldo": -104, "salario_mediano": 2664.75, "idade_mediana": 35.0, "pct_superior": 0.0}, {"cbo": 848510, "ocupacao": "Acougueiro", "grande_grupo": 8.0, "tec_dados": 0.0, "admissoes": 1367, "desligamentos": 1471, "saldo": -104, "salario_mediano": 2550.0, "idade_mediana": 33.0, "pct_superior": 0.6}, {"cbo": 342125, "ocupacao": "Tecnólogo em logistica de transporte", "grande_grupo": 3.0, "tec_dados": 0.0, "admissoes": 429, "desligamentos": 534, "saldo": -105, "salario_mediano": 3035.25, "idade_mediana": 30.5, "pct_superior": 34.7}, {"cbo": 271105, "ocupacao": "Chefe de cozinha", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 160, "desligamentos": 268, "saldo": -108, "salario_mediano": 3046.5, "idade_mediana": 38.0, "pct_superior": 10.0}, {"cbo": 782510, "ocupacao": "Motorista de caminhao (rotas regionais e internacionais)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 2615, "desligamentos": 2725, "saldo": -110, "salario_mediano": 2772.48, "idade_mediana": 42.0, "pct_superior": 1.3}, {"cbo": 142320, "ocupacao": "Gerente de vendas", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 382, "desligamentos": 499, "saldo": -117, "salario_mediano": 8000.0, "idade_mediana": 40.0, "pct_superior": 65.2}, {"cbo": 253215, "ocupacao": "Gerente de contas - pessoa fisica e juridica", "grande_grupo": 2.0, "tec_dados": 0.0, "admissoes": 155, "desligamentos": 283, "saldo": -128, "salario_mediano": 7075.98, "idade_mediana": 37.0, "pct_superior": 85.2}, {"cbo": 724315, "ocupacao": "Soldador", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 513, "desligamentos": 650, "saldo": -137, "salario_mediano": 3315.95, "idade_mediana": 39.0, "pct_superior": 1.6}, {"cbo": 710205, "ocupacao": "Mestre (construcao civil)", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 499, "desligamentos": 650, "saldo": -151, "salario_mediano": 4000.0, "idade_mediana": 42.0, "pct_superior": 4.2}, {"cbo": 715505, "ocupacao": "Carpinteiro", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 456, "desligamentos": 617, "saldo": -161, "salario_mediano": 2664.75, "idade_mediana": 35.5, "pct_superior": 0.2}, {"cbo": 141510, "ocupacao": "Gerente de restaurante", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 373, "desligamentos": 550, "saldo": -177, "salario_mediano": 2990.28, "idade_mediana": 32.0, "pct_superior": 19.0}, {"cbo": 911305, "ocupacao": "Mecanico de manutencao de maquinas, em geral", "grande_grupo": 9.0, "tec_dados": 0.0, "admissoes": 900, "desligamentos": 1083, "saldo": -183, "salario_mediano": 3033.15, "idade_mediana": 34.0, "pct_superior": 5.2}, {"cbo": 784205, "ocupacao": "Alimentador de linha de producao", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 16081, "desligamentos": 16290, "saldo": -209, "salario_mediano": 2306.08, "idade_mediana": 29.0, "pct_superior": 1.4}, {"cbo": 142305, "ocupacao": "Gerente comercial", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 422, "desligamentos": 652, "saldo": -230, "salario_mediano": 4404.05, "idade_mediana": 39.0, "pct_superior": 50.0}, {"cbo": 782220, "ocupacao": "Operador de empilhadeira", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 932, "desligamentos": 1163, "saldo": -231, "salario_mediano": 2534.45, "idade_mediana": 35.0, "pct_superior": 3.1}, {"cbo": 142105, "ocupacao": "Gerente administrativo", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 495, "desligamentos": 732, "saldo": -237, "salario_mediano": 4320.0, "idade_mediana": 40.0, "pct_superior": 53.1}, {"cbo": 715210, "ocupacao": "Pedreiro", "grande_grupo": 7.0, "tec_dados": 0.0, "admissoes": 2131, "desligamentos": 2371, "saldo": -240, "salario_mediano": 2664.95, "idade_mediana": 40.0, "pct_superior": 0.3}, {"cbo": 514225, "ocupacao": "Trabalhador de servicos de limpeza e conservacao de areas publicas", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 1166, "desligamentos": 1426, "saldo": -260, "salario_mediano": 1837.4, "idade_mediana": 42.0, "pct_superior": 0.8}, {"cbo": 520110, "ocupacao": "Supervisor de vendas comercial", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 419, "desligamentos": 705, "saldo": -286, "salario_mediano": 3500.0, "idade_mediana": 38.0, "pct_superior": 37.7}, {"cbo": 141415, "ocupacao": "Gerente de loja e supermercado", "grande_grupo": 1.0, "tec_dados": 0.0, "admissoes": 805, "desligamentos": 1103, "saldo": -298, "salario_mediano": 2751.34, "idade_mediana": 34.0, "pct_superior": 13.7}, {"cbo": 422305, "ocupacao": "Operador de telemarketing ativo", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 1306, "desligamentos": 1695, "saldo": -389, "salario_mediano": 1625.28, "idade_mediana": 24.0, "pct_superior": 4.1}, {"cbo": 521110, "ocupacao": "Vendedor de comercio varejista", "grande_grupo": 5.0, "tec_dados": 0.0, "admissoes": 11671, "desligamentos": 12062, "saldo": -391, "salario_mediano": 2102.0, "idade_mediana": 28.0, "pct_superior": 8.0}, {"cbo": 410105, "ocupacao": "Supervisor administrativo", "grande_grupo": 4.0, "tec_dados": 0.0, "admissoes": 1298, "desligamentos": 1718, "saldo": -420, "salario_mediano": 3000.0, "idade_mediana": 41.0, "pct_superior": 29.5}], "tecnologia": [{"cbo": 212405, "ocupacao": "Analista de desenvolvimento de sistemas", "admissoes": 2518, "desligamentos": 2131, "saldo": 387, "salario_mediano": 7458.13, "n_salario": 1643}, {"cbo": 212420, "ocupacao": "Analista de suporte computacional", "admissoes": 641, "desligamentos": 515, "saldo": 126, "salario_mediano": 3527.29, "n_salario": 616}, {"cbo": 317110, "ocupacao": "Programador de sistemas de informacao", "admissoes": 522, "desligamentos": 355, "saldo": 167, "salario_mediano": 4500.0, "n_salario": 507}, {"cbo": 317210, "ocupacao": "Tecnico de apoio ao usuario de informatica (helpdesk)", "admissoes": 485, "desligamentos": 470, "saldo": 15, "salario_mediano": 2500.0, "n_salario": 479}, {"cbo": 317205, "ocupacao": "Operador de computador (inclusive microcomputador)", "admissoes": 269, "desligamentos": 267, "saldo": 2, "salario_mediano": 2581.17, "n_salario": 232}, {"cbo": 212410, "ocupacao": "Analista de redes e de comunicacao de dados", "admissoes": 223, "desligamentos": 228, "saldo": -5, "salario_mediano": 4205.2, "n_salario": 211}, {"cbo": 212305, "ocupacao": "Administrador de banco de dados", "admissoes": 151, "desligamentos": 119, "saldo": 32, "salario_mediano": 8500.0, "n_salario": 42}, {"cbo": 212320, "ocupacao": "Administrador em segurança da informação", "admissoes": 148, "desligamentos": 94, "saldo": 54, "salario_mediano": 6629.52, "n_salario": 142}, {"cbo": 212430, "ocupacao": "Analista de testes de tecnologia da informação", "admissoes": 144, "desligamentos": 126, "saldo": 18, "salario_mediano": 7000.0, "n_salario": 124}, {"cbo": 212310, "ocupacao": "Administrador de redes", "admissoes": 113, "desligamentos": 65, "saldo": 48, "salario_mediano": 4097.5, "n_salario": 110}, {"cbo": 212215, "ocupacao": "Engenheiros de sistemas operacionais em computacao", "admissoes": 89, "desligamentos": 98, "saldo": -9, "salario_mediano": 10000.0, "n_salario": 87}, {"cbo": 212315, "ocupacao": "Administrador de sistemas operacionais", "admissoes": 72, "desligamentos": 76, "saldo": -4, "salario_mediano": 5430.0, "n_salario": 69}, {"cbo": 212415, "ocupacao": "Analista de sistemas de automacao", "admissoes": 60, "desligamentos": 36, "saldo": 24, "salario_mediano": 4150.0, "n_salario": 59}, {"cbo": 212205, "ocupacao": "Engenheiro de aplicativos em computacao", "admissoes": 56, "desligamentos": 65, "saldo": -9, "salario_mediano": 9000.0, "n_salario": 56}, {"cbo": 212425, "ocupacao": "Arquiteto de soluções de tecnologia da informação", "admissoes": 45, "desligamentos": 52, "saldo": -7, "salario_mediano": 12636.0, "n_salario": 36}, {"cbo": 317105, "ocupacao": "Programador de internet", "admissoes": 25, "desligamentos": 27, "saldo": -2, "salario_mediano": 6566.0, "n_salario": 25}, {"cbo": 317120, "ocupacao": "Programador de multimidia", "admissoes": 17, "desligamentos": 6, "saldo": 11, "salario_mediano": 26000.0, "n_salario": 17}, {"cbo": 211205, "ocupacao": "Estatistico", "admissoes": 8, "desligamentos": 6, "saldo": 2, "salario_mediano": 5154.69, "n_salario": 8}, {"cbo": 212210, "ocupacao": "Engenheiro de equipamentos em computacao", "admissoes": 8, "desligamentos": 7, "saldo": 1, "salario_mediano": 12150.0, "n_salario": 8}, {"cbo": 211210, "ocupacao": "Estatistico (estatistica aplicada)", "admissoes": 5, "desligamentos": 3, "saldo": 2, "salario_mediano": 17000.0, "n_salario": 5}, {"cbo": 0, "ocupacao": "Todas de tecnologia e dados", "admissoes": 5599, "desligamentos": 4746, "saldo": 853, "salario_mediano": 5000.0, "n_salario": 4476}], "escolaridade": [{"ordem": 1, "escolaridade": "Até fundamental completo", "admissoes": 28607, "desligamentos": 27605, "saldo": 1002, "pct_admissoes": 11.2, "salario_mediano": 2102.0}, {"ordem": 2, "escolaridade": "Médio incompleto", "admissoes": 15247, "desligamentos": 13948, "saldo": 1299, "pct_admissoes": 6.0, "salario_mediano": 2021.0}, {"ordem": 3, "escolaridade": "Médio completo", "admissoes": 169496, "desligamentos": 166488, "saldo": 3008, "pct_admissoes": 66.2, "salario_mediano": 2120.71}, {"ordem": 4, "escolaridade": "Superior incompleto", "admissoes": 11832, "desligamentos": 10820, "saldo": 1012, "pct_admissoes": 4.6, "salario_mediano": 2449.0}, {"ordem": 5, "escolaridade": "Superior completo ou mais", "admissoes": 31016, "desligamentos": 31643, "saldo": -627, "pct_admissoes": 12.1, "salario_mediano": 4000.0}], "idade": [{"faixa_idade": "14 a 17", "admissoes": 5889, "desligamentos": 3328, "saldo": 2561, "pct_admissoes": 2.3, "salario_mediano": 1804.0}, {"faixa_idade": "18 a 24", "admissoes": 66503, "desligamentos": 59689, "saldo": 6814, "pct_admissoes": 26.0, "salario_mediano": 2102.0}, {"faixa_idade": "25 a 29", "admissoes": 43529, "desligamentos": 43913, "saldo": -384, "pct_admissoes": 17.0, "salario_mediano": 2200.0}, {"faixa_idade": "30 a 39", "admissoes": 65698, "desligamentos": 67687, "saldo": -1989, "pct_admissoes": 25.7, "salario_mediano": 2250.0}, {"faixa_idade": "40 a 49", "admissoes": 47346, "desligamentos": 47480, "saldo": -134, "pct_admissoes": 18.5, "salario_mediano": 2250.6}, {"faixa_idade": "50 a 64", "admissoes": 25490, "desligamentos": 26249, "saldo": -759, "pct_admissoes": 10.0, "salario_mediano": 2148.22}, {"faixa_idade": "65 ou mais", "admissoes": 1391, "desligamentos": 2098, "saldo": -707, "pct_admissoes": 0.5, "salario_mediano": 2117.47}], "municipios": [{"municipio": 350950, "municipio_nome": "Campinas", "admissoes": 256198, "desligamentos": 250504, "saldo": 5694, "saldo_pct_das_admissoes": 2.2, "pct_admissoes_rmc": 39.2, "salario_mediano": 2163.67}, {"municipio": 352050, "municipio_nome": "Indaiatuba", "admissoes": 57443, "desligamentos": 56637, "saldo": 806, "saldo_pct_das_admissoes": 1.4, "pct_admissoes_rmc": 8.8, "salario_mediano": 2291.95}, {"municipio": 350160, "municipio_nome": "Americana", "admissoes": 44819, "desligamentos": 45428, "saldo": -609, "saldo_pct_das_admissoes": -1.4, "pct_admissoes_rmc": 6.9, "salario_mediano": 2247.0}, {"municipio": 355240, "municipio_nome": "Sumaré", "admissoes": 42058, "desligamentos": 41750, "saldo": 308, "saldo_pct_das_admissoes": 0.7, "pct_admissoes_rmc": 6.4, "salario_mediano": 2113.0}, {"municipio": 351907, "municipio_nome": "Hortolândia", "admissoes": 32348, "desligamentos": 30719, "saldo": 1629, "saldo_pct_das_admissoes": 5.0, "pct_admissoes_rmc": 5.0, "salario_mediano": 2180.0}, {"municipio": 353650, "municipio_nome": "Paulínia", "admissoes": 32326, "desligamentos": 33791, "saldo": -1465, "saldo_pct_das_admissoes": -4.5, "pct_admissoes_rmc": 4.9, "salario_mediano": 2499.54}, {"municipio": 354580, "municipio_nome": "Santa Bárbara d'Oeste", "admissoes": 28818, "desligamentos": 29050, "saldo": -232, "saldo_pct_das_admissoes": -0.8, "pct_admissoes_rmc": 4.4, "salario_mediano": 2145.0}, {"municipio": 355620, "municipio_nome": "Valinhos", "admissoes": 25697, "desligamentos": 24889, "saldo": 808, "saldo_pct_das_admissoes": 3.1, "pct_admissoes_rmc": 3.9, "salario_mediano": 2271.74}, {"municipio": 352340, "municipio_nome": "Itatiba", "admissoes": 24196, "desligamentos": 22615, "saldo": 1581, "saldo_pct_das_admissoes": 6.5, "pct_admissoes_rmc": 3.7, "salario_mediano": 2270.0}, {"municipio": 355670, "municipio_nome": "Vinhedo", "admissoes": 19836, "desligamentos": 20431, "saldo": -595, "saldo_pct_das_admissoes": -3.0, "pct_admissoes_rmc": 3.0, "salario_mediano": 2285.8}, {"municipio": 353340, "municipio_nome": "Nova Odessa", "admissoes": 18460, "desligamentos": 18647, "saldo": -187, "saldo_pct_das_admissoes": -1.0, "pct_admissoes_rmc": 2.8, "salario_mediano": 2242.62}, {"municipio": 352470, "municipio_nome": "Jaguariúna", "admissoes": 18175, "desligamentos": 18277, "saldo": -102, "saldo_pct_das_admissoes": -0.6, "pct_admissoes_rmc": 2.8, "salario_mediano": 2352.09}, {"municipio": 353180, "municipio_nome": "Monte Mor", "admissoes": 12966, "desligamentos": 12095, "saldo": 871, "saldo_pct_das_admissoes": 6.7, "pct_admissoes_rmc": 2.0, "salario_mediano": 2189.97}, {"municipio": 351905, "municipio_nome": "Holambra", "admissoes": 10074, "desligamentos": 9086, "saldo": 988, "saldo_pct_das_admissoes": 9.8, "pct_admissoes_rmc": 1.5, "salario_mediano": 2034.34}, {"municipio": 351280, "municipio_nome": "Cosmópolis", "admissoes": 7923, "desligamentos": 6878, "saldo": 1045, "saldo_pct_das_admissoes": 13.2, "pct_admissoes_rmc": 1.2, "salario_mediano": 2189.97}, {"municipio": 353710, "municipio_nome": "Pedreira", "admissoes": 7920, "desligamentos": 8172, "saldo": -252, "saldo_pct_das_admissoes": -3.2, "pct_admissoes_rmc": 1.2, "salario_mediano": 2310.0}, {"municipio": 350380, "municipio_nome": "Artur Nogueira", "admissoes": 5967, "desligamentos": 6204, "saldo": -237, "saldo_pct_das_admissoes": -4.0, "pct_admissoes_rmc": 0.9, "salario_mediano": 2180.06}, {"municipio": 354800, "municipio_nome": "Santo Antônio de Posse", "admissoes": 4531, "desligamentos": 4274, "saldo": 257, "saldo_pct_das_admissoes": 5.7, "pct_admissoes_rmc": 0.7, "salario_mediano": 2195.0}, {"municipio": 351515, "municipio_nome": "Engenheiro Coelho", "admissoes": 2049, "desligamentos": 1994, "saldo": 55, "saldo_pct_das_admissoes": 2.7, "pct_admissoes_rmc": 0.3, "salario_mediano": 2158.04}, {"municipio": 353200, "municipio_nome": "Morungaba", "admissoes": 1359, "desligamentos": 1532, "saldo": -173, "saldo_pct_das_admissoes": -12.7, "pct_admissoes_rmc": 0.2, "salario_mediano": 2150.0}], "motivos": [{"tipomov": 40, "motivo": "Desligamento a pedido", "desligamentos": 104550, "pct": 41.7}, {"tipomov": 31, "motivo": "Desligamento por demissão sem justa causa", "desligamentos": 87920, "pct": 35.1}, {"tipomov": 43, "motivo": "Término contrato trabalho prazo determinado", "desligamentos": 44782, "pct": 17.9}, {"tipomov": 32, "motivo": "Desligamento por demissão com justa causa", "desligamentos": 10067, "pct": 4.0}, {"tipomov": 90, "motivo": "Desligamento por Acordo entre empregado e empregador", "desligamentos": 2119, "pct": 0.8}, {"tipomov": 60, "motivo": "Desligamento por morte", "desligamentos": 686, "pct": 0.3}, {"tipomov": 98, "motivo": "Desligamento de Tipo Ignorado", "desligamentos": 299, "pct": 0.1}, {"tipomov": 50, "motivo": "Desligamento por aposentadoria", "desligamentos": 74, "pct": 0.0}, {"tipomov": 33, "motivo": "Culpa Recíproca", "desligamentos": 7, "pct": 0.0}], "por_setor": [{"secao": "A", "posicao": 1, "cbo": 621005, "ocupacao": "Trabalhador agropecuario em geral", "admissoes": 161, "saldo": -26, "salario_mediano": 1923.0}, {"secao": "A", "posicao": 2, "cbo": 622020, "ocupacao": "Trabalhador volante da agricultura", "admissoes": 102, "saldo": 4, "salario_mediano": 1952.12}, {"secao": "A", "posicao": 3, "cbo": 622425, "ocupacao": "Trabalhador no cultivo de plantas ornamentais", "admissoes": 60, "saldo": -9, "salario_mediano": 1905.0}, {"secao": "A", "posicao": 4, "cbo": 784205, "ocupacao": "Alimentador de linha de producao", "admissoes": 37, "saldo": 5, "salario_mediano": 1900.0}, {"secao": "A", "posicao": 5, "cbo": 622505, "ocupacao": "Trabalhador no cultivo de arvores frutiferas", "admissoes": 33, "saldo": 3, "salario_mediano": 1900.0}, {"secao": "A", "posicao": 6, "cbo": 622405, "ocupacao": "Trabalhador no cultivo de flores e folhagens de corte", "admissoes": 31, "saldo": 6, "salario_mediano": 1900.0}, {"secao": "C", "posicao": 1, "cbo": 784205, "ocupacao": "Alimentador de linha de producao", "admissoes": 2196, "saldo": 97, "salario_mediano": 2240.0}, {"secao": "C", "posicao": 2, "cbo": 721215, "ocupacao": "Operador de maquinas-ferramenta convencionais", "admissoes": 770, "saldo": 275, "salario_mediano": 2534.7}, {"secao": "C", "posicao": 3, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 397, "saldo": -16, "salario_mediano": 2500.0}, {"secao": "C", "posicao": 4, "cbo": 521140, "ocupacao": "Atendente de lojas e mercados", "admissoes": 301, "saldo": -4, "salario_mediano": 2066.0}, {"secao": "C", "posicao": 5, "cbo": 811715, "ocupacao": "Confeccionador de pneumaticos", "admissoes": 287, "saldo": 95, "salario_mediano": 2480.3}, {"secao": "C", "posicao": 6, "cbo": 212405, "ocupacao": "Analista de desenvolvimento de sistemas", "admissoes": 251, "saldo": 73, "salario_mediano": 8286.81}, {"secao": "C", "posicao": 7, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 238, "saldo": -14, "salario_mediano": 2100.0}, {"secao": "C", "posicao": 8, "cbo": 862150, "ocupacao": "Operador de maquinas fixas, em geral", "admissoes": 219, "saldo": -61, "salario_mediano": 2840.0}, {"secao": "D", "posicao": 1, "cbo": 252105, "ocupacao": "Administrador", "admissoes": 114, "saldo": -9, "salario_mediano": 5731.04}, {"secao": "D", "posicao": 2, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 64, "saldo": 18, "salario_mediano": 3260.0}, {"secao": "D", "posicao": 3, "cbo": 313130, "ocupacao": "Tecnico eletricista", "admissoes": 40, "saldo": 6, "salario_mediano": 3327.0}, {"secao": "D", "posicao": 4, "cbo": 212405, "ocupacao": "Analista de desenvolvimento de sistemas", "admissoes": 35, "saldo": 6, "salario_mediano": 9170.89}, {"secao": "E", "posicao": 1, "cbo": 782510, "ocupacao": "Motorista de caminhao (rotas regionais e internacionais)", "admissoes": 70, "saldo": 8, "salario_mediano": 2821.84}, {"secao": "E", "posicao": 2, "cbo": 514225, "ocupacao": "Trabalhador de servicos de limpeza e conservacao de areas publicas", "admissoes": 40, "saldo": 7, "salario_mediano": 1856.7}, {"secao": "E", "posicao": 3, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 37, "saldo": 18, "salario_mediano": 1106.0}, {"secao": "E", "posicao": 4, "cbo": 821445, "ocupacao": "Preparador de sucata e aparas", "admissoes": 37, "saldo": 10, "salario_mediano": 1805.43}, {"secao": "E", "posicao": 5, "cbo": 514215, "ocupacao": "Varredor de rua", "admissoes": 36, "saldo": 14, "salario_mediano": 1856.7}, {"secao": "E", "posicao": 6, "cbo": 514205, "ocupacao": "Coletor de lixo domiciliar", "admissoes": 34, "saldo": -11, "salario_mediano": 2208.35}, {"secao": "F", "posicao": 1, "cbo": 717020, "ocupacao": "Servente de obras", "admissoes": 4504, "saldo": -166, "salario_mediano": 2189.97}, {"secao": "F", "posicao": 2, "cbo": 715210, "ocupacao": "Pedreiro", "admissoes": 1867, "saldo": -223, "salario_mediano": 2664.75}, {"secao": "F", "posicao": 3, "cbo": 724205, "ocupacao": "Montador de estruturas metalicas", "admissoes": 983, "saldo": 161, "salario_mediano": 2664.75}, {"secao": "F", "posicao": 4, "cbo": 732130, "ocupacao": "Instalador-reparador de redes telefonicas e de comunicacao de dados", "admissoes": 645, "saldo": -103, "salario_mediano": 2591.77}, {"secao": "F", "posicao": 5, "cbo": 716610, "ocupacao": "Pintor de obras", "admissoes": 578, "saldo": -103, "salario_mediano": 2664.75}, {"secao": "F", "posicao": 6, "cbo": 514325, "ocupacao": "Trabalhador da manutenção de edificações", "admissoes": 572, "saldo": 75, "salario_mediano": 2664.74}, {"secao": "F", "posicao": 7, "cbo": 715315, "ocupacao": "Armador de estrutura de concreto armado", "admissoes": 514, "saldo": -54, "salario_mediano": 2664.75}, {"secao": "F", "posicao": 8, "cbo": 715615, "ocupacao": "Eletricista de instalacoes", "admissoes": 503, "saldo": 14, "salario_mediano": 2801.98}, {"secao": "G", "posicao": 1, "cbo": 521110, "ocupacao": "Vendedor de comercio varejista", "admissoes": 9536, "saldo": -324, "salario_mediano": 2102.0}, {"secao": "G", "posicao": 2, "cbo": 521140, "ocupacao": "Atendente de lojas e mercados", "admissoes": 6322, "saldo": 233, "salario_mediano": 2102.0}, {"secao": "G", "posicao": 3, "cbo": 421125, "ocupacao": "Operador de caixa", "admissoes": 4614, "saldo": 316, "salario_mediano": 2102.0}, {"secao": "G", "posicao": 4, "cbo": 521125, "ocupacao": "Repositor de mercadorias", "admissoes": 3602, "saldo": 106, "salario_mediano": 2102.0}, {"secao": "G", "posicao": 5, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 1502, "saldo": 29, "salario_mediano": 2102.0}, {"secao": "G", "posicao": 6, "cbo": 354125, "ocupacao": "Assistente de vendas", "admissoes": 1451, "saldo": 33, "salario_mediano": 2102.0}, {"secao": "G", "posicao": 7, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 1356, "saldo": -124, "salario_mediano": 2348.0}, {"secao": "G", "posicao": 8, "cbo": 414125, "ocupacao": "Estoquista", "admissoes": 1308, "saldo": 192, "salario_mediano": 2102.0}, {"secao": "H", "posicao": 1, "cbo": 414140, "ocupacao": "Auxiliar de logistica", "admissoes": 1547, "saldo": 678, "salario_mediano": 2248.84}, {"secao": "H", "posicao": 2, "cbo": 783205, "ocupacao": "Carregador (aeronaves)", "admissoes": 1177, "saldo": -23, "salario_mediano": 1764.79}, {"secao": "H", "posicao": 3, "cbo": 782510, "ocupacao": "Motorista de caminhao (rotas regionais e internacionais)", "admissoes": 1090, "saldo": -98, "salario_mediano": 2772.48}, {"secao": "H", "posicao": 4, "cbo": 783225, "ocupacao": "Ajudante de motorista", "admissoes": 1070, "saldo": 86, "salario_mediano": 1953.01}, {"secao": "H", "posicao": 5, "cbo": 514110, "ocupacao": "Garagista", "admissoes": 700, "saldo": 41, "salario_mediano": 2107.83}, {"secao": "H", "posicao": 6, "cbo": 342535, "ocupacao": "Operador de atendimento aeroviario", "admissoes": 640, "saldo": 213, "salario_mediano": 2121.01}, {"secao": "H", "posicao": 7, "cbo": 782405, "ocupacao": "Motorista de onibus rodoviario", "admissoes": 602, "saldo": 78, "salario_mediano": 3500.0}, {"secao": "H", "posicao": 8, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 535, "saldo": 97, "salario_mediano": 1894.2}, {"secao": "I", "posicao": 1, "cbo": 513435, "ocupacao": "Atendente de lanchonete", "admissoes": 4867, "saldo": 255, "salario_mediano": 2021.0}, {"secao": "I", "posicao": 2, "cbo": 513505, "ocupacao": "Auxiliar nos serviços de alimentação", "admissoes": 4411, "saldo": 490, "salario_mediano": 2021.0}, {"secao": "I", "posicao": 3, "cbo": 514320, "ocupacao": "Faxineiro", "admissoes": 2217, "saldo": 404, "salario_mediano": 1933.2}, {"secao": "I", "posicao": 4, "cbo": 513205, "ocupacao": "Cozinheiro geral", "admissoes": 1916, "saldo": -75, "salario_mediano": 2248.5}, {"secao": "I", "posicao": 5, "cbo": 513405, "ocupacao": "Garcom", "admissoes": 1303, "saldo": -97, "salario_mediano": 2021.0}, {"secao": "I", "posicao": 6, "cbo": 521140, "ocupacao": "Atendente de lojas e mercados", "admissoes": 684, "saldo": 17, "salario_mediano": 2021.0}, {"secao": "I", "posicao": 7, "cbo": 513425, "ocupacao": "Copeiro", "admissoes": 548, "saldo": 106, "salario_mediano": 1940.0}, {"secao": "I", "posicao": 8, "cbo": 513415, "ocupacao": "Cumim", "admissoes": 445, "saldo": 107, "salario_mediano": 2021.0}, {"secao": "J", "posicao": 1, "cbo": 212405, "ocupacao": "Analista de desenvolvimento de sistemas", "admissoes": 1739, "saldo": 238, "salario_mediano": 7150.0}, {"secao": "J", "posicao": 2, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 419, "saldo": -13, "salario_mediano": 2462.24}, {"secao": "J", "posicao": 3, "cbo": 212420, "ocupacao": "Analista de suporte computacional", "admissoes": 373, "saldo": 45, "salario_mediano": 2721.6}, {"secao": "J", "posicao": 4, "cbo": 317210, "ocupacao": "Tecnico de apoio ao usuario de informatica (helpdesk)", "admissoes": 307, "saldo": -5, "salario_mediano": 2500.0}, {"secao": "J", "posicao": 5, "cbo": 317110, "ocupacao": "Programador de sistemas de informacao", "admissoes": 185, "saldo": -13, "salario_mediano": 4500.0}, {"secao": "J", "posicao": 6, "cbo": 142520, "ocupacao": "Gerente de projetos de tecnologia da informacao", "admissoes": 182, "saldo": -22, "salario_mediano": 13059.0}, {"secao": "J", "posicao": 7, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 153, "saldo": -1, "salario_mediano": 2155.0}, {"secao": "J", "posicao": 8, "cbo": 521110, "ocupacao": "Vendedor de comercio varejista", "admissoes": 139, "saldo": 16, "salario_mediano": 2000.0}, {"secao": "K", "posicao": 1, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 262, "saldo": 58, "salario_mediano": 2000.0}, {"secao": "K", "posicao": 2, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 247, "saldo": -26, "salario_mediano": 2544.0}, {"secao": "K", "posicao": 3, "cbo": 252105, "ocupacao": "Administrador", "admissoes": 211, "saldo": 27, "salario_mediano": 4800.0}, {"secao": "K", "posicao": 4, "cbo": 253215, "ocupacao": "Gerente de contas - pessoa fisica e juridica", "admissoes": 126, "saldo": -122, "salario_mediano": 7222.34}, {"secao": "K", "posicao": 5, "cbo": 322205, "ocupacao": "Tecnico de enfermagem", "admissoes": 108, "saldo": 25, "salario_mediano": 3235.95}, {"secao": "K", "posicao": 6, "cbo": 354125, "ocupacao": "Assistente de vendas", "admissoes": 75, "saldo": -2, "salario_mediano": 2043.0}, {"secao": "K", "posicao": 7, "cbo": 422315, "ocupacao": "Operador de telemarketing receptivo", "admissoes": 69, "saldo": 35, "salario_mediano": 1775.0}, {"secao": "K", "posicao": 8, "cbo": 422110, "ocupacao": "Recepcionista de consultorio medico ou dentario", "admissoes": 58, "saldo": 1, "salario_mediano": 1899.39}, {"secao": "L", "posicao": 1, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 125, "saldo": 5, "salario_mediano": 2429.31}, {"secao": "L", "posicao": 2, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 120, "saldo": 5, "salario_mediano": 2195.0}, {"secao": "L", "posicao": 3, "cbo": 514215, "ocupacao": "Varredor de rua", "admissoes": 59, "saldo": 29, "salario_mediano": 2025.0}, {"secao": "L", "posicao": 4, "cbo": 422105, "ocupacao": "Recepcionista, em geral", "admissoes": 58, "saldo": 1, "salario_mediano": 1900.0}, {"secao": "M", "posicao": 1, "cbo": 521115, "ocupacao": "Promotor de vendas", "admissoes": 798, "saldo": 57, "salario_mediano": 1929.0}, {"secao": "M", "posicao": 2, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 791, "saldo": 143, "salario_mediano": 2500.0}, {"secao": "M", "posicao": 3, "cbo": 413110, "ocupacao": "Auxiliar de contabilidade", "admissoes": 531, "saldo": 38, "salario_mediano": 2600.0}, {"secao": "M", "posicao": 4, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 519, "saldo": 124, "salario_mediano": 2100.0}, {"secao": "M", "posicao": 5, "cbo": 717020, "ocupacao": "Servente de obras", "admissoes": 419, "saldo": 147, "salario_mediano": 2189.97}, {"secao": "M", "posicao": 6, "cbo": 514320, "ocupacao": "Faxineiro", "admissoes": 333, "saldo": 41, "salario_mediano": 1945.93}, {"secao": "M", "posicao": 7, "cbo": 252210, "ocupacao": "Contador", "admissoes": 332, "saldo": 16, "salario_mediano": 4500.0}, {"secao": "M", "posicao": 8, "cbo": 422105, "ocupacao": "Recepcionista, em geral", "admissoes": 319, "saldo": 26, "salario_mediano": 1945.93}, {"secao": "N", "posicao": 1, "cbo": 514320, "ocupacao": "Faxineiro", "admissoes": 15386, "saldo": 1626, "salario_mediano": 1837.4}, {"secao": "N", "posicao": 2, "cbo": 784205, "ocupacao": "Alimentador de linha de producao", "admissoes": 12571, "saldo": -438, "salario_mediano": 2354.97}, {"secao": "N", "posicao": 3, "cbo": 517330, "ocupacao": "Vigilante", "admissoes": 4234, "saldo": 1552, "salario_mediano": 2271.74}, {"secao": "N", "posicao": 4, "cbo": 517410, "ocupacao": "Porteiro de edificios", "admissoes": 3841, "saldo": 284, "salario_mediano": 2031.57}, {"secao": "N", "posicao": 5, "cbo": 414140, "ocupacao": "Auxiliar de logistica", "admissoes": 3434, "saldo": -252, "salario_mediano": 2007.82}, {"secao": "N", "posicao": 6, "cbo": 422310, "ocupacao": "Operador de telemarketing ativo e receptivo", "admissoes": 2278, "saldo": 48, "salario_mediano": 1625.28}, {"secao": "N", "posicao": 7, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 1285, "saldo": 107, "salario_mediano": 2500.0}, {"secao": "N", "posicao": 8, "cbo": 422305, "ocupacao": "Operador de telemarketing ativo", "admissoes": 1157, "saldo": -304, "salario_mediano": 1625.28}, {"secao": "P", "posicao": 1, "cbo": 331110, "ocupacao": "Auxiliar de desenvolvimento infantil", "admissoes": 3976, "saldo": 1116, "salario_mediano": 2000.0}, {"secao": "P", "posicao": 2, "cbo": 514320, "ocupacao": "Faxineiro", "admissoes": 835, "saldo": 80, "salario_mediano": 2000.0}, {"secao": "P", "posicao": 3, "cbo": 231110, "ocupacao": "Professor de nivel superior na educacao infantil (zero a tres anos)", "admissoes": 552, "saldo": 93, "salario_mediano": 3193.8}, {"secao": "P", "posicao": 4, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 494, "saldo": 67, "salario_mediano": 2004.7}, {"secao": "P", "posicao": 5, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 376, "saldo": -17, "salario_mediano": 2500.0}, {"secao": "P", "posicao": 6, "cbo": 334105, "ocupacao": "Inspetor de alunos de escola privada", "admissoes": 251, "saldo": 51, "salario_mediano": 2090.0}, {"secao": "P", "posicao": 7, "cbo": 513505, "ocupacao": "Auxiliar nos serviços de alimentação", "admissoes": 247, "saldo": 46, "salario_mediano": 1959.73}, {"secao": "P", "posicao": 8, "cbo": 515325, "ocupacao": "Socioeducador", "admissoes": 209, "saldo": 136, "salario_mediano": 1900.0}, {"secao": "Q", "posicao": 1, "cbo": 322205, "ocupacao": "Tecnico de enfermagem", "admissoes": 2404, "saldo": 120, "salario_mediano": 3070.24}, {"secao": "Q", "posicao": 2, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 2307, "saldo": -179, "salario_mediano": 1533.56}, {"secao": "Q", "posicao": 3, "cbo": 422105, "ocupacao": "Recepcionista, em geral", "admissoes": 1514, "saldo": 197, "salario_mediano": 1983.0}, {"secao": "Q", "posicao": 4, "cbo": 516210, "ocupacao": "Cuidador de idosos", "admissoes": 1022, "saldo": 149, "salario_mediano": 1815.0}, {"secao": "Q", "posicao": 5, "cbo": 223505, "ocupacao": "Enfermeiro", "admissoes": 878, "saldo": 67, "salario_mediano": 4915.33}, {"secao": "Q", "posicao": 6, "cbo": 422110, "ocupacao": "Recepcionista de consultorio medico ou dentario", "admissoes": 695, "saldo": 38, "salario_mediano": 2000.0}, {"secao": "Q", "posicao": 7, "cbo": 514320, "ocupacao": "Faxineiro", "admissoes": 681, "saldo": 67, "salario_mediano": 1851.3}, {"secao": "Q", "posicao": 8, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 675, "saldo": 58, "salario_mediano": 2271.2}, {"secao": "R", "posicao": 1, "cbo": 422105, "ocupacao": "Recepcionista, em geral", "admissoes": 422, "saldo": 46, "salario_mediano": 1685.2}, {"secao": "R", "posicao": 2, "cbo": 514320, "ocupacao": "Faxineiro", "admissoes": 258, "saldo": 11, "salario_mediano": 1804.0}, {"secao": "R", "posicao": 3, "cbo": 224120, "ocupacao": "Preparador fisico", "admissoes": 244, "saldo": 17, "salario_mediano": 3060.0}, {"secao": "R", "posicao": 4, "cbo": 371410, "ocupacao": "Recreador", "admissoes": 115, "saldo": -2, "salario_mediano": 1822.67}, {"secao": "R", "posicao": 5, "cbo": 514325, "ocupacao": "Trabalhador da manutenção de edificações", "admissoes": 93, "saldo": -10, "salario_mediano": 1947.0}, {"secao": "R", "posicao": 6, "cbo": 377110, "ocupacao": "Atleta profissional de futebol", "admissoes": 86, "saldo": 10, "salario_mediano": 15000.0}, {"secao": "R", "posicao": 7, "cbo": 224105, "ocupacao": "Avaliador fisico", "admissoes": 61, "saldo": -1, "salario_mediano": 3238.4}, {"secao": "R", "posicao": 8, "cbo": 224140, "ocupacao": "Profissional de educação física na saúde", "admissoes": 61, "saldo": 17, "salario_mediano": 2992.2}, {"secao": "S", "posicao": 1, "cbo": 422105, "ocupacao": "Recepcionista, em geral", "admissoes": 364, "saldo": 30, "salario_mediano": 1903.9}, {"secao": "S", "posicao": 2, "cbo": 514320, "ocupacao": "Faxineiro", "admissoes": 226, "saldo": 30, "salario_mediano": 1863.75}, {"secao": "S", "posicao": 3, "cbo": 411005, "ocupacao": "Auxiliar de escritorio, em geral", "admissoes": 151, "saldo": 8, "salario_mediano": 1905.93}, {"secao": "S", "posicao": 4, "cbo": 411010, "ocupacao": "Assistente administrativo", "admissoes": 150, "saldo": -4, "salario_mediano": 2392.57}, {"secao": "S", "posicao": 5, "cbo": 521110, "ocupacao": "Vendedor de comercio varejista", "admissoes": 127, "saldo": -18, "salario_mediano": 1912.24}, {"secao": "S", "posicao": 6, "cbo": 517410, "ocupacao": "Porteiro de edificios", "admissoes": 115, "saldo": 4, "salario_mediano": 2247.07}, {"secao": "S", "posicao": 7, "cbo": 322130, "ocupacao": "Esteticista", "admissoes": 74, "saldo": -31, "salario_mediano": 2504.44}, {"secao": "S", "posicao": 8, "cbo": 515305, "ocupacao": "Educador social", "admissoes": 59, "saldo": 17, "salario_mediano": 2755.84}], "regressao": [{"ordem": 1, "escolaridade": "Até fundamental completo", "efeito_pct": -5.9, "ic95_min_pct": -6.2, "ic95_max_pct": -5.7, "referencia": 0}, {"ordem": 2, "escolaridade": "Médio incompleto", "efeito_pct": -5.3, "ic95_min_pct": -5.7, "ic95_max_pct": -5.0, "referencia": 0}, {"ordem": 3, "escolaridade": "Médio completo", "efeito_pct": 0.0, "ic95_min_pct": 0.0, "ic95_max_pct": 0.0, "referencia": 1}, {"ordem": 4, "escolaridade": "Superior incompleto", "efeito_pct": 14.5, "ic95_min_pct": 13.7, "ic95_max_pct": 15.2, "referencia": 0}, {"ordem": 5, "escolaridade": "Superior completo ou mais", "efeito_pct": 64.1, "ic95_min_pct": 63.0, "ic95_max_pct": 65.2, "referencia": 0}], "tec_diploma": [{"faixa": 3, "escolaridade": "Médio completo", "admissoes_tec": 790, "admissoes_outras": 161058, "mediana_tec": 2600.0, "mediana_outras": 2120.0, "diferenca": 480.0, "diferenca_ic95_min": 460.46, "diferenca_ic95_max": 580.0, "razao": 1.226, "razao_ic95_min": 1.217, "razao_ic95_max": 1.274, "p_mann_whitney": 9.787696258e-128, "prob_tec_ganha_mais": 0.747}, {"faixa": 4, "escolaridade": "Superior incompleto", "admissoes_tec": 938, "admissoes_outras": 9797, "mediana_tec": 3500.0, "mediana_outras": 2354.98, "diferenca": 1145.02, "diferenca_ic95_min": 980.18, "diferenca_ic95_max": 1232.37, "razao": 1.486, "razao_ic95_min": 1.415, "razao_ic95_max": 1.525, "p_mann_whitney": 1.050827352e-163, "prob_tec_ganha_mais": 0.769}, {"faixa": 5, "escolaridade": "Superior completo ou mais", "admissoes_tec": 2709, "admissoes_outras": 23637, "mediana_tec": 7000.0, "mediana_outras": 3783.24, "diferenca": 3216.76, "diferenca_ic95_min": 2911.0, "diferenca_ic95_max": 3300.0, "razao": 1.85, "razao_ic95_min": 1.77, "razao_ic95_max": 1.892, "p_mann_whitney": 0.0, "prob_tec_ganha_mais": 0.731}]}</script>
+<script>
+(function () {
+  "use strict";
+  document.documentElement.classList.add("com-js");
+  var D = JSON.parse(document.getElementById("dados").textContent);
+  var MEDIANA = D.mediana;
+  var calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ---------- formatação ----------
+  function num(v, casas) {
+    if (v === null || v === undefined) return "sem dado";
+    return v.toLocaleString("pt-BR", { minimumFractionDigits: casas || 0, maximumFractionDigits: casas || 0 });
+  }
+  function sinal(v) { return v === null || v === undefined ? "sem dado" : (v > 0 ? "+" : v < 0 ? "−" : "") + num(Math.abs(v)); }
+  function reais(v) { return v === null || v === undefined ? "sem dado" : "R$ " + num(v); }
+  function pct(v) { return v === null || v === undefined ? "sem dado" : num(v, 1) + "%"; }
+  var MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  function rotMes(m) { m = String(m); return MESES[+m.slice(4, 6) - 1] + "/" + m.slice(2, 4); }
+  function el(tag, cls, texto) { var e = document.createElement(tag); if (cls) e.className = cls; if (texto !== undefined) e.textContent = texto; return e; }
+
+  // ---------- dica flutuante (mouse, toque e teclado) ----------
+  var dica = document.getElementById("dica");
+  function mostrarDica(alvo, linhas, x, y) {
+    dica.textContent = "";
+    linhas.forEach(function (l, i) { dica.appendChild(el(i === 0 ? "b" : "div", null, l)); });
+    if (x === undefined) { var r = alvo.getBoundingClientRect(); x = r.left + Math.min(r.width / 2, 160); y = r.top; }
+    dica.classList.add("visivel");
+    var w = dica.offsetWidth, h = dica.offsetHeight;
+    var left = Math.min(Math.max(8, x - w / 2), window.innerWidth - w - 8);
+    var top = y - h - 12; if (top < 60) top = y + 22;
+    dica.style.transform = "translate(" + Math.round(left) + "px," + Math.round(top) + "px)";
+  }
+  function esconderDica() { dica.classList.remove("visivel"); }
+  function ligarDica(alvo, linhas) {
+    alvo.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") mostrarDica(alvo, linhas, e.clientX, e.clientY); });
+    alvo.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse") mostrarDica(alvo, linhas, e.clientX, e.clientY); });
+    alvo.addEventListener("pointerleave", esconderDica);
+    alvo.addEventListener("focus", function () { if (alvo.matches(":focus-visible")) mostrarDica(alvo, linhas); });
+    alvo.addEventListener("blur", esconderDica);
+  }
+  window.addEventListener("scroll", esconderDica, { passive: true });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") esconderDica(); });
+
+  // crescer do zero na primeira pintura (com "reduzir movimento", aparece pronto)
+  function crescer(barras, eixo) {
+    if (calmo) return;
+    barras.forEach(function (b) { b.dataset.final = b.style.transform || "none"; b.style.transform = eixo === "y" ? "scaleY(0)" : "scaleX(0)"; });
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      barras.forEach(function (b, i) { b.style.transitionDelay = Math.min(i * 18, 360) + "ms"; b.style.transform = b.dataset.final; });
+      setTimeout(function () { barras.forEach(function (b) { b.style.transitionDelay = ""; }); }, 900);
+    }); });
+  }
+
+  function alternar(grupo, aoMudar) {
+    var botoes = grupo.querySelectorAll(".chip");
+    botoes.forEach(function (b) {
+      b.addEventListener("click", function () {
+        botoes.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        aoMudar(b.dataset.medida || b.dataset.visao);
+      });
+    });
+  }
+
+  function legenda(alvo, partes) {
+    alvo.textContent = "";
+    partes.forEach(function (p) {
+      var s = el("span"); var i = el("i", p.classe || "");
+      if (p.cor) i.style.background = p.cor;
+      s.appendChild(i); s.appendChild(document.createTextNode(p.texto)); alvo.appendChild(s);
+    });
+  }
+
+  // ---------- barras horizontais que aceitam valor negativo ----------
+  // itens: [{nome, valor, rotulo, cinza, marcada, dica:[...], aoClicar}]
+  // referencia: valor de uma linha tracejada (ex.: mediana da cidade) ou null
+  function desenharBarras(lista, itens, referencia) {
+    lista.textContent = "";
+    var valores = itens.map(function (it) { return it.valor; });
+    var max = Math.max.apply(null, valores.concat(referencia || 0, 0));
+    var min = Math.min.apply(null, valores.concat(0));
+    var faixa = (max - min) || 1, zero = 100 * (-min) / faixa;
+    var cheias = [];
+    itens.forEach(function (it) {
+      var li = el("li");
+      var linha = el(it.aoClicar ? "button" : "div", "barra");
+      linha.dataset.nome = it.nome;
+      if (it.aoClicar) { linha.type = "button"; linha.addEventListener("click", it.aoClicar); }
+      else linha.tabIndex = 0;
+      linha.appendChild(el("span", "barra-nome", it.nome));
+      var trilho = el("span", "saldo-trilho");
+      var pos = it.valor >= 0;
+      var cheia = el("span", "saldo-cheia " + (pos ? "pos" : "neg") + (it.cinza && pos ? " neg-cor" : "") + (it.marcada ? " marcada" : ""));
+      if (it.cinza && pos) cheia.style.background = "var(--abaixo)";
+      var largura = 100 * Math.abs(it.valor) / faixa;
+      cheia.style.left = (pos ? zero : zero - largura) + "%";
+      cheia.style.width = Math.max(largura, 0.4) + "%";
+      trilho.appendChild(cheia);
+      if (min < 0) { var z = el("span", "saldo-zero"); z.style.left = zero + "%"; trilho.appendChild(z); }
+      if (referencia !== null && referencia !== undefined) { var m = el("span", "barra-media"); m.style.left = (zero + 100 * referencia / faixa) + "%"; trilho.appendChild(m); }
+      linha.appendChild(trilho);
+      linha.appendChild(el("span", "barra-valor", it.rotulo));
+      linha.appendChild(el("span", "so-leitor", ". " + it.dica.slice(1).join(". ")));
+      ligarDica(linha, it.dica);
+      li.appendChild(linha); lista.appendChild(li); cheias.push(cheia);
+    });
+    crescer(cheias, "x");
+  }
+
+  // ---------- 1. setores ----------
+  var MEDIDAS_SETOR = {
+    saldo: { titulo: "Saldo de empregos formais (admissões menos desligamentos)", fmt: sinal, ref: null },
+    admissoes: { titulo: "Admissões no período", fmt: function (v) { return num(v); }, ref: null },
+    salario_mediano: { titulo: "Salário mediano de entrada (traço: mediana da cidade)", fmt: reais, ref: MEDIANA },
+    giro: { titulo: "Giro: desligamentos para cada 100 admissões (traço: 100)", fmt: function (v) { return num(v, 1); }, ref: 100 }
+  };
+  var listaSetor = document.getElementById("graf-setor");
+  var sel = document.getElementById("sel-setor");
+  function desenharSetores(c) {
+    var m = MEDIDAS_SETOR[c];
+    var setores = D.setores.slice().sort(function (a, b) { return b[c] - a[c]; });
+    document.getElementById("setor-titulo").textContent = m.titulo + " · " + setores.length + " setores";
+    desenharBarras(listaSetor, setores.map(function (s, i) {
+      return {
+        nome: s.setor, valor: s[c], rotulo: m.fmt(s[c]),
+        cinza: c === "salario_mediano" ? s[c] < MEDIANA : c === "giro" ? s[c] >= 100 : false,
+        marcada: c === "saldo" && i === 0,
+        dica: [s.setor, num(s.admissoes) + " admissões, " + num(s.desligamentos) + " desligamentos", "Saldo " + sinal(s.saldo) + " · entrada " + reais(s.salario_mediano),
+               "Giro " + num(s.giro, 1) + " · saíram a pedido " + pct(s.pct_desl_a_pedido), "Clique para ver as ocupações"],
+        aoClicar: function () { escolherSetor(s.secao); }
+      };
+    }), m.ref);
+    marcarSetor();
+    var leg = document.getElementById("setor-legenda");
+    if (c === "saldo") legenda(leg, [{ cor: "var(--marca-texto)", texto: "maior saldo" }, { cor: "var(--cobalto)", texto: "mais vagas abertas que fechadas" }, { cor: "var(--abaixo)", texto: "mais vagas fechadas" }, { classe: "zero", texto: "zero" }]);
+    else if (c === "salario_mediano") legenda(leg, [{ cor: "var(--cobalto)", texto: "acima da mediana" }, { cor: "var(--abaixo)", texto: "abaixo da mediana" }, { classe: "tracejado", texto: "mediana da cidade: " + reais(MEDIANA) }]);
+    else if (c === "giro") legenda(leg, [{ cor: "var(--cobalto)", texto: "contratou mais do que desligou" }, { cor: "var(--abaixo)", texto: "desligou mais do que contratou" }, { classe: "tracejado", texto: "100 = troca empatada" }]);
+    else legenda(leg, [{ cor: "var(--cobalto)", texto: "admissões no período" }]);
+  }
+  function marcarSetor() {
+    listaSetor.querySelectorAll(".barra").forEach(function (b) {
+      var s = D.setores.find(function (x) { return x.setor === b.dataset.nome; });
+      b.classList.toggle("ativa", !!s && s.secao === sel.value);
+    });
+  }
+  alternar(document.getElementById("medida-setor"), desenharSetores);
+
+  // ---------- tabelas ordenáveis ----------
+  function tabelaOrdenavel(tabela, estado, redesenhar) {
+    tabela.querySelectorAll("th[data-campo]").forEach(function (th) {
+      th.querySelector("button").addEventListener("click", function () {
+        var campo = th.dataset.campo;
+        if (estado.campo === campo) estado.asc = !estado.asc;
+        else { estado.campo = campo; estado.asc = th.dataset.tipo === "texto"; }
+        redesenhar();
+      });
+    });
+  }
+  function marcarOrdem(tabela, estado) {
+    tabela.querySelectorAll("th[data-campo]").forEach(function (th) {
+      var ativo = th.dataset.campo === estado.campo;
+      if (ativo) th.setAttribute("aria-sort", estado.asc ? "ascending" : "descending"); else th.removeAttribute("aria-sort");
+      th.querySelector(".seta").textContent = ativo ? (estado.asc ? "▲" : "▼") : "";
+    });
+  }
+  function ordenar(lista, estado) {
+    var c = estado.campo, s = estado.asc ? 1 : -1;
+    return lista.slice().sort(function (a, b) {
+      var x = a[c], y = b[c];
+      if (x === null || x === undefined) return 1; if (y === null || y === undefined) return -1;
+      return (typeof x === "string" ? x.localeCompare(y, "pt-BR") : x - y) * s;
+    });
+  }
+  function celula(tr, texto, classe) { var td = el("td", classe, texto); tr.appendChild(td); return td; }
+
+  var tabSetor = document.getElementById("tab-setor"), ordSetor = { campo: "saldo", asc: false };
+  function desenharTabSetor() {
+    var corpo = tabSetor.tBodies[0]; corpo.textContent = "";
+    ordenar(D.setores, ordSetor).forEach(function (s) {
+      var tr = el("tr");
+      celula(tr, s.setor, "nome"); celula(tr, num(s.admissoes), "num"); celula(tr, num(s.desligamentos), "num");
+      celula(tr, sinal(s.saldo), "num " + (s.saldo >= 0 ? "pos" : "neg")); celula(tr, reais(s.salario_mediano), "num");
+      celula(tr, num(s.giro, 1), "num"); celula(tr, pct(s.pct_desl_a_pedido), "num");
+      corpo.appendChild(tr);
+    });
+    marcarOrdem(tabSetor, ordSetor);
+  }
+  tabelaOrdenavel(tabSetor, ordSetor, desenharTabSetor);
+
+  // ---------- 2. ferramenta de ocupações ----------
+  var busca = document.getElementById("busca-ocup"), soTec = document.getElementById("so-tec");
+  var tabOcup = document.getElementById("tab-ocup"), ordOcup = { campo: "saldo", asc: false };
+  var TEC = {}; D.ocupacoes.forEach(function (o) { if (o.tec_dados === 1) TEC[o.cbo] = true; });
+  D.tecnologia.forEach(function (o) { if (o.cbo) TEC[o.cbo] = true; });
+  D.setores.slice().sort(function (a, b) { return b.admissoes - a.admissoes; }).forEach(function (s) {
+    var o = el("option", null, s.setor); o.value = s.secao; sel.appendChild(o);
+  });
+  function semAcento(t) { return t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function desenharOcupacoes() {
+    var setor = sel.value, termo = semAcento(busca.value.trim());
+    var base = setor ? D.por_setor.filter(function (o) { return o.secao === setor; }) : D.ocupacoes;
+    if (soTec.checked && !setor) {
+      // no modo "só tecnologia", entram também as ocupações pequenas do grupo
+      base = D.tecnologia.filter(function (o) { return o.cbo !== 0; }).map(function (t) {
+        var o = D.ocupacoes.find(function (x) { return x.cbo === t.cbo; });
+        return o || { cbo: t.cbo, ocupacao: t.ocupacao, admissoes: t.admissoes, saldo: t.saldo, salario_mediano: t.salario_mediano, idade_mediana: null, pct_superior: null };
+      });
+    } else if (soTec.checked) base = base.filter(function (o) { return TEC[o.cbo]; });
+    var lista = base.filter(function (o) { return !termo || semAcento(o.ocupacao).indexOf(termo) >= 0; });
+    tabOcup.classList.toggle("por-setor", !!setor);
+    var corpo = tabOcup.tBodies[0]; corpo.textContent = "";
+    var nomeSetor = setor ? D.setores.find(function (s) { return s.secao === setor; }).setor : "";
+    document.getElementById("contagem").textContent = lista.length + (lista.length === 1 ? " ocupação" : " ocupações") + (setor ? " em " + nomeSetor : "");
+    if (!lista.length) {
+      var tr0 = el("tr"), td0 = el("td", "vazio", termo ? "Nenhuma ocupação com esse nome neste recorte. Apague a busca ou escolha outro setor." : "Nenhuma ocupação neste recorte tem admissões suficientes para entrar na tabela.");
+      td0.colSpan = 6; tr0.appendChild(td0); corpo.appendChild(tr0);
+    }
+    var maxSal = Math.max.apply(null, base.map(function (o) { return o.salario_mediano || 0; }).concat(MEDIANA));
+    ordenar(lista, ordOcup).forEach(function (o) {
+      var tr = el("tr");
+      var nome = celula(tr, o.ocupacao, "nome");
+      if (TEC[o.cbo]) nome.appendChild(el("span", "selo", "tec"));
+      celula(tr, num(o.admissoes), "num");
+      celula(tr, sinal(o.saldo), "num " + (o.saldo >= 0 ? "pos" : "neg"));
+      var td = celula(tr, reais(o.salario_mediano), "mini-barra");
+      if (o.salario_mediano) {
+        var t = el("span", "trilho"), f = el("span", o.salario_mediano < MEDIANA ? "abaixo" : "");
+        f.style.width = (100 * o.salario_mediano / maxSal) + "%"; var m = el("i"); m.style.left = (100 * MEDIANA / maxSal) + "%";
+        t.appendChild(f); t.appendChild(m); t.setAttribute("aria-hidden", "true"); td.appendChild(t);
+      }
+      celula(tr, o.idade_mediana === null || o.idade_mediana === undefined ? "sem dado" : num(o.idade_mediana) + " anos", "num so-todos");
+      celula(tr, pct(o.pct_superior), "num so-todos");
+      corpo.appendChild(tr);
+    });
+    marcarOrdem(tabOcup, ordOcup);
+    marcarSetor();
+  }
+  function escolherSetor(secao) {
+    sel.value = secao; busca.value = ""; desenharOcupacoes();
+    document.getElementById("ocupacoes").scrollIntoView({ behavior: calmo ? "auto" : "smooth", block: "start" });
+    sel.focus({ preventScroll: true });
+  }
+  sel.addEventListener("change", desenharOcupacoes);
+  busca.addEventListener("input", desenharOcupacoes);
+  soTec.addEventListener("change", desenharOcupacoes);
+  tabelaOrdenavel(tabOcup, ordOcup, desenharOcupacoes);
+
+  // ---------- 3. tecnologia e dados ----------
+  var MEDIDAS_TEC = {
+    admissoes: { titulo: "Admissões no período", fmt: function (v) { return num(v); }, ref: null },
+    salario_mediano: { titulo: "Salário mediano de entrada (traço: mediana da cidade)", fmt: reais, ref: MEDIANA },
+    saldo: { titulo: "Saldo (admissões menos desligamentos)", fmt: sinal, ref: null }
+  };
+  function desenharTec(c) {
+    var m = MEDIDAS_TEC[c];
+    var tec = D.tecnologia.filter(function (t) { return t.cbo !== 0 && t.admissoes >= 10 && t[c] !== null; })
+      .sort(function (a, b) { return b[c] - a[c]; });
+    document.getElementById("tec-titulo").textContent = m.titulo + " · ocupações com 10 admissões ou mais";
+    desenharBarras(document.getElementById("graf-tec"), tec.map(function (t) {
+      return {
+        nome: t.ocupacao, valor: t[c], rotulo: m.fmt(t[c]), cinza: c === "salario_mediano" && t[c] < MEDIANA,
+        dica: [t.ocupacao, num(t.admissoes) + " admissões · saldo " + sinal(t.saldo), "Entrada mediana " + reais(t.salario_mediano) + (t.n_salario ? " (" + num(t.n_salario) + " salários)" : "")]
+      };
+    }), m.ref);
+    legenda(document.getElementById("tec-legenda"), c === "salario_mediano"
+      ? [{ cor: "var(--cobalto)", texto: "acima da mediana da cidade" }, { cor: "var(--abaixo)", texto: "abaixo" }, { classe: "tracejado", texto: "mediana da cidade: " + reais(MEDIANA) }]
+      : c === "saldo" ? [{ cor: "var(--cobalto)", texto: "saldo positivo" }, { cor: "var(--abaixo)", texto: "saldo negativo" }, { classe: "zero", texto: "zero" }]
+      : [{ cor: "var(--cobalto)", texto: "admissões no período" }]);
+  }
+  alternar(document.getElementById("medida-tec"), desenharTec);
+
+  // ---------- 4. escolaridade e idade ----------
+  function desenharEsc(v) {
+    var lista = document.getElementById("graf-esc"), titulo = document.getElementById("esc-titulo"), leg = document.getElementById("esc-legenda");
+    if (v === "regressao") {
+      titulo.textContent = "Diferença no salário de entrada contra médio completo, no mesmo setor e na mesma faixa de idade";
+      desenharBarras(lista, D.regressao.map(function (r) {
+        return {
+          nome: r.escolaridade, valor: r.efeito_pct, rotulo: r.referencia ? "base" : (r.efeito_pct > 0 ? "+" : "") + num(r.efeito_pct, 1) + "%",
+          cinza: r.referencia === 1,
+          dica: [r.escolaridade, r.referencia ? "Grupo de comparação" : "Diferença estimada: " + num(r.efeito_pct, 1) + "%", r.referencia ? "" : "Intervalo de 95%: " + num(r.ic95_min_pct, 1) + "% a " + num(r.ic95_max_pct, 1) + "%"]
+        };
+      }), null);
+      legenda(leg, [{ cor: "var(--cobalto)", texto: "diferença estimada" }, { cor: "var(--abaixo)", texto: "médio completo (base)" }, { classe: "zero", texto: "zero" }]);
+      return;
+    }
+    var dados = v === "idade" ? D.idade : D.escolaridade;
+    titulo.textContent = v === "idade" ? "Salário mediano de entrada por faixa de idade (traço: mediana da cidade)" : "Salário mediano de entrada por escolaridade (traço: mediana da cidade)";
+    desenharBarras(lista, dados.map(function (d) {
+      var nome = v === "idade" ? d.faixa_idade + " anos" : d.escolaridade;
+      return {
+        nome: nome, valor: d.salario_mediano, rotulo: reais(d.salario_mediano), cinza: d.salario_mediano < MEDIANA,
+        dica: [nome, num(d.admissoes) + " admissões (" + pct(d.pct_admissoes) + " do total)", "Saldo " + sinal(d.saldo)]
+      };
+    }), MEDIANA);
+    legenda(leg, [{ cor: "var(--cobalto)", texto: "acima da mediana" }, { cor: "var(--abaixo)", texto: "abaixo da mediana" }, { classe: "tracejado", texto: "mediana da cidade: " + reais(MEDIANA) }]);
+  }
+  alternar(document.getElementById("visao-esc"), desenharEsc);
+
+  // ---------- 5. mês a mês e região ----------
+  var alvoMes = document.getElementById("graf-mes");
+  function desenharMes(v) {
+    alvoMes.textContent = "";
+    var titulo = document.getElementById("mes-titulo"), leg = document.getElementById("mes-legenda");
+    if (v === "municipios") {
+      titulo.textContent = "Saldo nos 20 municípios da Região Metropolitana de Campinas";
+      var ul = el("ul", "barras"); alvoMes.appendChild(ul);
+      desenharBarras(ul, D.municipios.slice().sort(function (a, b) { return b.saldo - a.saldo; }).map(function (m) {
+        return {
+          nome: m.municipio_nome, valor: m.saldo, rotulo: sinal(m.saldo), marcada: m.municipio === 350950,
+          dica: [m.municipio_nome, num(m.admissoes) + " admissões (" + pct(m.pct_admissoes_rmc) + " da região)", "Saldo " + sinal(m.saldo) + " · entrada " + reais(m.salario_mediano)]
+        };
+      }), null);
+      legenda(leg, [{ cor: "var(--marca-texto)", texto: "Campinas" }, { cor: "var(--cobalto)", texto: "saldo positivo" }, { cor: "var(--abaixo)", texto: "saldo negativo" }]);
+      return;
+    }
+    var campo = v === "rmc" ? "saldo_rmc" : "saldo";
+    titulo.textContent = v === "rmc" ? "Saldo mês a mês na Região Metropolitana de Campinas" : "Saldo mês a mês em Campinas";
+    var valores = D.mensal.map(function (m) { return m[campo]; });
+    var max = Math.max.apply(null, valores.concat(0)), min = Math.min.apply(null, valores.concat(0));
+    var faixa = (max - min) || 1, zeroTopo = 100 * max / faixa;
+    var lista = el("ul", "col-div"); lista.setAttribute("aria-label", titulo.textContent);
+    var eixo = el("ul", "eixo"); eixo.setAttribute("aria-hidden", "true");
+    var cheias = [];
+    D.mensal.forEach(function (m) {
+      var val = m[campo], pos = val >= 0, alt = 100 * Math.abs(val) / faixa;
+      var li = el("li"); li.tabIndex = 0;
+      var c = el("span", "col-cheia " + (pos ? "pos" : "neg"));
+      c.style.top = (pos ? zeroTopo - alt : zeroTopo) + "%"; c.style.height = Math.max(alt, 0.5) + "%";
+      c.setAttribute("aria-hidden", "true");
+      var r = el("span", "col-valor", sinal(val)); r.setAttribute("aria-hidden", "true");
+      if (pos) r.style.bottom = "calc(" + (100 - zeroTopo + alt) + "% + 4px)"; else r.style.top = "calc(" + (zeroTopo + alt) + "% + 4px)";
+      li.appendChild(c); li.appendChild(r);
+      var d = [rotMes(m.mes), "Saldo " + sinal(val)];
+      if (v === "campinas") d.push(num(m.admissoes) + " admissões, " + num(m.desligamentos) + " desligamentos", "Acumulado no período: " + sinal(m.saldo_acumulado));
+      li.appendChild(el("span", "so-leitor", d.join(". ")));
+      ligarDica(li, d);
+      lista.appendChild(li); cheias.push(c);
+      eixo.appendChild(el("li", null, rotMes(m.mes).replace("/", "\n")));
+    });
+    var z = el("span", "linha-zero"); z.style.top = zeroTopo + "%"; lista.appendChild(z);
+    alvoMes.appendChild(lista); alvoMes.appendChild(eixo);
+    crescer(cheias, "y");
+    legenda(leg, [{ cor: "var(--cobalto)", texto: "mês com saldo positivo" }, { cor: "var(--abaixo)", texto: "mês com saldo negativo" }]);
+  }
+  alternar(document.getElementById("visao-mes"), desenharMes);
+
+  // ---------- 0. resposta principal: halteres por escolaridade ----------
+  (function () {
+    var lista = document.getElementById("graf-diploma");
+    var linhas = D.tec_diploma.slice().sort(function (a, b) { return a.faixa - b.faixa; });
+    var max = Math.max.apply(null, linhas.map(function (r) { return r.mediana_outras + r.diferenca_ic95_max; })) * 1.08;
+    function x(v) { return (100 * v / max) + "%"; }
+    linhas.forEach(function (r) {
+      var li = el("li"); li.tabIndex = 0;
+      var nome = el("div", "halter-nome");
+      nome.appendChild(el("strong", null, r.escolaridade));
+      nome.appendChild(el("span", null, "+" + reais(r.diferenca)));
+      var t = el("div", "halter-trilho"); t.setAttribute("aria-hidden", "true");
+      var barra = el("span", "halter-barra"); barra.style.left = x(r.mediana_outras); barra.style.width = (100 * r.diferenca / max) + "%";
+      var ic = el("span", "halter-ic"); ic.style.left = x(r.mediana_outras + r.diferenca_ic95_min);
+      ic.style.width = Math.max(100 * (r.diferenca_ic95_max - r.diferenca_ic95_min) / max, 0.6) + "%";
+      var p1 = el("span", "halter-ponto outras"); p1.style.left = x(r.mediana_outras);
+      var p2 = el("span", "halter-ponto tec"); p2.style.left = x(r.mediana_tec);
+      t.appendChild(barra); t.appendChild(ic); t.appendChild(p1); t.appendChild(p2);
+      var d = [r.escolaridade, "Outras ocupações: " + reais(r.mediana_outras) + " (" + num(r.admissoes_outras) + " admissões)",
+               "Tecnologia e dados: " + reais(r.mediana_tec) + " (" + num(r.admissoes_tec) + " admissões)",
+               "Diferença: " + reais(r.diferenca) + ", intervalo de 95% de " + reais(r.diferenca_ic95_min) + " a " + reais(r.diferenca_ic95_max)];
+      li.appendChild(nome); li.appendChild(t); li.appendChild(el("span", "so-leitor", d.slice(1).join(". ")));
+      ligarDica(li, d);
+      lista.appendChild(li);
+    });
+    var esc = el("div", "halter-escala"); esc.setAttribute("aria-hidden", "true");
+    [0, max / 2, max].forEach(function (v) { esc.appendChild(el("span", null, reais(Math.round(v / 100) * 100))); });
+    lista.parentNode.insertBefore(esc, lista.nextSibling);
+  })();
+
+  desenharSetores("saldo"); desenharTabSetor(); desenharOcupacoes(); desenharTec("admissoes");
+  desenharEsc("salario"); desenharMes("campinas");
+})();
+</script>
+</body>
+</html>

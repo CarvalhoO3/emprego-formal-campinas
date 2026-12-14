@@ -1,0 +1,4 @@
+﻿faixa,escolaridade,admissoes_tec,admissoes_outras,mediana_tec,mediana_outras,diferenca,diferenca_ic95_min,diferenca_ic95_max,razao,razao_ic95_min,razao_ic95_max,p_mann_whitney,prob_tec_ganha_mais
+3,Médio completo,790,161058,2600.0,2120.0,480.0,460.46,580.0,1.226,1.217,1.274,9.78769625787811e-128,0.747
+4,Superior incompleto,938,9797,3500.0,2354.98,1145.02,980.18,1232.37,1.486,1.415,1.525,1.050827352185849e-163,0.769
+5,Superior completo ou mais,2709,23637,7000.0,3783.24,3216.76,2911.0,3300.0,1.85,1.77,1.892,0.0,0.731

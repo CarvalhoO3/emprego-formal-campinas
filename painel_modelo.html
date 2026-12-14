@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tecnologia paga quanto a mais na entrada? Emprego formal em Campinas | Luan Carvalho</title>
+<meta name="description" content="Com o mesmo diploma, quanto a mais ganha quem entra em tecnologia e dados em Campinas. Novo CAGED, $periodo, $admissoes admissões com carteira assinada.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='26' height='22' rx='2' fill='%231F6B4E'/%3E%3Cpath d='M8 12h16M8 17h10M8 22h6' stroke='%23FBF7EF' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Identidade deste painel: papel de contracheque (creme quente), tinta verde quase preta,
+   verde-garrafa para o que cresce e terracota só no dado que importa. Títulos em serifa
+   (Fraunces), texto em IBM Plex Sans e valores em IBM Plex Mono, como numa folha de pagamento.
+   Assinatura: o "contracheque" do topo, com a diferença e o intervalo de confiança desenhados. */
+:root {
+  --papel: #FBF7EF;
+  --papel-2: #F1EADC;
+  --folha: #FFFDF8;
+  --tinta: #1E2B24;
+  --grafite: #4F5A52;
+  --linha: rgba(30, 43, 36, 0.14);
+  --linha-forte: rgba(30, 43, 36, 0.34);
+  --cobalto: #1F6B4E;
+  --cobalto-escuro: #154D38;
+  --marca-texto: #B0452D;
+  --abaixo: #A89F91;
+
+  --fonte: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --serifa: "Fraunces", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --texto: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --pequeno: 0.875rem;
+  --mini: 0.8125rem;
+  --titulo: clamp(1.75rem, 1.3rem + 2vw, 2.6rem);
+  --display: clamp(2.1rem, 1.3rem + 3.4vw, 3.9rem);
+  --numero: clamp(1.6rem, 1.3rem + 1.3vw, 2.3rem);
+
+  --margem: clamp(1rem, 0.5rem + 2.6vw, 3rem);
+  --largura: 76rem;
+  --espaco-secao: clamp(3.5rem, 2.5rem + 4vw, 6rem);
+  --raio: 2px;
+
+  --saida: cubic-bezier(0.16, 1, 0.3, 1);
+  --rapido: 180ms;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4.5rem; }
+body {
+  margin: 0; background: var(--papel); color: var(--tinta);
+  font-family: var(--fonte); font-size: var(--texto); line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+/* números tabulares só onde os valores se alinham (nesta fonte a pontuação também fica larga) */
+td.num { font-variant-numeric: tabular-nums; }
+::selection { background: var(--marca-texto); color: #fff; }
+a { color: var(--cobalto); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--cobalto-escuro); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--cobalto); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { margin: 0; line-height: 1.08; font-family: var(--serifa); font-weight: 650; letter-spacing: -0.015em; text-wrap: balance; font-optical-sizing: auto; }
+.ind-valor, .barra-valor, td.num, .c-valor, .col-valor, .cq-valor, .cq-linha b { font-family: var(--mono); letter-spacing: -0.02em; }
+p { margin: 0 0 1em; max-width: 64ch; text-wrap: pretty; }
+.pular { position: absolute; left: 1rem; top: -4rem; z-index: 30; background: var(--tinta); color: var(--papel); padding: 0.75rem 1rem; text-decoration: none; }
+.pular:focus { top: 1rem; color: var(--papel); }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Cabeçalho */
+.cabecalho {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+  padding: 0.4rem var(--margem);
+  background: color-mix(in srgb, var(--papel) 86%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--linha);
+}
+.marca { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 44px; color: var(--tinta); text-decoration: none; font-weight: 700; white-space: nowrap; }
+.marca:hover { color: var(--tinta); }
+.marca small { font-size: 1em; font-weight: 500; color: var(--grafite); }
+.cabecalho nav ul { display: flex; margin: 0; padding: 0; list-style: none; }
+.cabecalho nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.7rem; color: var(--tinta); text-decoration: none; font-size: var(--pequeno); font-weight: 550; }
+.cabecalho nav a:hover { color: var(--cobalto); text-decoration: underline; }
+.nav-secao { display: none; }
+@media (min-width: 52rem) { .nav-secao { display: list-item; } }
+@media (max-width: 24rem) { .marca small { display: none; } }
+
+.miolo { max-width: var(--largura); margin: 0 auto; padding: 0 var(--margem); }
+
+/* Topo */
+.topo { padding: clamp(2rem, 1.5rem + 3vw, 4rem) 0 0; }
+.sobrelinha { margin: 0 0 0.9rem; font-size: var(--pequeno); font-weight: 600; color: var(--grafite); }
+.topo h1 { font-size: var(--display); line-height: 1.02; max-width: 18ch; margin-bottom: 1.1rem; }
+.lide { font-size: clamp(1.0625rem, 0.95rem + 0.6vw, 1.3125rem); line-height: 1.45; max-width: 52ch; }
+.grifo {
+  background: linear-gradient(transparent 62%, color-mix(in srgb, var(--marca-texto) 30%, transparent) 62%, color-mix(in srgb, var(--marca-texto) 30%, transparent) 94%, transparent 94%);
+  padding: 0 0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+
+/* Assinatura: de cada 100 reclamações */
+.cem { margin: 2.25rem 0 0; padding: clamp(1.25rem, 1rem + 1.5vw, 2rem); background: var(--folha); border: 1px solid var(--linha); border-radius: var(--raio); }
+.cem h2 { font-size: clamp(1.125rem, 1rem + 0.6vw, 1.5rem); letter-spacing: -0.02em; margin-bottom: 1.1rem; }
+.faixa { display: flex; gap: 2px; height: 3.25rem; border-radius: 4px; overflow: hidden; transform-origin: left; animation: crescer 900ms var(--saida) both; }
+.faixa > span { display: block; height: 100%; }
+.p-resolveu { background: var(--marca-texto); }
+.p-nao { background: var(--tinta); }
+.p-silencio { background: repeating-linear-gradient(135deg, var(--papel-2) 0 6px, #C5CBC0 6px 8px); box-shadow: inset 0 0 0 1px var(--linha); }
+@keyframes crescer { from { transform: scaleX(0); } to { transform: none; } }
+.faixa-legenda { display: grid; gap: 0.75rem 1.5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.faixa-legenda li { display: grid; grid-template-columns: 0.9rem 1fr; gap: 0.6rem; align-items: start; font-size: var(--pequeno); color: var(--grafite); line-height: 1.4; }
+.faixa-legenda i { width: 0.9rem; height: 0.9rem; border-radius: 2px; margin-top: 0.35rem; }
+.faixa-legenda b { display: block; font-size: 1.375rem; color: var(--tinta); letter-spacing: -0.02em; line-height: 1.15; }
+.cem-nota { margin: 1.1rem 0 0; padding-top: 1rem; border-top: 1px solid var(--linha); font-size: var(--pequeno); color: var(--grafite); max-width: none; }
+.cem-nota strong { color: var(--tinta); }
+@media (min-width: 40rem) { .faixa-legenda { grid-template-columns: repeat(3, 1fr); } }
+
+/* Indicadores */
+.indicadores { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr)); margin: 2rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--linha); }
+.indicadores li { display: grid; gap: 0.3rem; align-content: start; padding: 1.25rem 1.25rem 1.25rem 0; border-bottom: 1px solid var(--linha); }
+.ind-rotulo { font-size: var(--pequeno); font-weight: 600; color: var(--grafite); }
+.ind-valor { font-size: var(--numero); font-weight: 600; line-height: 1; }
+.ind-valor small { font-size: 0.5em; letter-spacing: 0; font-weight: 600; margin-left: 0.15em; }
+.ind-contexto { font-size: var(--mini); color: var(--grafite); line-height: 1.45; max-width: 28ch; }
+
+/* Seções: pergunta e resposta à esquerda, a prova à direita */
+.secao { display: grid; gap: 1.25rem 2.5rem; }
+.secao-cabeca .num { display: inline-block; font-family: var(--mono); font-size: var(--mini); font-weight: 600; color: var(--cobalto); margin-bottom: 0.7rem; padding: 0.1rem 0.45rem; border: 1px solid currentColor; letter-spacing: 0.04em; text-transform: uppercase; }
+.secao-cabeca h2 { font-size: var(--titulo); margin-bottom: 0.9rem; }
+.resposta { font-size: 1.0625rem; line-height: 1.5; max-width: 38ch; }
+.secao-cabeca .apoio { font-size: var(--pequeno); color: var(--grafite); max-width: 40ch; }
+.secao { border-top: 3px double var(--linha-forte); margin-top: var(--espaco-secao); padding-top: 1.75rem; }
+@media (min-width: 62rem) {
+  .secao-cabeca { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 3rem; align-items: start; }
+  .secao-cabeca .num, .secao-cabeca h2 { grid-column: 1; }
+  .secao-cabeca .resposta, .secao-cabeca .apoio { grid-column: 2; max-width: 60ch; }
+  .secao-cabeca h2 { grid-row: 2 / span 3; }
+}
+
+.painel { background: var(--folha); border: 1px solid var(--linha); border-radius: var(--raio); padding: clamp(1rem, 0.75rem + 1vw, 1.5rem); min-width: 0; }
+.painel-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1rem; margin-bottom: 1rem; }
+.painel-titulo { margin: 0 0 0.75rem; font-size: var(--pequeno); font-weight: 650; max-width: none; }
+.painel-titulo span { display: block; font-weight: 450; color: var(--grafite); }
+
+/* Controles */
+.alternar { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+.alternar legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.chip {
+  min-height: 44px; padding: 0 0.75rem; border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--tinta) 40%, transparent); background: transparent; color: var(--tinta);
+  font: inherit; font-size: var(--mini); font-weight: 600; cursor: pointer;
+  transition: background-color var(--rapido) var(--saida), color var(--rapido) var(--saida), transform var(--rapido) var(--saida), border-color var(--rapido);
+}
+.chip:hover { border-color: var(--tinta); }
+.chip:active { transform: scale(0.97); }
+.chip[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.opcao { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; font-size: var(--mini); color: var(--grafite); cursor: pointer; }
+.opcao input { width: 1.1rem; height: 1.1rem; accent-color: var(--cobalto); margin: 0; }
+.campo { display: grid; gap: 0.35rem; min-width: 0; }
+.campo label { font-size: var(--mini); font-weight: 650; color: var(--grafite); }
+select, input[type="search"] {
+  min-height: 44px; width: 100%; padding: 0 0.85rem;
+  font: inherit; font-size: 0.9375rem; color: var(--tinta);
+  background: var(--papel); border: 1.5px solid var(--linha-forte); border-radius: var(--raio);
+  transition: border-color var(--rapido);
+}
+select:hover, input[type="search"]:hover { border-color: var(--tinta); }
+
+/* Barras horizontais em HTML: crescem do zero e mudam de tamanho ao trocar a medida */
+.barras { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+.barra {
+  display: grid; grid-template-columns: minmax(0, 1fr) 4.5rem; gap: 0.15rem 0.75rem; align-items: center;
+  width: 100%; padding: 0.4rem 0.5rem; border: 0; border-radius: 4px; background: transparent;
+  font: inherit; color: inherit; text-align: left;
+  transition: background-color var(--rapido);
+}
+button.barra { cursor: pointer; }
+.barra:hover, .barra.ativa { background: var(--papel-2); }
+.barra.ativa .barra-nome { font-weight: 700; }
+.barra-nome { grid-column: 1 / -1; font-size: var(--mini); line-height: 1.3; }
+.barra-trilho { position: relative; height: 0.85rem; }
+.barra-cheia { position: absolute; inset: 0 auto 0 0; width: 100%; border-radius: 0 3px 3px 0; background: var(--cobalto); transform-origin: left; transition: transform 520ms var(--saida), background-color var(--rapido); }
+.barra-cheia.abaixo { background: var(--abaixo); }
+.barra-cheia.marcada { background: var(--marca-texto); box-shadow: inset 0 0 0 1.5px var(--tinta); }
+.barra-media { position: absolute; top: -0.3rem; bottom: -0.3rem; width: 0; border-left: 2px dashed var(--tinta); }
+.barra-valor { font-size: var(--pequeno); font-weight: 700; text-align: right; white-space: nowrap; }
+@media (min-width: 40rem) {
+  .barras.largas .barra { grid-template-columns: minmax(10rem, 16rem) minmax(0, 1fr) 4.5rem; }
+  .barras.largas .barra-nome { grid-column: auto; text-align: right; }
+}
+.legenda-media { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 1rem 0 0; font-size: var(--mini); color: var(--grafite); }
+.legenda-media span { display: inline-flex; align-items: center; gap: 0.45rem; }
+.legenda-media i { display: inline-block; width: 0.9rem; height: 0.7rem; border-radius: 2px; }
+.legenda-media i.tracejado { width: 0; height: 1rem; border-left: 2px dashed var(--tinta); border-radius: 0; }
+
+/* Colunas verticais (dias de resposta, meses) */
+.colunas { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; align-items: end; height: 15rem; margin: 0; padding: 1.5rem 0 0; list-style: none; border-bottom: 1px solid var(--linha-forte); }
+.coluna { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; border-radius: 3px 3px 0 0; }
+.coluna:hover .coluna-cheia, .coluna:focus-visible .coluna-cheia { filter: brightness(1.2); }
+.coluna-cheia { width: 100%; height: 100%; background: var(--cobalto); border-radius: 3px 3px 0 0; transform-origin: bottom; transition: transform 520ms var(--saida); }
+.coluna-cheia.fora { background: var(--abaixo); }
+.coluna-valor { position: absolute; left: 50%; transform: translateX(-50%); font-size: 0.6875rem; font-weight: 700; white-space: nowrap; }
+.coluna-valor.esconde-celular { display: none; }
+@media (min-width: 40rem) { .coluna-valor.esconde-celular { display: block; } }
+.eixo { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; margin: 0.35rem 0 0; padding: 0; list-style: none; font-size: 0.6875rem; color: var(--grafite); text-align: center; line-height: 1.2; white-space: pre-line; }
+.eixo-titulo { margin: 0.5rem 0 0; font-size: var(--mini); color: var(--grafite); text-align: center; max-width: none; }
+
+/* Dica flutuante */
+.dica {
+  position: fixed; z-index: 40; left: 0; top: 0; pointer-events: none; max-width: min(18rem, calc(100vw - 2rem));
+  padding: 0.6rem 0.75rem; border-radius: var(--raio); background: var(--tinta); color: var(--papel);
+  font-size: var(--mini); line-height: 1.45; box-shadow: 0 8px 24px rgba(24, 32, 45, 0.22);
+  opacity: 0; transition: opacity 120ms;
+}
+.dica.visivel { opacity: 1; }
+.dica b { display: block; font-size: var(--pequeno); margin-bottom: 0.15rem; }
+
+/* Comparador */
+.comparar-controles { display: grid; gap: 0.75rem; margin-bottom: 1.25rem; }
+@media (min-width: 44rem) { .comparar-controles { grid-template-columns: 2fr 1fr; align-items: end; } }
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.25rem), 1fr)); gap: 0.5rem; margin: 0 0 0.75rem; padding: 0; list-style: none; }
+.cartoes li { padding: 0.85rem 0.9rem; background: var(--papel); border-radius: 4px; }
+@media (min-width: 75rem) { .cartoes { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 30rem) { .cartoes { grid-template-columns: 1fr 1fr; } .cartoes li:first-child { grid-column: 1 / -1; } }
+.c-rotulo { display: block; font-size: var(--mini); color: var(--grafite); line-height: 1.3; }
+.c-valor { display: block; font-size: 1.5rem; font-weight: 750; letter-spacing: -0.03em; line-height: 1.2; margin: 0.2rem 0; }
+.c-geral { display: block; font-size: 0.75rem; color: var(--grafite); line-height: 1.4; }
+.sinal { font-weight: 700; color: var(--tinta); }
+.ranking { font-size: var(--pequeno); color: var(--grafite); margin: 0 0 1rem; max-width: none; }
+.ranking strong { color: var(--tinta); }
+
+/* Tabelas: cabeçalho fixo, números à direita, rolagem própria */
+.tabela-rolagem { overflow: auto; max-height: 34rem; border: 1px solid var(--linha); border-radius: 4px; background: var(--folha); }
+table { width: 100%; border-collapse: collapse; font-size: var(--mini); }
+thead th { position: sticky; top: 0; z-index: 1; background: var(--papel-2); text-align: left; font-weight: 650; color: var(--grafite); line-height: 1.25; padding: 0; border-bottom: 1px solid var(--linha-forte); }
+th button { display: flex; align-items: center; gap: 0.3rem; width: 100%; min-height: 44px; padding: 0.35rem 0.55rem; text-align: inherit; border: 0; background: transparent; font: inherit; color: inherit; cursor: pointer; }
+th button:hover, th[aria-sort] button { color: var(--tinta); }
+th .seta { display: inline-block; width: 0.8em; font-size: 0.8em; }
+th.num, td.num { text-align: right; }
+th.num button { justify-content: flex-end; }
+td { padding: 0.5rem 0.55rem; border-bottom: 1px solid var(--linha); vertical-align: middle; }
+tbody tr:hover { background: var(--papel); }
+td.nome { min-width: 9rem; }
+td.mini-barra { min-width: 6.5rem; font-weight: 650; }
+.trilho { position: relative; display: block; height: 0.5rem; margin-top: 0.3rem; background: var(--papel-2); border-radius: 2px; }
+.trilho > span { position: absolute; inset: 0 auto 0 0; border-radius: 2px; background: var(--cobalto); }
+.trilho > span.abaixo { background: var(--abaixo); }
+.trilho > i { position: absolute; top: -3px; bottom: -3px; border-left: 2px solid var(--tinta); }
+.vazio { padding: 1.5rem 0.75rem; text-align: center; color: var(--grafite); }
+.nota-tabela { margin: 0.75rem 0 0; font-size: 0.75rem; color: var(--grafite); max-width: none; }
+details.ver-tabela { margin-top: 1.25rem; border-top: 1px solid var(--linha); }
+details.ver-tabela summary { display: flex; align-items: center; min-height: 44px; font-size: var(--pequeno); font-weight: 600; color: var(--cobalto); cursor: pointer; }
+details.ver-tabela summary:hover { text-decoration: underline; }
+
+/* Imagens de reserva: aparecem só sem JavaScript */
+.reserva-img { display: block; width: 100%; height: auto; border-radius: 4px; outline: 1px solid rgba(0, 0, 0, 0.1); outline-offset: -1px; }
+.com-js .reserva-img { display: none; }
+
+/* Como foi feito */
+.feito { display: grid; margin: 0; }
+.feito > div { display: grid; gap: 0.2rem 2rem; padding: 1rem 0; border-top: 1px solid var(--linha); }
+.feito > div:last-child { border-bottom: 1px solid var(--linha); }
+.feito dt { font-weight: 700; }
+.feito dd { margin: 0; color: var(--grafite); }
+@media (min-width: 40rem) { .feito > div { grid-template-columns: 9rem 1fr; } }
+.acoes { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+.botao {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1.15rem;
+  border: 1.5px solid var(--tinta); border-radius: 999px; color: var(--tinta); background: transparent;
+  font-weight: 600; font-size: var(--pequeno); text-decoration: none;
+  transition: background-color var(--rapido) var(--saida), color var(--rapido) var(--saida), transform var(--rapido) var(--saida);
+}
+.botao:hover { background: var(--tinta); color: var(--papel); text-decoration: none; }
+.botao:active { transform: scale(0.97); }
+.botao-principal { background: var(--cobalto); border-color: var(--cobalto); color: #fff; }
+.botao-principal:hover { background: var(--cobalto-escuro); border-color: var(--cobalto-escuro); color: #fff; }
+
+.rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; margin-top: var(--espaco-secao); padding: 1.5rem 0 2rem; border-top: 1px solid var(--linha); color: var(--grafite); font-size: var(--mini); }
+.rodape p { margin: 0; max-width: 70ch; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
+}
+@media print {
+  .cabecalho, .alternar, .comparar-controles, .acoes { display: none; }
+  .tabela-rolagem { max-height: none; overflow: visible; }
+}
+/* ---- próprios deste painel ---- */
+.p-novas { background: var(--marca-texto); }
+.p-repoe { background: var(--tinta); }
+.faixa-legenda.duas { grid-template-columns: 1fr; }
+@media (min-width: 40rem) { .faixa-legenda.duas { grid-template-columns: repeat(2, 1fr); } }
+
+/* barras de saldo: crescem para a direita (saldo positivo) ou para a esquerda (negativo) */
+.saldo-trilho { position: relative; height: 0.85rem; }
+.saldo-cheia { position: absolute; top: 0; bottom: 0; background: var(--cobalto); transition: transform 520ms var(--saida); }
+.saldo-cheia.pos { border-radius: 0 3px 3px 0; transform-origin: left; }
+.saldo-cheia.neg { border-radius: 3px 0 0 3px; transform-origin: right; background: var(--abaixo); }
+.saldo-cheia.marcada { background: var(--marca-texto); box-shadow: inset 0 0 0 1.5px var(--tinta); }
+.saldo-zero { position: absolute; top: -0.3rem; bottom: -0.3rem; width: 0; border-left: 1.5px solid var(--tinta); }
+.legenda-media i.zero { width: 0; height: 1rem; border-left: 1.5px solid var(--tinta); border-radius: 0; }
+
+/* colunas com valores negativos (saldo mês a mês) */
+.col-div { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; height: 15rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.col-div li { position: relative; height: 100%; }
+.col-div li:hover .col-cheia, .col-div li:focus-visible .col-cheia { filter: brightness(1.2); }
+.col-cheia { position: absolute; left: 0; right: 0; background: var(--cobalto); transition: transform 520ms var(--saida); }
+.col-cheia.pos { border-radius: 3px 3px 0 0; transform-origin: bottom; }
+.col-cheia.neg { border-radius: 0 0 3px 3px; transform-origin: top; background: var(--abaixo); }
+.col-div .linha-zero { position: absolute; left: 0; right: 0; border-top: 1.5px solid var(--tinta); pointer-events: none; }
+.col-valor { position: absolute; left: 50%; transform: translateX(-50%); font-size: 0.6875rem; font-weight: 700; white-space: nowrap; display: none; }
+@media (min-width: 40rem) { .col-valor { display: block; } }
+
+/* ferramenta de ocupações */
+.busca-controles { display: grid; gap: 0.75rem; margin-bottom: 1rem; }
+@media (min-width: 44rem) { .busca-controles { grid-template-columns: 1.4fr 1fr; align-items: end; } }
+.busca-linha2 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin-bottom: 0.75rem; }
+.contagem { font-size: var(--mini); color: var(--grafite); margin: 0; max-width: none; }
+table.por-setor .so-todos { display: none; }
+.selo { display: inline-block; margin-left: 0.4rem; padding: 0 0.4rem; border-radius: 3px; background: var(--marca-texto); color: var(--tinta); font-size: 0.6875rem; font-weight: 700; vertical-align: 0.1em; }
+td.pos { font-weight: 650; }
+td.neg { color: var(--grafite); }
+
+/* recomendação */
+.recomendo { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 52rem) { .recomendo { grid-template-columns: 1fr 1fr; } }
+.recomendo > li { background: var(--folha); border: 1px solid var(--linha); border-radius: var(--raio); padding: clamp(1rem, 0.75rem + 1vw, 1.5rem); }
+.recomendo h3 { font-size: 1.25rem; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+.recomendo ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; }
+.recomendo li li { font-size: var(--pequeno); color: var(--tinta); line-height: 1.5; }
+.recomendo li li::marker { font-weight: 700; color: var(--cobalto); }
+.aviso { margin: 1rem 0 0; font-size: var(--mini); color: var(--grafite); max-width: 70ch; }
+/* ---- contracheque do topo ---- */
+.cheque { margin: 2rem 0 0; background: var(--folha); border: 1px solid var(--linha-forte); box-shadow: 6px 6px 0 var(--papel-2); }
+.cq-cabeca { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; padding: 0.7rem 1.1rem; border-bottom: 1px dashed var(--linha-forte); font-family: var(--mono); font-size: 0.75rem; color: var(--grafite); text-transform: uppercase; letter-spacing: 0.05em; }
+.cq-corpo { display: grid; gap: 1.5rem; padding: clamp(1.1rem, 0.8rem + 1.5vw, 2rem); }
+@media (min-width: 56rem) { .cq-corpo { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem; } }
+.cq-pergunta { font-family: var(--serifa); font-size: clamp(1.2rem, 1rem + 0.8vw, 1.6rem); line-height: 1.25; margin: 0 0 1rem; }
+.cq-valor { display: block; font-size: clamp(2.6rem, 1.8rem + 3.5vw, 4.4rem); font-weight: 600; color: var(--marca-texto); line-height: 1; margin: 0.2rem 0 0.6rem; }
+.cq-sub { font-size: var(--pequeno); color: var(--grafite); max-width: 44ch; }
+.cq-linhas { margin: 0; padding: 0; list-style: none; font-size: var(--pequeno); }
+.cq-linha { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px dotted var(--linha-forte); }
+.cq-linha b { font-weight: 600; white-space: nowrap; }
+.cq-linha.total { border-bottom: 0; border-top: 2px solid var(--tinta); margin-top: 0.2rem; font-weight: 700; }
+.cq-linha.total b { color: var(--marca-texto); }
+/* halteres: mesma escolaridade, duas medianas */
+.halteres { margin: 0; padding: 0; list-style: none; display: grid; gap: 1.1rem; }
+.halter-nome { display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; font-size: var(--mini); margin-bottom: 0.35rem; }
+.halter-nome span { color: var(--grafite); font-family: var(--mono); }
+.halter-trilho { position: relative; height: 1.6rem; border-bottom: 1px solid var(--linha); }
+.halter-barra { position: absolute; top: 0.62rem; height: 0.36rem; background: var(--papel-2); border-radius: 1px; }
+.halter-ic { position: absolute; top: 0.35rem; height: 0.9rem; border-left: 1.5px solid var(--marca-texto); border-right: 1.5px solid var(--marca-texto); background: color-mix(in srgb, var(--marca-texto) 18%, transparent); }
+.halter-ponto { position: absolute; top: 0.4rem; width: 0.8rem; height: 0.8rem; margin-left: -0.4rem; border-radius: 50%; border: 2px solid var(--folha); }
+.halter-ponto.outras { background: var(--abaixo); }
+.halter-ponto.tec { background: var(--cobalto); }
+.halter-escala { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 0.6875rem; color: var(--grafite); margin-top: 0.3rem; }
+.legenda-media i.ic { background: color-mix(in srgb, var(--marca-texto) 18%, transparent); border-left: 1.5px solid var(--marca-texto); border-right: 1.5px solid var(--marca-texto); border-radius: 0; }
+.cq-rodape { padding: 0.8rem 1.1rem; border-top: 1px dashed var(--linha-forte); font-size: var(--mini); color: var(--grafite); }
+.cq-rodape p { max-width: none; margin: 0; }
+</style>
+<noscript><style>.so-com-js { display: none !important; }</style></noscript>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho">
+  <a class="marca" href="https://carvalhoo3.github.io/" aria-label="Luan Carvalho, voltar ao portfólio">
+    <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2" fill="#1F6B4E"/><path d="M8 12h16M8 17h10M8 22h6" stroke="#FBF7EF" stroke-width="2.4"/></svg>
+    <span>Luan Carvalho <small>· portfólio</small></span>
+  </a>
+  <nav aria-label="Seções do painel">
+    <ul>
+      <li class="nav-secao"><a href="#resposta">Resposta</a></li>
+      <li class="nav-secao"><a href="#setores">Setores</a></li>
+      <li class="nav-secao"><a href="#ocupacoes">Ocupações</a></li>
+      <li class="nav-secao"><a href="#recomendacao">O que fazer</a></li>
+      <li><a href="https://github.com/CarvalhoO3/emprego-formal-campinas">Código</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo" class="miolo">
+  <section class="topo" aria-labelledby="titulo">
+    <h1 id="titulo">Com o mesmo diploma, quanto a mais paga entrar em tecnologia em Campinas?</h1>
+    <p class="lide">Olhei as $admissoes admissões com carteira assinada de Campinas de $periodo no Novo CAGED. Para quem tem superior completo, entrar numa ocupação de tecnologia e dados rendeu <span class="grifo">$td_sup_dif a mais de salário mediano</span> do que entrar em qualquer outra.</p>
+
+    <div class="cheque" id="resposta" role="group" aria-labelledby="cq-titulo">
+      <div class="cq-cabeca" aria-hidden="true"><span>Campinas/SP · admissões de jornada cheia</span><span>competências $periodo</span></div>
+      <div class="cq-corpo">
+        <div>
+          <h2 class="cq-pergunta" id="cq-titulo">Superior completo, salário mediano de entrada</h2>
+          <ul class="cq-linhas">
+            <li class="cq-linha"><span>Outras ocupações ($td_sup_n_outras admissões)</span><b>$td_sup_outras</b></li>
+            <li class="cq-linha"><span>Tecnologia e dados ($td_sup_n_tec admissões)</span><b>$td_sup_tec</b></li>
+            <li class="cq-linha total"><span>Diferença</span><b>+$td_sup_dif</b></li>
+          </ul>
+          <p class="cq-sub" style="margin-top:1rem">Intervalo de 95% por bootstrap ($td_repeticoes reamostragens): <strong>$td_sup_dif_min a $td_sup_dif_max</strong>. Teste de Mann-Whitney: $td_sup_p. Numa dupla sorteada ao acaso, o salário de tecnologia é o maior em $td_sup_prob% das vezes.</p>
+        </div>
+        <div>
+          <p class="painel-titulo">Mediana de entrada por escolaridade <span>Ponto cinza: outras ocupações. Ponto verde: tecnologia e dados. Faixa terracota: intervalo de 95% da diferença, contado a partir da mediana das outras.</span></p>
+          <ul class="halteres" id="graf-diploma" aria-label="Salário mediano de entrada por escolaridade, tecnologia contra outras ocupações"></ul>
+          <img class="reserva-img" src="graficos/tecnologia_mesmo_diploma.png" alt="Salário mediano de entrada em Campinas por escolaridade: tecnologia e dados contra outras ocupações" loading="lazy">
+        </div>
+      </div>
+      <div class="cq-rodape"><p>Por que no mesmo diploma: $td_pct_sup_tec% dos admitidos de tecnologia têm superior completo, contra $td_pct_sup_outras% nas outras ocupações. Na regressão com setor, idade e escolaridade iguais, tecnologia sai $reg_tec% acima (intervalo de 95%: $reg_tec_min% a $reg_tec_max%).</p></div>
+    </div>
+
+    <div class="cem" role="group" aria-labelledby="cem-titulo">
+      <h2 id="cem-titulo">De cada 100 admissões em Campinas</h2>
+      <div class="faixa" aria-hidden="true">
+        <span class="p-novas" style="flex: $saldo_pct_css"></span>
+        <span class="p-repoe" style="flex: $repoe_pct_css"></span>
+      </div>
+      <ul class="faixa-legenda duas">
+        <li><i class="p-novas"></i><span><b>$saldo_pct</b> viraram vaga nova (o saldo do período)</span></li>
+        <li><i class="p-repoe"></i><span><b>$repoe_pct</b> repuseram alguém que saiu</span></li>
+      </ul>
+      <p class="cem-nota">Quase toda contratação é reposição. Por isso este painel olha o <strong>saldo</strong> (admissões menos desligamentos) para dizer onde o emprego cresce, e o volume de admissões para dizer onde há mais portas abertas.</p>
+    </div>
+
+    <ul class="indicadores" aria-label="Indicadores do período">
+      <li><span class="ind-rotulo">Saldo de empregos formais</span><span class="ind-valor">$saldo</span><span class="ind-contexto">Na Região Metropolitana inteira: $rmc_saldo. Campinas teve $campinas_pct_rmc% das admissões da região.</span></li>
+      <li><span class="ind-rotulo">Salário mediano de entrada</span><span class="ind-valor">$salario_mediano</span><span class="ind-contexto">Metade dos admitidos em jornada de 30 horas ou mais entrou ganhando menos que isso.</span></li>
+      <li><span class="ind-rotulo">Tecnologia e dados</span><span class="ind-valor">$tec_salario</span><span class="ind-contexto">Salário mediano de entrada, $tec_vezes vezes a mediana da cidade, em $tec_admissoes admissões.</span></li>
+      <li><span class="ind-rotulo">Jovens de 18 a 24 anos</span><span class="ind-valor">$jovens_pct<small>%</small></span><span class="ind-contexto">das admissões, com entrada mediana de $jovens_salario.</span></li>
+      <li><span class="ind-rotulo">Saíram a pedido</span><span class="ind-valor">$pct_desl_a_pedido<small>%</small></span><span class="ind-contexto">dos desligamentos foram pedido do trabalhador; $pct_sem_justa_causa% foram sem justa causa.</span></li>
+    </ul>
+  </section>
+
+  <section class="secao" id="setores" aria-labelledby="s1">
+    <div class="secao-cabeca">
+      <span class="num">01 · setores</span>
+      <h2 id="s1">Que setores mais abrem vagas?</h2>
+      <p class="resposta"><strong>$setor_top</strong> teve o maior saldo ($setor_top_saldo), seguido de $setor_seg ($setor_seg_saldo). O menor foi $setor_pior ($setor_pior_saldo).</p>
+      <p class="apoio">Entre os setores com mil admissões ou mais, a maior entrada mediana é a de $setor_paga ($setor_paga_salario).</p>
+      <p class="apoio so-com-js">Troque a medida para ver admissões, salário de entrada e giro. Toque num setor para abrir as ocupações dele.</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="medida-setor">
+          <legend>Medida do gráfico de setores</legend>
+          <button type="button" class="chip" data-medida="saldo" aria-pressed="true">Saldo</button>
+          <button type="button" class="chip" data-medida="admissoes" aria-pressed="false">Admissões</button>
+          <button type="button" class="chip" data-medida="salario_mediano" aria-pressed="false">Salário de entrada</button>
+          <button type="button" class="chip" data-medida="giro" aria-pressed="false">Giro</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="setor-titulo" aria-live="polite"></p>
+      <ul class="barras largas" id="graf-setor" aria-describedby="setor-titulo"></ul>
+      <div class="legenda-media so-com-js" id="setor-legenda"></div>
+      <img class="reserva-img" src="graficos/saldo_por_setor.png" alt="Saldo de empregos formais por setor em Campinas, com o salário mediano de entrada" loading="lazy">
+      <details class="ver-tabela so-com-js">
+        <summary>Ver todos os setores em tabela</summary>
+        <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Tabela de setores, com rolagem">
+          <table id="tab-setor">
+            <caption class="so-leitor">Setores de Campinas com 100 admissões ou mais. Use os botões do cabeçalho para ordenar.</caption>
+            <thead><tr>
+              <th scope="col" data-campo="setor" data-tipo="texto"><button type="button">Setor<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="admissoes"><button type="button">Admissões<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="desligamentos"><button type="button">Desligamentos<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="saldo"><button type="button">Saldo<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="salario_mediano"><button type="button">Entrada (mediana)<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="giro"><button type="button">Giro<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="pct_desl_a_pedido"><button type="button">Saíram a pedido<span class="seta" aria-hidden="true"></span></button></th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="nota-tabela">Giro = desligamentos para cada 100 admissões. Perto de 100, o setor contrata muito mas também perde quase o mesmo tanto.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="secao" id="ocupacoes" aria-labelledby="s2">
+    <div class="secao-cabeca">
+      <span class="num">02 · busca de ocupação</span>
+      <h2 id="s2">Que ocupações contratam, e quanto pagam?</h2>
+      <p class="resposta"><strong>$ocup_top</strong> lidera o saldo ($ocup_top_saldo, entrada de $ocup_top_salario). Entre as que crescem e pagam acima da mediana, se destacam $ocup_boa ($ocup_boa_salario) e $ocup_boa2 ($ocup_boa2_salario).</p>
+      <p class="apoio">Busque a sua ocupação ou escolha um setor. A barra da coluna de salário mostra a distância até a mediana da cidade ($salario_mediano, o traço escuro).</p>
+    </div>
+    <div class="painel">
+      <div class="so-com-js">
+        <div class="busca-controles">
+          <div class="campo">
+            <label for="busca-ocup">Buscar ocupação</label>
+            <input type="search" id="busca-ocup" placeholder="Ex.: analista, vendedor, enfermeiro" autocomplete="off">
+          </div>
+          <div class="campo">
+            <label for="sel-setor">Setor</label>
+            <select id="sel-setor"><option value="">Todos os setores</option></select>
+          </div>
+        </div>
+        <div class="busca-linha2">
+          <label class="opcao"><input type="checkbox" id="so-tec"> Só tecnologia e dados</label>
+          <p class="contagem" id="contagem" aria-live="polite"></p>
+        </div>
+        <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Ocupações, com rolagem">
+          <table id="tab-ocup">
+            <caption class="so-leitor">Ocupações em Campinas. Use os botões do cabeçalho para ordenar.</caption>
+            <thead><tr>
+              <th scope="col" data-campo="ocupacao" data-tipo="texto"><button type="button">Ocupação<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="admissoes"><button type="button">Admissões<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num" data-campo="saldo"><button type="button">Saldo<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" data-campo="salario_mediano"><button type="button">Entrada (mediana)<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num so-todos" data-campo="idade_mediana"><button type="button">Idade mediana<span class="seta" aria-hidden="true"></span></button></th>
+              <th scope="col" class="num so-todos" data-campo="pct_superior"><button type="button">Com superior<span class="seta" aria-hidden="true"></span></button></th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="nota-tabela" id="nota-ocup">Ocupações com 50 admissões ou mais no período. Entrada = salário mediano de admissão em jornada de 30 horas ou mais, sem trabalho intermitente ou parcial. Com um setor escolhido, aparecem as 8 ocupações que mais admitiram nele (com 30 admissões ou mais).</p>
+      </div>
+      <img class="reserva-img" src="graficos/ocupacoes_saldo.png" alt="15 ocupações com maior saldo de empregos em Campinas" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="tecnologia" aria-labelledby="s3">
+    <div class="secao-cabeca">
+      <span class="num">03 · tecnologia</span>
+      <h2 id="s3">E tecnologia e dados?</h2>
+      <p class="resposta">Foram <strong>$tec_admissoes admissões</strong> ($tec_pct_adm% do total), saldo de $tec_saldo e entrada mediana de <strong>$tec_salario</strong>.</p>
+      <p class="apoio">A ocupação do grupo que mais admitiu foi $tec_top ($tec_top_adm admissões, entrada de $tec_top_salario). O grupo junta estatísticos, engenheiros, administradores e analistas de TI, programadores e suporte.</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="medida-tec">
+          <legend>Medida do gráfico de tecnologia</legend>
+          <button type="button" class="chip" data-medida="admissoes" aria-pressed="true">Admissões</button>
+          <button type="button" class="chip" data-medida="salario_mediano" aria-pressed="false">Salário de entrada</button>
+          <button type="button" class="chip" data-medida="saldo" aria-pressed="false">Saldo</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="tec-titulo" aria-live="polite"></p>
+      <ul class="barras largas" id="graf-tec" aria-describedby="tec-titulo"></ul>
+      <div class="legenda-media so-com-js" id="tec-legenda"></div>
+      <img class="reserva-img" src="graficos/tecnologia_dados.png" alt="Admissões nas ocupações de tecnologia e dados em Campinas" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="escolaridade" aria-labelledby="s4">
+    <div class="secao-cabeca">
+      <span class="num">04 · escolaridade</span>
+      <h2 id="s4">Estudar mais muda o salário de entrada?</h2>
+      <p class="resposta">Muda. Com superior completo, a entrada mediana é $esc_superior_salario; com médio completo, $esc_medio_salario. No mesmo setor e na mesma idade, a diferença estimada é de <strong>$reg_superior%</strong>.</p>
+      <p class="apoio">Regressão linear do logaritmo do salário com $reg_n admissões, controlando setor e faixa de idade. Intervalo de 95%: $reg_superior_min% a $reg_superior_max%. Experiência e ocupação não entram no modelo, e as duas andam junto com o diploma.</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="visao-esc">
+          <legend>Visão do gráfico de escolaridade</legend>
+          <button type="button" class="chip" data-visao="salario" aria-pressed="true">Salário mediano</button>
+          <button type="button" class="chip" data-visao="regressao" aria-pressed="false">Mesmo setor e idade</button>
+          <button type="button" class="chip" data-visao="idade" aria-pressed="false">Por idade</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="esc-titulo" aria-live="polite"></p>
+      <ul class="barras largas" id="graf-esc" aria-describedby="esc-titulo"></ul>
+      <div class="legenda-media so-com-js" id="esc-legenda"></div>
+      <img class="reserva-img" src="graficos/escolaridade_salario.png" alt="Salário mediano de entrada por escolaridade e diferença estimada pela regressão" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="mensal" aria-labelledby="s5">
+    <div class="secao-cabeca">
+      <span class="num">05 · ritmo do ano</span>
+      <h2 id="s5">Em que meses o emprego cresce?</h2>
+      <p class="resposta">O melhor mês foi $mes_max ($mes_max_saldo) e o pior, $mes_min ($mes_min_saldo).</p>
+      <p class="apoio">Com só 12 meses não dá para separar sazonalidade de tendência; a comparação mostra o ritmo deste período. Na região, o maior saldo depois de Campinas foi o de $rmc_segundo ($rmc_segundo_saldo).</p>
+    </div>
+    <div class="painel">
+      <div class="painel-topo so-com-js">
+        <fieldset class="alternar" id="visao-mes">
+          <legend>Recorte do gráfico mensal</legend>
+          <button type="button" class="chip" data-visao="campinas" aria-pressed="true">Campinas</button>
+          <button type="button" class="chip" data-visao="rmc" aria-pressed="false">Região Metropolitana</button>
+          <button type="button" class="chip" data-visao="municipios" aria-pressed="false">Por município</button>
+        </fieldset>
+      </div>
+      <p class="painel-titulo so-com-js" id="mes-titulo" aria-live="polite"></p>
+      <div id="graf-mes"></div>
+      <div class="legenda-media so-com-js" id="mes-legenda"></div>
+      <img class="reserva-img" src="graficos/saldo_mensal.png" alt="Saldo de empregos formais em Campinas mês a mês" loading="lazy">
+    </div>
+  </section>
+
+  <section class="secao" id="recomendacao" aria-labelledby="s6">
+    <div class="secao-cabeca">
+      <span class="num">06 · leitura prática</span>
+      <h2 id="s6">Para os dois lados da vaga</h2>
+      <p class="apoio">Leitura dos números deste período, para dois lados da mesma vaga. São dados históricos e servem para orientar a busca, sem garantia de vaga.</p>
+    </div>
+    <div>
+      <ul class="recomendo">
+        <li>
+          <h3>Para quem procura emprego</h3>
+          <ol>
+            <li>Volume de portas abertas está em $setor_top ($setor_top_saldo de saldo). É onde a chance de ser chamado é maior.</li>
+            <li>Para entrar ganhando acima de $salario_mediano, mire nas ocupações que crescem e pagam acima da mediana: $ocup_boa ($ocup_boa_salario) e $ocup_boa2 ($ocup_boa2_salario) lideram uma lista de $n_ocup_boas.</li>
+            <li>Terminar o superior pesa: $reg_superior% a mais na entrada, comparando gente do mesmo setor e idade.</li>
+            <li>Em tecnologia e dados a entrada mediana é $tec_salario, e com superior completo a diferença para outras ocupações é de $td_sup_dif. São $tec_admissoes admissões em 12 meses: vale combinar a busca com setores de volume.</li>
+          </ol>
+        </li>
+        <li>
+          <h3>Para quem contrata</h3>
+          <ol>
+            <li>Indústria: saldo de $industria_saldo, giro de $industria_giro desligamentos por 100 admissões e $industria_pedido% de saídas a pedido.</li>
+            <li>Saúde: saldo de $saude_saldo, giro de $saude_giro e $saude_pedido% de saídas a pedido.</li>
+            <li>Logística (transporte e armazenagem): saldo de $logistica_saldo, giro de $logistica_giro e $logistica_pedido% de saídas a pedido.</li>
+            <li>Energia (eletricidade e gás): $energia_admissoes admissões e saldo de $energia_saldo, com entrada mediana de $energia_salario.</li>
+            <li>Onde a saída a pedido é alta, reter custa menos que repor: revisar salário de entrada contra a mediana da ocupação nesta tabela é um primeiro passo barato.</li>
+          </ol>
+        </li>
+      </ul>
+      <p class="aviso">Saldo, giro e saídas a pedido vêm da tabela de setores (resultados/02_setores.csv).</p>
+    </div>
+  </section>
+
+  <section class="secao" id="como-foi-feito" aria-labelledby="s7">
+    <div class="secao-cabeca">
+      <span class="num">07 · método</span>
+      <h2 id="s7">De onde vêm os números</h2>
+      <p class="apoio">Cada valor desta página vem de um arquivo em resultados/, que o analise.py gera a partir das consultas da pasta sql/.</p>
+    </div>
+    <div>
+      <dl class="feito">
+        <div><dt>Fonte</dt><dd>Microdados do <a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/microdados-rais-e-caged">Novo CAGED</a> (Ministério do Trabalho e Emprego, PDET), arquivos de movimentação, fora do prazo e exclusões.</dd></div>
+        <div><dt>Licença</dt><dd>A página do PDET não nomeia licença para os microdados. Vale o <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm">Decreto 8.777/2016</a>: dados do Poder Executivo federal são de livre utilização, citando a fonte.</dd></div>
+        <div><dt>Período</dt><dd>12 competências, de $periodo. Só Campinas (código 350950) e os outros 19 municípios da Região Metropolitana foram guardados num banco SQLite.</dd></div>
+        <div><dt>Saldo</dt><dd>Admissões menos desligamentos, já somando as declarações fora do prazo e tirando as exclusões publicadas até out/2026. Declarações que chegarem depois não entram.</dd></div>
+        <div><dt>Salário</dt><dd>Mediana do salário declarado na admissão, só em jornada de 30 horas ou mais e sem trabalho intermitente ou parcial. Valores em reais da época, sem correção pela inflação.</dd></div>
+        <div><dt>Intervalo e teste</dt><dd>Bootstrap da diferença de medianas: cada grupo é reamostrado com reposição $td_repeticoes vezes (semente $td_semente) e o intervalo pega os percentis 2,5 e 97,5. Mann-Whitney com correção de empates, escrito no próprio script.</dd></div>
+        <div><dt>Cuidados</dt><dd>Só emprego com carteira assinada: informal e autônomo não aparecem. Saldo mede só o fluxo do período (quem entrou menos quem saiu). As comparações medem diferença entre grupos, sem provar o motivo dela. Nenhum dado pessoal: os microdados já vêm sem identificação e aqui só ficam totais.</dd></div>
+      </dl>
+      <div class="acoes">
+        <a class="botao botao-principal" href="https://github.com/CarvalhoO3/emprego-formal-campinas">Ver o código no GitHub</a>
+        <a class="botao" href="https://carvalhoo3.github.io/">Voltar ao portfólio</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <p>Fonte: Novo CAGED, Ministério do Trabalho e Emprego (PDET), uso livre pelo Decreto 8.777/2016. Análise de dados históricos.</p>
+    <p>Luan Carvalho · SQL (SQLite, CTE e funções de janela) · Python (pandas, NumPy, matplotlib)</p>
+  </footer>
+</main>
+
+<div class="dica" id="dica" aria-hidden="true"></div>
+
+<script id="dados" type="application/json">$dados_json</script>
+<script>
+(function () {
+  "use strict";
+  document.documentElement.classList.add("com-js");
+  var D = JSON.parse(document.getElementById("dados").textContent);
+  var MEDIANA = D.mediana;
+  var calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ---------- formatação ----------
+  function num(v, casas) {
+    if (v === null || v === undefined) return "sem dado";
+    return v.toLocaleString("pt-BR", { minimumFractionDigits: casas || 0, maximumFractionDigits: casas || 0 });
+  }
+  function sinal(v) { return v === null || v === undefined ? "sem dado" : (v > 0 ? "+" : v < 0 ? "−" : "") + num(Math.abs(v)); }
+  function reais(v) { return v === null || v === undefined ? "sem dado" : "R$$ " + num(v); }
+  function pct(v) { return v === null || v === undefined ? "sem dado" : num(v, 1) + "%"; }
+  var MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  function rotMes(m) { m = String(m); return MESES[+m.slice(4, 6) - 1] + "/" + m.slice(2, 4); }
+  function el(tag, cls, texto) { var e = document.createElement(tag); if (cls) e.className = cls; if (texto !== undefined) e.textContent = texto; return e; }
+
+  // ---------- dica flutuante (mouse, toque e teclado) ----------
+  var dica = document.getElementById("dica");
+  function mostrarDica(alvo, linhas, x, y) {
+    dica.textContent = "";
+    linhas.forEach(function (l, i) { dica.appendChild(el(i === 0 ? "b" : "div", null, l)); });
+    if (x === undefined) { var r = alvo.getBoundingClientRect(); x = r.left + Math.min(r.width / 2, 160); y = r.top; }
+    dica.classList.add("visivel");
+    var w = dica.offsetWidth, h = dica.offsetHeight;
+    var left = Math.min(Math.max(8, x - w / 2), window.innerWidth - w - 8);
+    var top = y - h - 12; if (top < 60) top = y + 22;
+    dica.style.transform = "translate(" + Math.round(left) + "px," + Math.round(top) + "px)";
+  }
+  function esconderDica() { dica.classList.remove("visivel"); }
+  function ligarDica(alvo, linhas) {
+    alvo.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") mostrarDica(alvo, linhas, e.clientX, e.clientY); });
+    alvo.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse") mostrarDica(alvo, linhas, e.clientX, e.clientY); });
+    alvo.addEventListener("pointerleave", esconderDica);
+    alvo.addEventListener("focus", function () { if (alvo.matches(":focus-visible")) mostrarDica(alvo, linhas); });
+    alvo.addEventListener("blur", esconderDica);
+  }
+  window.addEventListener("scroll", esconderDica, { passive: true });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") esconderDica(); });
+
+  // crescer do zero na primeira pintura (com "reduzir movimento", aparece pronto)
+  function crescer(barras, eixo) {
+    if (calmo) return;
+    barras.forEach(function (b) { b.dataset.final = b.style.transform || "none"; b.style.transform = eixo === "y" ? "scaleY(0)" : "scaleX(0)"; });
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      barras.forEach(function (b, i) { b.style.transitionDelay = Math.min(i * 18, 360) + "ms"; b.style.transform = b.dataset.final; });
+      setTimeout(function () { barras.forEach(function (b) { b.style.transitionDelay = ""; }); }, 900);
+    }); });
+  }
+
+  function alternar(grupo, aoMudar) {
+    var botoes = grupo.querySelectorAll(".chip");
+    botoes.forEach(function (b) {
+      b.addEventListener("click", function () {
+        botoes.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        aoMudar(b.dataset.medida || b.dataset.visao);
+      });
+    });
+  }
+
+  function legenda(alvo, partes) {
+    alvo.textContent = "";
+    partes.forEach(function (p) {
+      var s = el("span"); var i = el("i", p.classe || "");
+      if (p.cor) i.style.background = p.cor;
+      s.appendChild(i); s.appendChild(document.createTextNode(p.texto)); alvo.appendChild(s);
+    });
+  }
+
+  // ---------- barras horizontais que aceitam valor negativo ----------
+  // itens: [{nome, valor, rotulo, cinza, marcada, dica:[...], aoClicar}]
+  // referencia: valor de uma linha tracejada (ex.: mediana da cidade) ou null
+  function desenharBarras(lista, itens, referencia) {
+    lista.textContent = "";
+    var valores = itens.map(function (it) { return it.valor; });
+    var max = Math.max.apply(null, valores.concat(referencia || 0, 0));
+    var min = Math.min.apply(null, valores.concat(0));
+    var faixa = (max - min) || 1, zero = 100 * (-min) / faixa;
+    var cheias = [];
+    itens.forEach(function (it) {
+      var li = el("li");
+      var linha = el(it.aoClicar ? "button" : "div", "barra");
+      linha.dataset.nome = it.nome;
+      if (it.aoClicar) { linha.type = "button"; linha.addEventListener("click", it.aoClicar); }
+      else linha.tabIndex = 0;
+      linha.appendChild(el("span", "barra-nome", it.nome));
+      var trilho = el("span", "saldo-trilho");
+      var pos = it.valor >= 0;
+      var cheia = el("span", "saldo-cheia " + (pos ? "pos" : "neg") + (it.cinza && pos ? " neg-cor" : "") + (it.marcada ? " marcada" : ""));
+      if (it.cinza && pos) cheia.style.background = "var(--abaixo)";
+      var largura = 100 * Math.abs(it.valor) / faixa;
+      cheia.style.left = (pos ? zero : zero - largura) + "%";
+      cheia.style.width = Math.max(largura, 0.4) + "%";
+      trilho.appendChild(cheia);
+      if (min < 0) { var z = el("span", "saldo-zero"); z.style.left = zero + "%"; trilho.appendChild(z); }
+      if (referencia !== null && referencia !== undefined) { var m = el("span", "barra-media"); m.style.left = (zero + 100 * referencia / faixa) + "%"; trilho.appendChild(m); }
+      linha.appendChild(trilho);
+      linha.appendChild(el("span", "barra-valor", it.rotulo));
+      linha.appendChild(el("span", "so-leitor", ". " + it.dica.slice(1).join(". ")));
+      ligarDica(linha, it.dica);
+      li.appendChild(linha); lista.appendChild(li); cheias.push(cheia);
+    });
+    crescer(cheias, "x");
+  }
+
+  // ---------- 1. setores ----------
+  var MEDIDAS_SETOR = {
+    saldo: { titulo: "Saldo de empregos formais (admissões menos desligamentos)", fmt: sinal, ref: null },
+    admissoes: { titulo: "Admissões no período", fmt: function (v) { return num(v); }, ref: null },
+    salario_mediano: { titulo: "Salário mediano de entrada (traço: mediana da cidade)", fmt: reais, ref: MEDIANA },
+    giro: { titulo: "Giro: desligamentos para cada 100 admissões (traço: 100)", fmt: function (v) { return num(v, 1); }, ref: 100 }
+  };
+  var listaSetor = document.getElementById("graf-setor");
+  var sel = document.getElementById("sel-setor");
+  function desenharSetores(c) {
+    var m = MEDIDAS_SETOR[c];
+    var setores = D.setores.slice().sort(function (a, b) { return b[c] - a[c]; });
+    document.getElementById("setor-titulo").textContent = m.titulo + " · " + setores.length + " setores";
+    desenharBarras(listaSetor, setores.map(function (s, i) {
+      return {
+        nome: s.setor, valor: s[c], rotulo: m.fmt(s[c]),
+        cinza: c === "salario_mediano" ? s[c] < MEDIANA : c === "giro" ? s[c] >= 100 : false,
+        marcada: c === "saldo" && i === 0,
+        dica: [s.setor, num(s.admissoes) + " admissões, " + num(s.desligamentos) + " desligamentos", "Saldo " + sinal(s.saldo) + " · entrada " + reais(s.salario_mediano),
+               "Giro " + num(s.giro, 1) + " · saíram a pedido " + pct(s.pct_desl_a_pedido), "Clique para ver as ocupações"],
+        aoClicar: function () { escolherSetor(s.secao); }
+      };
+    }), m.ref);
+    marcarSetor();
+    var leg = document.getElementById("setor-legenda");
+    if (c === "saldo") legenda(leg, [{ cor: "var(--marca-texto)", texto: "maior saldo" }, { cor: "var(--cobalto)", texto: "mais vagas abertas que fechadas" }, { cor: "var(--abaixo)", texto: "mais vagas fechadas" }, { classe: "zero", texto: "zero" }]);
+    else if (c === "salario_mediano") legenda(leg, [{ cor: "var(--cobalto)", texto: "acima da mediana" }, { cor: "var(--abaixo)", texto: "abaixo da mediana" }, { classe: "tracejado", texto: "mediana da cidade: " + reais(MEDIANA) }]);
+    else if (c === "giro") legenda(leg, [{ cor: "var(--cobalto)", texto: "contratou mais do que desligou" }, { cor: "var(--abaixo)", texto: "desligou mais do que contratou" }, { classe: "tracejado", texto: "100 = troca empatada" }]);
+    else legenda(leg, [{ cor: "var(--cobalto)", texto: "admissões no período" }]);
+  }
+  function marcarSetor() {
+    listaSetor.querySelectorAll(".barra").forEach(function (b) {
+      var s = D.setores.find(function (x) { return x.setor === b.dataset.nome; });
+      b.classList.toggle("ativa", !!s && s.secao === sel.value);
+    });
+  }
+  alternar(document.getElementById("medida-setor"), desenharSetores);
+
+  // ---------- tabelas ordenáveis ----------
+  function tabelaOrdenavel(tabela, estado, redesenhar) {
+    tabela.querySelectorAll("th[data-campo]").forEach(function (th) {
+      th.querySelector("button").addEventListener("click", function () {
+        var campo = th.dataset.campo;
+        if (estado.campo === campo) estado.asc = !estado.asc;
+        else { estado.campo = campo; estado.asc = th.dataset.tipo === "texto"; }
+        redesenhar();
+      });
+    });
+  }
+  function marcarOrdem(tabela, estado) {
+    tabela.querySelectorAll("th[data-campo]").forEach(function (th) {
+      var ativo = th.dataset.campo === estado.campo;
+      if (ativo) th.setAttribute("aria-sort", estado.asc ? "ascending" : "descending"); else th.removeAttribute("aria-sort");
+      th.querySelector(".seta").textContent = ativo ? (estado.asc ? "▲" : "▼") : "";
+    });
+  }
+  function ordenar(lista, estado) {
+    var c = estado.campo, s = estado.asc ? 1 : -1;
+    return lista.slice().sort(function (a, b) {
+      var x = a[c], y = b[c];
+      if (x === null || x === undefined) return 1; if (y === null || y === undefined) return -1;
+      return (typeof x === "string" ? x.localeCompare(y, "pt-BR") : x - y) * s;
+    });
+  }
+  function celula(tr, texto, classe) { var td = el("td", classe, texto); tr.appendChild(td); return td; }
+
+  var tabSetor = document.getElementById("tab-setor"), ordSetor = { campo: "saldo", asc: false };
+  function desenharTabSetor() {
+    var corpo = tabSetor.tBodies[0]; corpo.textContent = "";
+    ordenar(D.setores, ordSetor).forEach(function (s) {
+      var tr = el("tr");
+      celula(tr, s.setor, "nome"); celula(tr, num(s.admissoes), "num"); celula(tr, num(s.desligamentos), "num");
+      celula(tr, sinal(s.saldo), "num " + (s.saldo >= 0 ? "pos" : "neg")); celula(tr, reais(s.salario_mediano), "num");
+      celula(tr, num(s.giro, 1), "num"); celula(tr, pct(s.pct_desl_a_pedido), "num");
+      corpo.appendChild(tr);
+    });
+    marcarOrdem(tabSetor, ordSetor);
+  }
+  tabelaOrdenavel(tabSetor, ordSetor, desenharTabSetor);
+
+  // ---------- 2. ferramenta de ocupações ----------
+  var busca = document.getElementById("busca-ocup"), soTec = document.getElementById("so-tec");
+  var tabOcup = document.getElementById("tab-ocup"), ordOcup = { campo: "saldo", asc: false };
+  var TEC = {}; D.ocupacoes.forEach(function (o) { if (o.tec_dados === 1) TEC[o.cbo] = true; });
+  D.tecnologia.forEach(function (o) { if (o.cbo) TEC[o.cbo] = true; });
+  D.setores.slice().sort(function (a, b) { return b.admissoes - a.admissoes; }).forEach(function (s) {
+    var o = el("option", null, s.setor); o.value = s.secao; sel.appendChild(o);
+  });
+  function semAcento(t) { return t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function desenharOcupacoes() {
+    var setor = sel.value, termo = semAcento(busca.value.trim());
+    var base = setor ? D.por_setor.filter(function (o) { return o.secao === setor; }) : D.ocupacoes;
+    if (soTec.checked && !setor) {
+      // no modo "só tecnologia", entram também as ocupações pequenas do grupo
+      base = D.tecnologia.filter(function (o) { return o.cbo !== 0; }).map(function (t) {
+        var o = D.ocupacoes.find(function (x) { return x.cbo === t.cbo; });
+        return o || { cbo: t.cbo, ocupacao: t.ocupacao, admissoes: t.admissoes, saldo: t.saldo, salario_mediano: t.salario_mediano, idade_mediana: null, pct_superior: null };
+      });
+    } else if (soTec.checked) base = base.filter(function (o) { return TEC[o.cbo]; });
+    var lista = base.filter(function (o) { return !termo || semAcento(o.ocupacao).indexOf(termo) >= 0; });
+    tabOcup.classList.toggle("por-setor", !!setor);
+    var corpo = tabOcup.tBodies[0]; corpo.textContent = "";
+    var nomeSetor = setor ? D.setores.find(function (s) { return s.secao === setor; }).setor : "";
+    document.getElementById("contagem").textContent = lista.length + (lista.length === 1 ? " ocupação" : " ocupações") + (setor ? " em " + nomeSetor : "");
+    if (!lista.length) {
+      var tr0 = el("tr"), td0 = el("td", "vazio", termo ? "Nenhuma ocupação com esse nome neste recorte. Apague a busca ou escolha outro setor." : "Nenhuma ocupação neste recorte tem admissões suficientes para entrar na tabela.");
+      td0.colSpan = 6; tr0.appendChild(td0); corpo.appendChild(tr0);
+    }
+    var maxSal = Math.max.apply(null, base.map(function (o) { return o.salario_mediano || 0; }).concat(MEDIANA));
+    ordenar(lista, ordOcup).forEach(function (o) {
+      var tr = el("tr");
+      var nome = celula(tr, o.ocupacao, "nome");
+      if (TEC[o.cbo]) nome.appendChild(el("span", "selo", "tec"));
+      celula(tr, num(o.admissoes), "num");
+      celula(tr, sinal(o.saldo), "num " + (o.saldo >= 0 ? "pos" : "neg"));
+      var td = celula(tr, reais(o.salario_mediano), "mini-barra");
+      if (o.salario_mediano) {
+        var t = el("span", "trilho"), f = el("span", o.salario_mediano < MEDIANA ? "abaixo" : "");
+        f.style.width = (100 * o.salario_mediano / maxSal) + "%"; var m = el("i"); m.style.left = (100 * MEDIANA / maxSal) + "%";
+        t.appendChild(f); t.appendChild(m); t.setAttribute("aria-hidden", "true"); td.appendChild(t);
+      }
+      celula(tr, o.idade_mediana === null || o.idade_mediana === undefined ? "sem dado" : num(o.idade_mediana) + " anos", "num so-todos");
+      celula(tr, pct(o.pct_superior), "num so-todos");
+      corpo.appendChild(tr);
+    });
+    marcarOrdem(tabOcup, ordOcup);
+    marcarSetor();
+  }
+  function escolherSetor(secao) {
+    sel.value = secao; busca.value = ""; desenharOcupacoes();
+    document.getElementById("ocupacoes").scrollIntoView({ behavior: calmo ? "auto" : "smooth", block: "start" });
+    sel.focus({ preventScroll: true });
+  }
+  sel.addEventListener("change", desenharOcupacoes);
+  busca.addEventListener("input", desenharOcupacoes);
+  soTec.addEventListener("change", desenharOcupacoes);
+  tabelaOrdenavel(tabOcup, ordOcup, desenharOcupacoes);
+
+  // ---------- 3. tecnologia e dados ----------
+  var MEDIDAS_TEC = {
+    admissoes: { titulo: "Admissões no período", fmt: function (v) { return num(v); }, ref: null },
+    salario_mediano: { titulo: "Salário mediano de entrada (traço: mediana da cidade)", fmt: reais, ref: MEDIANA },
+    saldo: { titulo: "Saldo (admissões menos desligamentos)", fmt: sinal, ref: null }
+  };
+  function desenharTec(c) {
+    var m = MEDIDAS_TEC[c];
+    var tec = D.tecnologia.filter(function (t) { return t.cbo !== 0 && t.admissoes >= 10 && t[c] !== null; })
+      .sort(function (a, b) { return b[c] - a[c]; });
+    document.getElementById("tec-titulo").textContent = m.titulo + " · ocupações com 10 admissões ou mais";
+    desenharBarras(document.getElementById("graf-tec"), tec.map(function (t) {
+      return {
+        nome: t.ocupacao, valor: t[c], rotulo: m.fmt(t[c]), cinza: c === "salario_mediano" && t[c] < MEDIANA,
+        dica: [t.ocupacao, num(t.admissoes) + " admissões · saldo " + sinal(t.saldo), "Entrada mediana " + reais(t.salario_mediano) + (t.n_salario ? " (" + num(t.n_salario) + " salários)" : "")]
+      };
+    }), m.ref);
+    legenda(document.getElementById("tec-legenda"), c === "salario_mediano"
+      ? [{ cor: "var(--cobalto)", texto: "acima da mediana da cidade" }, { cor: "var(--abaixo)", texto: "abaixo" }, { classe: "tracejado", texto: "mediana da cidade: " + reais(MEDIANA) }]
+      : c === "saldo" ? [{ cor: "var(--cobalto)", texto: "saldo positivo" }, { cor: "var(--abaixo)", texto: "saldo negativo" }, { classe: "zero", texto: "zero" }]
+      : [{ cor: "var(--cobalto)", texto: "admissões no período" }]);
+  }
+  alternar(document.getElementById("medida-tec"), desenharTec);
+
+  // ---------- 4. escolaridade e idade ----------
+  function desenharEsc(v) {
+    var lista = document.getElementById("graf-esc"), titulo = document.getElementById("esc-titulo"), leg = document.getElementById("esc-legenda");
+    if (v === "regressao") {
+      titulo.textContent = "Diferença no salário de entrada contra médio completo, no mesmo setor e na mesma faixa de idade";
+      desenharBarras(lista, D.regressao.map(function (r) {
+        return {
+          nome: r.escolaridade, valor: r.efeito_pct, rotulo: r.referencia ? "base" : (r.efeito_pct > 0 ? "+" : "") + num(r.efeito_pct, 1) + "%",
+          cinza: r.referencia === 1,
+          dica: [r.escolaridade, r.referencia ? "Grupo de comparação" : "Diferença estimada: " + num(r.efeito_pct, 1) + "%", r.referencia ? "" : "Intervalo de 95%: " + num(r.ic95_min_pct, 1) + "% a " + num(r.ic95_max_pct, 1) + "%"]
+        };
+      }), null);
+      legenda(leg, [{ cor: "var(--cobalto)", texto: "diferença estimada" }, { cor: "var(--abaixo)", texto: "médio completo (base)" }, { classe: "zero", texto: "zero" }]);
+      return;
+    }
+    var dados = v === "idade" ? D.idade : D.escolaridade;
+    titulo.textContent = v === "idade" ? "Salário mediano de entrada por faixa de idade (traço: mediana da cidade)" : "Salário mediano de entrada por escolaridade (traço: mediana da cidade)";
+    desenharBarras(lista, dados.map(function (d) {
+      var nome = v === "idade" ? d.faixa_idade + " anos" : d.escolaridade;
+      return {
+        nome: nome, valor: d.salario_mediano, rotulo: reais(d.salario_mediano), cinza: d.salario_mediano < MEDIANA,
+        dica: [nome, num(d.admissoes) + " admissões (" + pct(d.pct_admissoes) + " do total)", "Saldo " + sinal(d.saldo)]
+      };
+    }), MEDIANA);
+    legenda(leg, [{ cor: "var(--cobalto)", texto: "acima da mediana" }, { cor: "var(--abaixo)", texto: "abaixo da mediana" }, { classe: "tracejado", texto: "mediana da cidade: " + reais(MEDIANA) }]);
+  }
+  alternar(document.getElementById("visao-esc"), desenharEsc);
+
+  // ---------- 5. mês a mês e região ----------
+  var alvoMes = document.getElementById("graf-mes");
+  function desenharMes(v) {
+    alvoMes.textContent = "";
+    var titulo = document.getElementById("mes-titulo"), leg = document.getElementById("mes-legenda");
+    if (v === "municipios") {
+      titulo.textContent = "Saldo nos 20 municípios da Região Metropolitana de Campinas";
+      var ul = el("ul", "barras"); alvoMes.appendChild(ul);
+      desenharBarras(ul, D.municipios.slice().sort(function (a, b) { return b.saldo - a.saldo; }).map(function (m) {
+        return {
+          nome: m.municipio_nome, valor: m.saldo, rotulo: sinal(m.saldo), marcada: m.municipio === 350950,
+          dica: [m.municipio_nome, num(m.admissoes) + " admissões (" + pct(m.pct_admissoes_rmc) + " da região)", "Saldo " + sinal(m.saldo) + " · entrada " + reais(m.salario_mediano)]
+        };
+      }), null);
+      legenda(leg, [{ cor: "var(--marca-texto)", texto: "Campinas" }, { cor: "var(--cobalto)", texto: "saldo positivo" }, { cor: "var(--abaixo)", texto: "saldo negativo" }]);
+      return;
+    }
+    var campo = v === "rmc" ? "saldo_rmc" : "saldo";
+    titulo.textContent = v === "rmc" ? "Saldo mês a mês na Região Metropolitana de Campinas" : "Saldo mês a mês em Campinas";
+    var valores = D.mensal.map(function (m) { return m[campo]; });
+    var max = Math.max.apply(null, valores.concat(0)), min = Math.min.apply(null, valores.concat(0));
+    var faixa = (max - min) || 1, zeroTopo = 100 * max / faixa;
+    var lista = el("ul", "col-div"); lista.setAttribute("aria-label", titulo.textContent);
+    var eixo = el("ul", "eixo"); eixo.setAttribute("aria-hidden", "true");
+    var cheias = [];
+    D.mensal.forEach(function (m) {
+      var val = m[campo], pos = val >= 0, alt = 100 * Math.abs(val) / faixa;
+      var li = el("li"); li.tabIndex = 0;
+      var c = el("span", "col-cheia " + (pos ? "pos" : "neg"));
+      c.style.top = (pos ? zeroTopo - alt : zeroTopo) + "%"; c.style.height = Math.max(alt, 0.5) + "%";
+      c.setAttribute("aria-hidden", "true");
+      var r = el("span", "col-valor", sinal(val)); r.setAttribute("aria-hidden", "true");
+      if (pos) r.style.bottom = "calc(" + (100 - zeroTopo + alt) + "% + 4px)"; else r.style.top = "calc(" + (zeroTopo + alt) + "% + 4px)";
+      li.appendChild(c); li.appendChild(r);
+      var d = [rotMes(m.mes), "Saldo " + sinal(val)];
+      if (v === "campinas") d.push(num(m.admissoes) + " admissões, " + num(m.desligamentos) + " desligamentos", "Acumulado no período: " + sinal(m.saldo_acumulado));
+      li.appendChild(el("span", "so-leitor", d.join(". ")));
+      ligarDica(li, d);
+      lista.appendChild(li); cheias.push(c);
+      eixo.appendChild(el("li", null, rotMes(m.mes).replace("/", "\n")));
+    });
+    var z = el("span", "linha-zero"); z.style.top = zeroTopo + "%"; lista.appendChild(z);
+    alvoMes.appendChild(lista); alvoMes.appendChild(eixo);
+    crescer(cheias, "y");
+    legenda(leg, [{ cor: "var(--cobalto)", texto: "mês com saldo positivo" }, { cor: "var(--abaixo)", texto: "mês com saldo negativo" }]);
+  }
+  alternar(document.getElementById("visao-mes"), desenharMes);
+
+  // ---------- 0. resposta principal: halteres por escolaridade ----------
+  (function () {
+    var lista = document.getElementById("graf-diploma");
+    var linhas = D.tec_diploma.slice().sort(function (a, b) { return a.faixa - b.faixa; });
+    var max = Math.max.apply(null, linhas.map(function (r) { return r.mediana_outras + r.diferenca_ic95_max; })) * 1.08;
+    function x(v) { return (100 * v / max) + "%"; }
+    linhas.forEach(function (r) {
+      var li = el("li"); li.tabIndex = 0;
+      var nome = el("div", "halter-nome");
+      nome.appendChild(el("strong", null, r.escolaridade));
+      nome.appendChild(el("span", null, "+" + reais(r.diferenca)));
+      var t = el("div", "halter-trilho"); t.setAttribute("aria-hidden", "true");
+      var barra = el("span", "halter-barra"); barra.style.left = x(r.mediana_outras); barra.style.width = (100 * r.diferenca / max) + "%";
+      var ic = el("span", "halter-ic"); ic.style.left = x(r.mediana_outras + r.diferenca_ic95_min);
+      ic.style.width = Math.max(100 * (r.diferenca_ic95_max - r.diferenca_ic95_min) / max, 0.6) + "%";
+      var p1 = el("span", "halter-ponto outras"); p1.style.left = x(r.mediana_outras);
+      var p2 = el("span", "halter-ponto tec"); p2.style.left = x(r.mediana_tec);
+      t.appendChild(barra); t.appendChild(ic); t.appendChild(p1); t.appendChild(p2);
+      var d = [r.escolaridade, "Outras ocupações: " + reais(r.mediana_outras) + " (" + num(r.admissoes_outras) + " admissões)",
+               "Tecnologia e dados: " + reais(r.mediana_tec) + " (" + num(r.admissoes_tec) + " admissões)",
+               "Diferença: " + reais(r.diferenca) + ", intervalo de 95% de " + reais(r.diferenca_ic95_min) + " a " + reais(r.diferenca_ic95_max)];
+      li.appendChild(nome); li.appendChild(t); li.appendChild(el("span", "so-leitor", d.slice(1).join(". ")));
+      ligarDica(li, d);
+      lista.appendChild(li);
+    });
+    var esc = el("div", "halter-escala"); esc.setAttribute("aria-hidden", "true");
+    [0, max / 2, max].forEach(function (v) { esc.appendChild(el("span", null, reais(Math.round(v / 100) * 100))); });
+    lista.parentNode.insertBefore(esc, lista.nextSibling);
+  })();
+
+  desenharSetores("saldo"); desenharTabSetor(); desenharOcupacoes(); desenharTec("admissoes");
+  desenharEsc("salario"); desenharMes("campinas");
+})();
+</script>
+</body>
+</html>

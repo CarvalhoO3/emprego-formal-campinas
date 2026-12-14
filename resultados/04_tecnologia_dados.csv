@@ -1,0 +1,22 @@
+﻿cbo,ocupacao,admissoes,desligamentos,saldo,salario_mediano,n_salario
+212405,Analista de desenvolvimento de sistemas,2518,2131,387,7458.13,1643
+212420,Analista de suporte computacional,641,515,126,3527.29,616
+317110,Programador de sistemas de informacao,522,355,167,4500.0,507
+317210,Tecnico de apoio ao usuario de informatica (helpdesk),485,470,15,2500.0,479
+317205,Operador de computador (inclusive microcomputador),269,267,2,2581.17,232
+212410,Analista de redes e de comunicacao de dados,223,228,-5,4205.2,211
+212305,Administrador de banco de dados,151,119,32,8500.0,42
+212320,Administrador em segurança da informação,148,94,54,6629.52,142
+212430,Analista de testes de tecnologia da informação,144,126,18,7000.0,124
+212310,Administrador de redes,113,65,48,4097.5,110
+212215,Engenheiros de sistemas operacionais em computacao,89,98,-9,10000.0,87
+212315,Administrador de sistemas operacionais,72,76,-4,5430.0,69
+212415,Analista de sistemas de automacao,60,36,24,4150.0,59
+212205,Engenheiro de aplicativos em computacao,56,65,-9,9000.0,56
+212425,Arquiteto de soluções de tecnologia da informação,45,52,-7,12636.0,36
+317105,Programador de internet,25,27,-2,6566.0,25
+317120,Programador de multimidia,17,6,11,26000.0,17
+211205,Estatistico,8,6,2,5154.69,8
+212210,Engenheiro de equipamentos em computacao,8,7,1,12150.0,8
+211210,Estatistico (estatistica aplicada),5,3,2,17000.0,5
+0,Todas de tecnologia e dados,5599,4746,853,5000.0,4476
