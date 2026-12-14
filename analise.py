@@ -184,6 +184,32 @@ def preparar(df):
     return df
 
 
+def marcar_ocupacoes(ocup):
+    """Grande grupo e marca de tecnologia e dados, pela regra de famílias e códigos do topo."""
+    codigo = ocup["cbo"].astype(str).str.zfill(6)
+    ocup["grande_grupo"] = codigo.str[0].astype(int)
+    ocup["tec_dados"] = (codigo.str[:4].isin(FAMILIAS_TEC) | ocup["cbo"].isin(CODIGOS_TEC)).astype(int)
+
+
+def completar_ocupacoes(con):
+    """Alguns códigos CBO dos microdados não estão no dicionário do layout. Sem eles na
+    tabela de ocupações, os JOIN das consultas tirariam essas admissões da conta. Entram
+    com um nome provisório e a mesma regra de tecnologia (o 211220, da família 2112, vira
+    tecnologia e dados)."""
+    faltam = pd.read_sql_query(
+        "SELECT DISTINCT cbo FROM movimentos WHERE cbo NOT IN (SELECT cbo FROM ocupacoes)", con)
+    if faltam.empty:
+        return
+    faltam["cbo"] = faltam["cbo"].astype(int)
+    faltam["nome"] = [f"Código {c} (sem nome no dicionário)" for c in faltam["cbo"]]
+    marcar_ocupacoes(faltam)
+    faltam.to_sql("ocupacoes", con, index=False, if_exists="append")
+    con.commit()
+    tec = faltam.loc[faltam["tec_dados"] == 1, "cbo"].tolist()
+    print(f"\nCódigos CBO fora do dicionário incluídos na tabela de ocupações: {len(faltam)} "
+          f"{faltam['cbo'].tolist()} (de tecnologia e dados: {tec})")
+
+
 def tabelas_de_apoio(con):
     """Dicionários do próprio layout do Novo CAGED (nomes de setor, ocupação e tipo de
     movimentação) e a lista de municípios da RMC."""
@@ -197,9 +223,7 @@ def tabelas_de_apoio(con):
     ocup = ocup[ocup["cbo"].str.strip().str.isdigit()].copy()
     ocup["cbo"] = ocup["cbo"].astype(int)
     ocup["nome"] = ocup["nome"].map(nome_bonito)
-    codigo = ocup["cbo"].astype(str).str.zfill(6)
-    ocup["grande_grupo"] = codigo.str[0].astype(int)
-    ocup["tec_dados"] = (codigo.str[:4].isin(FAMILIAS_TEC) | ocup["cbo"].isin(CODIGOS_TEC)).astype(int)
+    marcar_ocupacoes(ocup)
     ocup.to_sql("ocupacoes", con, index=False, if_exists="replace")
 
     tipos = pd.read_excel(LAYOUT, sheet_name="tipomovimentação")
@@ -314,27 +338,46 @@ def regressao_salario(con):
         JOIN ocupacoes o ON o.cbo = a.cbo
         WHERE a.municipio = 350950 AND a.idade BETWEEN 14 AND 90
     """, con).dropna()
-    # 0,5% de cada ponta fora: salários de R$ 1 ou de milhões puxariam a reta
+    # 0,5% de cada ponta fora, para valores extremos não puxarem a reta. O teto cai em
+    # salário comum de tecnologia, então o corte tira mais admissões desse grupo; por isso
+    # o modelo roda também só com o corte de baixo, e as duas versões vão para o CSV.
     baixo, alto = df["salario"].quantile([0.005, 0.995])
     n_antes = len(df)
+    tec_antes = int(df["tec"].sum())
+    df_so_baixo = df[df["salario"] >= baixo].copy()
     df = df[df["salario"].between(baixo, alto)].copy()
 
-    y = np.log(df["salario"].to_numpy())
-    esc = pd.get_dummies(df["escolaridade"].astype(int), prefix="esc", dtype=float).drop(columns="esc_3")
-    setor = pd.get_dummies(df["secao"], prefix="sec", dtype=float).drop(columns="sec_G")
-    idade = pd.get_dummies(df["faixa_idade"], prefix="ida", dtype=float).drop(columns="ida_25 a 29")
-    X = pd.concat([esc, setor, idade, df[["tec"]].astype(float)], axis=1)
-    X.insert(0, "constante", 1.0)
-    nomes = list(X.columns)
-    X = X.to_numpy()
+    def ajustar(d):
+        y = np.log(d["salario"].to_numpy())
+        esc = pd.get_dummies(d["escolaridade"].astype(int), prefix="esc", dtype=float).drop(columns="esc_3")
+        setor = pd.get_dummies(d["secao"], prefix="sec", dtype=float).drop(columns="sec_G")
+        idade = pd.get_dummies(d["faixa_idade"], prefix="ida", dtype=float).drop(columns="ida_25 a 29")
+        X = pd.concat([esc, setor, idade, d[["tec"]].astype(float)], axis=1)
+        X.insert(0, "constante", 1.0)
+        nomes = list(X.columns)
+        X = X.to_numpy()
+        n, k = X.shape
+        XtX_inv = np.linalg.inv(X.T @ X)
+        b = XtX_inv @ X.T @ y
+        resid = y - X @ b
+        meio = (X * resid[:, None] ** 2).T @ X
+        cov = XtX_inv @ meio @ XtX_inv * n / (n - k)
+        ep = np.sqrt(np.diag(cov))
+        r2 = 1 - (resid @ resid) / ((y - y.mean()) @ (y - y.mean()))
+        return y, X, nomes, esc, b, ep, r2
+
+    def linha_tec(d, b, ep, nomes, comparacao):
+        i = nomes.index("tec")
+        return {"comparacao": comparacao,
+                "admissoes": len(d),
+                "admissoes_tec": int(d["tec"].sum()),
+                "admissoes_tec_antes_do_corte": tec_antes,
+                "efeito_pct": round(100 * (np.exp(b[i]) - 1), 1),
+                "ic95_min_pct": round(100 * (np.exp(b[i] - 1.96 * ep[i]) - 1), 1),
+                "ic95_max_pct": round(100 * (np.exp(b[i] + 1.96 * ep[i]) - 1), 1)}
+
+    y, X, nomes, esc, b, ep, r2 = ajustar(df)
     n, k = X.shape
-    XtX_inv = np.linalg.inv(X.T @ X)
-    b = XtX_inv @ X.T @ y
-    resid = y - X @ b
-    meio = (X * resid[:, None] ** 2).T @ X
-    cov = XtX_inv @ meio @ XtX_inv * n / (n - k)
-    ep = np.sqrt(np.diag(cov))
-    r2 = 1 - (resid @ resid) / ((y - y.mean()) @ (y - y.mean()))
 
     # quanto só setor e idade explicam (para mostrar o que a escolaridade acrescenta)
     X0 = np.delete(X, [nomes.index(c) for c in esc.columns], axis=1)
@@ -355,15 +398,15 @@ def regressao_salario(con):
             "referencia": 0,
         })
     tabela = pd.DataFrame(linhas).sort_values("ordem")
-    # a marca de tecnologia e dados no mesmo modelo: mesma escolaridade, setor e idade
-    i = nomes.index("tec")
-    tec = pd.DataFrame([{
-        "comparacao": "Tecnologia e dados contra outras ocupações (mesma escolaridade, setor e idade)",
-        "admissoes_tec": int(df["tec"].sum()),
-        "efeito_pct": round(100 * (np.exp(b[i]) - 1), 1),
-        "ic95_min_pct": round(100 * (np.exp(b[i] - 1.96 * ep[i]) - 1), 1),
-        "ic95_max_pct": round(100 * (np.exp(b[i] + 1.96 * ep[i]) - 1), 1),
-    }])
+    # a marca de tecnologia e dados no mesmo modelo: mesma escolaridade, setor e idade.
+    # Segunda linha: o mesmo modelo sem o corte de cima.
+    _, _, nomes_sb, _, b_sb, ep_sb, _ = ajustar(df_so_baixo)
+    tec = pd.DataFrame([
+        linha_tec(df, b, ep, nomes,
+                  "Tecnologia e dados contra outras ocupações (mesma escolaridade, setor e idade)"),
+        linha_tec(df_so_baixo, b_sb, ep_sb, nomes_sb,
+                  "Mesmo modelo sem o corte de cima (só o 0,5% mais baixo fora)"),
+    ])
     tec.to_csv(RESULTADOS / "13_regressao_tecnologia.csv", index=False, encoding="utf-8-sig")
     tabela.to_csv(RESULTADOS / "10_regressao_escolaridade.csv", index=False, encoding="utf-8-sig")
     resumo = {"n": n, "n_cortados": n_antes - n, "r2": r2, "r2_sem_escolaridade": r2_sem_esc,
@@ -374,6 +417,7 @@ def regressao_salario(con):
     print(tabela.to_string(index=False))
     print(tec.to_string(index=False))
     resumo["tec"] = tec.iloc[0].to_dict()
+    resumo["tec_sem_teto"] = tec.iloc[1].to_dict()
     return tabela, resumo
 
 
@@ -385,8 +429,9 @@ SEMENTE = 1412
 
 def mann_whitney(a, b):
     """Teste de Mann-Whitney (duas caudas, aproximação normal com correção de empates).
-    Devolve o p-valor e a probabilidade de um salário sorteado de a passar um sorteado
-    de b (empate conta meio). Escrito à mão para não depender do SciPy."""
+    Devolve o p-valor, a probabilidade de um salário sorteado de a passar um sorteado
+    de b (empate conta meio) e, separadas, as chances de a ser maior e de empatar, porque
+    os salários se amontoam em valores redondos. Escrito à mão para não depender do SciPy."""
     n1, n2 = len(a), len(b)
     postos = pd.Series(np.concatenate([a, b])).rank().to_numpy()
     u = postos[:n1].sum() - n1 * (n1 + 1) / 2
@@ -394,7 +439,10 @@ def mann_whitney(a, b):
     n = n1 + n2
     var = n1 * n2 / 12 * ((n + 1) - (repet ** 3 - repet).sum() / (n * (n - 1)))
     z = (u - n1 * n2 / 2) / math.sqrt(var)
-    return math.erfc(abs(z) / math.sqrt(2)), u / (n1 * n2)
+    b_ord = np.sort(b)
+    menores = np.searchsorted(b_ord, a, side="left").sum()
+    iguais = np.searchsorted(b_ord, a, side="right").sum() - menores
+    return math.erfc(abs(z) / math.sqrt(2)), u / (n1 * n2), menores / (n1 * n2), iguais / (n1 * n2)
 
 
 def teste_tecnologia(con, sql_tec):
@@ -425,7 +473,7 @@ def teste_tecnologia(con, sql_tec):
         boot_b = np.array([np.median(rng.choice(b, len(b))) for _ in range(REPETICOES_BOOTSTRAP)])
         dif = boot_a - boot_b
         razao = boot_a / boot_b
-        p, prob = mann_whitney(a, b)
+        p, prob, prob_maior, prob_empate = mann_whitney(a, b)
         linhas.append({
             "faixa": faixa, "escolaridade": nome,
             "admissoes_tec": len(a), "admissoes_outras": len(b),
@@ -438,6 +486,8 @@ def teste_tecnologia(con, sql_tec):
             "razao_ic95_max": round(float(np.percentile(razao, 97.5)), 3),
             "p_mann_whitney": p,
             "prob_tec_ganha_mais": round(prob, 3),
+            "prob_tec_maior_sem_empate": round(prob_maior, 3),
+            "prob_empate": round(prob_empate, 3),
         })
     tabela = pd.DataFrame(linhas)
     tabela.to_csv(RESULTADOS / "12_tecnologia_bootstrap.csv", index=False, encoding="utf-8-sig")
@@ -738,6 +788,9 @@ def calcular_numeros(r, reg, resumo, tb, composicao):
         t[f"td_{chave}_n_tec"] = inteiro(x["admissoes_tec"])
         t[f"td_{chave}_n_outras"] = inteiro(x["admissoes_outras"])
         t[f"td_{chave}_prob"] = br(100 * x["prob_tec_ganha_mais"], 0)
+        t[f"td_{chave}_prob_maior"] = br(100 * x["prob_tec_maior_sem_empate"], 0)
+        t[f"td_{chave}_prob_empate"] = br(100 * x["prob_empate"], 0)
+        t[f"td_{chave}_prob_menor"] = br(100 * (1 - x["prob_tec_maior_sem_empate"] - x["prob_empate"]), 0)
         t[f"td_{chave}_p"] = "p < 0,001" if x["p_mann_whitney"] < 0.001 else "p = " + br(x["p_mann_whitney"], 3)
     t["td_pct_sup_tec"] = br(composicao["pct_superior_tec"])
     t["td_pct_sup_outras"] = br(composicao["pct_superior_outras"])
@@ -747,6 +800,16 @@ def calcular_numeros(r, reg, resumo, tb, composicao):
     t["reg_tec"] = br(rt["efeito_pct"])
     t["reg_tec_min"] = br(rt["ic95_min_pct"])
     t["reg_tec_max"] = br(rt["ic95_max_pct"])
+    # quanto o corte de 0,5% em cada ponta tirou de tecnologia, e o modelo sem o corte de cima
+    t["reg_tec_n"] = inteiro(rt["admissoes_tec"])
+    t["reg_tec_n_antes"] = inteiro(rt["admissoes_tec_antes_do_corte"])
+    t["reg_tec_pct_cortado"] = br(100 * (1 - rt["admissoes_tec"] / rt["admissoes_tec_antes_do_corte"]))
+    t["reg_pct_cortado"] = br(100 * resumo["n_cortados"] / (resumo["n"] + resumo["n_cortados"]))
+    st = resumo["tec_sem_teto"]
+    t["reg_tec_sem_teto"] = br(st["efeito_pct"])
+    t["reg_tec_sem_teto_min"] = br(st["ic95_min_pct"])
+    t["reg_tec_sem_teto_max"] = br(st["ic95_max_pct"])
+    t["reg_tec_sem_teto_n"] = inteiro(st["admissoes_tec"])
 
     # setores que mais contratam na região, para a recomendação a empresas
     for sec, chave in (("C", "industria"), ("Q", "saude"), ("H", "logistica"), ("D", "energia")):
@@ -840,6 +903,10 @@ def main():
         con = sqlite3.connect(BANCO)  # atalho para testes: reaproveita o banco já montado
     else:
         con = carregar_banco()
+    completar_ocupacoes(con)
+    # códigos incluídos pela função acima (contados no banco, vale também com --sem-carga)
+    fora = pd.read_sql_query("SELECT cbo, tec_dados FROM ocupacoes "
+                             "WHERE nome LIKE '%(sem nome no dicionário)'", con)
     r = rodar_consultas(con)
     reg, resumo = regressao_salario(con)
     tb, composicao = teste_tecnologia(con, r["11_tecnologia_mesmo_diploma"])
@@ -854,10 +921,12 @@ def main():
     grafico_tecnologia_diploma(tb)
 
     t, conclusoes = calcular_numeros(r, reg, resumo, tb, composicao)
+    t["cbo_fora_dicionario"] = str(len(fora))
+    t["cbo_fora_dicionario_tec"] = ", ".join(str(c) for c in fora.loc[fora["tec_dados"] == 1, "cbo"])
     (RESULTADOS / "numeros.json").write_text(
         json.dumps({"texto": t, "conclusoes": conclusoes,
                     "regressao": {k: (round(float(v), 4) if isinstance(v, float) else int(v))
-                                  for k, v in resumo.items() if k != "tec"}},
+                                  for k, v in resumo.items() if not k.startswith("tec")}},
                    ensure_ascii=False, indent=2), encoding="utf-8")
     (RESULTADOS / "conclusoes.md").write_text(
         "\n".join(f"{i}. {c}" for i, c in enumerate(conclusoes, start=1)) + "\n", encoding="utf-8")

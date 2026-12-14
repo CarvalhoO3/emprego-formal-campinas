@@ -2,13 +2,13 @@
 
 [English version](README.en.md) · [Painel interativo](https://carvalhoo3.github.io/emprego-formal-campinas/painel.html)
 
-Em Campinas, entre nov/25 e out/26, quem tinha superior completo e foi admitido numa ocupação de tecnologia e dados entrou com salário mediano de **R$ 7.000**. Quem tinha o mesmo diploma e entrou em qualquer outra ocupação começou com R$ 3.783. A diferença é de **R$ 3.217 por mês, com intervalo de 95% de R$ 2.911 a R$ 3.300** (bootstrap, 2.000 reamostragens). O teste de Mann-Whitney dá p < 0,001.
+Em Campinas, entre nov/25 e out/26, quem tinha superior completo e foi admitido numa ocupação de tecnologia e dados entrou com salário mediano de **R$ 7.000**. Quem tinha o mesmo diploma e entrou em qualquer outra ocupação começou com R$ 3.783. A diferença é de **R$ 3.217 por mês, com intervalo de 95% de R$ 2.915 a R$ 3.320** (bootstrap, 2.000 reamostragens). O teste de Mann-Whitney dá p < 0,001.
 
 | Escolaridade | Outras ocupações | Tecnologia e dados | Diferença (IC 95%) |
 |---|---:|---:|---:|
-| Médio completo | R$ 2.120 (161.058 admissões) | R$ 2.600 (790) | R$ 480 (R$ 460 a R$ 580) |
-| Superior incompleto | R$ 2.355 (9.797) | R$ 3.500 (938) | R$ 1.145 (R$ 980 a R$ 1.232) |
-| Superior completo ou mais | R$ 3.783 (23.637) | R$ 7.000 (2.709) | R$ 3.217 (R$ 2.911 a R$ 3.300) |
+| Médio completo | R$ 2.120 (161.149 admissões) | R$ 2.600 (793) | R$ 480 (R$ 461 a R$ 580) |
+| Superior incompleto | R$ 2.356 (9.829) | R$ 3.500 (945) | R$ 1.144 (R$ 1.021 a R$ 1.243) |
+| Superior completo ou mais | R$ 3.783 (23.712) | R$ 7.000 (2.728) | R$ 3.217 (R$ 2.915 a R$ 3.320) |
 
 Salário mediano de admissão em jornada de 30 horas ou mais, sem trabalho intermitente ou parcial. Tabela completa em `resultados/12_tecnologia_bootstrap.csv`.
 
@@ -16,9 +16,9 @@ Salário mediano de admissão em jornada de 30 horas ou mais, sem trabalho inter
 
 ## Por que eu fiz essa conta
 
-Estou no meio da graduação em Ciência da Computação e já trabalho com dados. A frase "tecnologia paga bem" aparece em todo lugar, mas quase sempre comparando a vaga de TI com a média do mercado inteiro. Essa comparação favorece tecnologia de saída: nas admissões de jornada cheia do Novo CAGED em Campinas, 60,5% das de tecnologia são de gente com superior completo, contra 10,0% nas outras ocupações. Eu queria saber quanto sobra da diferença quando os dois lados têm o mesmo diploma.
+Estou no meio da graduação em Ciência da Computação e já trabalho com dados. A frase "tecnologia paga bem" aparece em todo lugar, mas quase sempre comparando a vaga de TI com a média do mercado inteiro. Essa comparação favorece tecnologia de saída: nas admissões de jornada cheia do Novo CAGED em Campinas, 60,6% das de tecnologia são de gente com superior completo, contra 10,1% nas outras ocupações. Eu queria saber quanto sobra da diferença quando os dois lados têm o mesmo diploma.
 
-Sobra bastante. Com superior completo, a mediana de tecnologia é 1,85 vez a das outras ocupações (intervalo de 95%: 1,77 a 1,89). Numa dupla sorteada ao acaso, um admitido de cada grupo, o de tecnologia ganha mais em 73% das vezes.
+Sobra bastante. Com superior completo, a mediana de tecnologia é 1,85 vez a das outras ocupações (intervalo de 95%: 1,77 a 1,89). Numa dupla sorteada ao acaso, um admitido de cada grupo, o de tecnologia ganha mais em 73% das vezes e o outro em 27%. Os salários se amontoam em valores redondos, então empate acontece, mas fica abaixo de 1% das duplas.
 
 ## A consulta que responde
 
@@ -61,11 +61,11 @@ A visão `admissoes_salario` (em `sql/_base.sql`) já tira as exclusões, o trab
 
 ## Quanto dá para confiar no número
 
-Salário de entrada é muito assimétrico: no grupo de tecnologia com superior, o quartil de baixo é R$ 4.245 e o de cima, R$ 10.203. Por isso usei mediana, e por isso o intervalo vem de bootstrap em vez de uma fórmula que supõe distribuição normal. O script reamostra cada grupo com reposição 2.000 vezes (semente 1412), recalcula as duas medianas e guarda a diferença; o intervalo são os percentis 2,5 e 97,5. Antes de reamostrar, ele confere se as medianas do Python batem com as do SQL e para se não baterem.
+Salário de entrada é muito assimétrico: no grupo de tecnologia com superior, o quartil de baixo é R$ 4.283 e o de cima, R$ 10.215. Por isso usei mediana, e por isso o intervalo vem de bootstrap em vez de uma fórmula que supõe distribuição normal. O script reamostra cada grupo com reposição 2.000 vezes (semente 1412), recalcula as duas medianas e guarda a diferença; o intervalo são os percentis 2,5 e 97,5. Antes de reamostrar, ele confere se as medianas do Python batem com as do SQL e para se não baterem.
 
 O teste de Mann-Whitney pergunta se um grupo tende a ter salários maiores que o outro, sem supor forma de distribuição. Com milhares de admissões dos dois lados o p-valor fica minúsculo em qualquer diferença real, então o número que importa é o tamanho dela, que o intervalo mostra.
 
-Diploma não é a única coisa que separa os dois grupos. Setor e idade também mudam o salário, então rodei uma regressão do logaritmo do salário com escolaridade, setor (seção da CNAE) e faixa de idade como controles, mais a marca de tecnologia. Com 237.377 admissões e erro-padrão robusto (HC1), tecnologia sai 47,3% acima (intervalo de 95%: 44,8% a 49,8%). Esse número mede outra coisa (a média do logaritmo, com todas as escolaridades juntas) e não dá para pôr lado a lado com a razão de medianas, mas aponta para o mesmo lado. A mesma regressão dá 64,1% a mais para superior completo contra médio completo (63,0% a 65,2%). Os dois números medem diferença entre grupos parecidos e não dizem o que a causa.
+Diploma não é a única coisa que separa os dois grupos. Setor e idade também mudam o salário, então rodei uma regressão do logaritmo do salário com escolaridade, setor (seção da CNAE) e faixa de idade como controles, mais a marca de tecnologia. Com 237.600 admissões e erro-padrão robusto (HC1), tecnologia sai 47,4% acima (intervalo de 95%: 45,0% a 50,0%). Esse número mede outra coisa (a média do logaritmo, com todas as escolaridades juntas) e não dá para pôr lado a lado com a razão de medianas, mas aponta para o mesmo lado. A mesma regressão dá 64,1% a mais para superior completo contra médio completo (63,0% a 65,2%). Os dois números medem diferença entre grupos parecidos e não dizem o que a causa.
 
 ## O que mais aparece nos dados de Campinas
 
@@ -73,7 +73,7 @@ O painel tem o resto da análise, com busca por ocupação. Os números abaixo e
 
 Em 12 meses foram 256.198 admissões e 250.504 desligamentos, um saldo de +5.694 vagas formais. De cada 100 admissões, só 2,2 viraram vaga nova; o resto repôs alguém que saiu. O maior saldo foi o de Atividades Administrativas e Serviços Complementares (+3.524) e o pior, o da Construção (-1.780).
 
-Tecnologia e dados somou 5.599 admissões (2,2% do total), saldo de +853 e entrada mediana de R$ 5.000. A ocupação do grupo que mais admitiu foi analista de desenvolvimento de sistemas: 2.518 admissões, entrada mediana de R$ 7.458.
+Tecnologia e dados somou 5.628 admissões (2,2% do total), saldo de +849 e entrada mediana de R$ 5.000. A ocupação do grupo que mais admitiu foi analista de desenvolvimento de sistemas: 2.518 admissões, entrada mediana de R$ 7.458.
 
 Dos desligamentos, 41,7% foram a pedido do trabalhador e 35,1% sem justa causa. O pior mês foi dez/25 (-6.181) e o melhor, fev/26 (+2.952).
 
@@ -83,13 +83,13 @@ O Novo CAGED só registra emprego com carteira assinada. Servidor estatutário, 
 
 O salário é o contratual declarado pela empresa na admissão, em reais da época. Não inclui bônus, participação nos lucros nem reajuste posterior.
 
-A ocupação é a CBO que a empresa escolhe. O dicionário de ocupações do CAGED não tem cientista de dados nem engenheiro de dados, então essas vagas caem em analista de desenvolvimento de sistemas, estatístico ou outro código. A lista que chamei de tecnologia e dados (famílias 2112, 2122, 2123, 2124 e 3172, mais três códigos de programador) é uma escolha minha e está no topo do `analise.py`; outra lista daria outro número.
+A ocupação é a CBO que a empresa escolhe. O dicionário de ocupações que acompanha o layout do CAGED não traz cientista de dados nem engenheiro de dados pelo nome, então boa parte dessas vagas cai em analista de desenvolvimento de sistemas, estatístico ou outro código. A lista que chamei de tecnologia e dados (famílias 2112, 2122, 2123, 2124 e 3172, mais três códigos de programador) é uma escolha minha e está no topo do `analise.py`; outra lista daria outro número.
 
 Admissão não é pessoa. Quem foi contratado duas vezes no ano conta duas vezes. O município registrado é o do estabelecimento que contratou.
 
 Os arquivos de exclusão e de declaração fora do prazo entram na conta até out/2026. O que a empresa corrigir depois disso fica de fora.
 
-Os salários declarados se amontoam em valores redondos; a própria mediana de tecnologia com superior é R$ 7.000 cravados. Por isso as pontas do intervalo do bootstrap pulam de valor redondo em valor redondo, e o limite de cima da diferença com superior completo cai exatamente em R$ 3.300.
+Os salários declarados se amontoam em valores redondos; a própria mediana de tecnologia com superior é R$ 7.000 cravados. Por isso as pontas do intervalo do bootstrap andam aos saltos entre poucos valores possíveis.
 
 ## Decisões que tomei, e o erro que a conferência pegou
 
@@ -97,11 +97,13 @@ Cada arquivo mensal do CAGED traz o Brasil inteiro. Em vez de descompactar tudo 
 
 As exclusões (arquivo EXC) entram com peso -1 em vez de serem apagadas. Assim, somar o peso dá a contagem já corrigida, e a mesma coluna serve para todas as consultas.
 
-Na regressão cortei 0,5% de cada ponta do salário (fora da faixa de R$ 1.142,33 a R$ 15.000), porque valores absurdos nas duas pontas puxariam a reta. Na comparação por mediana não precisei cortar nada, já que a mediana quase não se mexe com esses valores.
+Na regressão cortei 0,5% de cada ponta do salário (fora da faixa de R$ 1.142,33 a R$ 15.000), porque valores absurdos nas duas pontas puxariam a reta. Na comparação por mediana não precisei cortar nada, já que a mediana quase não se mexe com esses valores. O teto, porém, cai em salário comum de tecnologia: o corte tirou 4,5% das admissões do grupo (de 4.500 para 4.296), contra 0,9% do total. Rodei o mesmo modelo só com o corte de baixo, e tecnologia ficou 46,1% acima (43,4% a 48,8%), quase igual. As duas versões estão em `resultados/13_regressao_tecnologia.csv`.
 
 A primeira versão do projeto comparava a entrada mediana de tecnologia (R$ 5.000) com a mediana da cidade (R$ 2.164) e anunciava 2,3 vezes. O número estava certo, mas a comparação misturava diplomas. Foi relendo essa frase que montei a pergunta deste README.
 
 O erro: o dicionário de ocupações do CAGED marca códigos antigos com "(Desativado em 2010)" ou "(Desativado em 04/2011)". Eu tinha escrito uma expressão regular para tirar essa nota, só que ela procurava "desativado" com letra minúscula e só o ano com quatro dígitos. A ocupação com maior saldo da cidade apareceu no painel como "Faxineiro (desativado em 2010)". A correção foi ignorar maiúsculas e aceitar mês/ano no padrão.
+
+A revisão achou outro furo no mesmo dicionário: 18 códigos CBO que aparecem nos microdados não estão nele. Como as consultas juntam as admissões com a tabela de ocupações, essas admissões saíam da conta sem aviso. Um deles, o 211220, é da família 2112 e entra em tecnologia e dados. Agora o script inclui esses códigos com um nome provisório, aplica a mesma regra de tecnologia e mostra a lista na tela. Os números deste README já são os corrigidos, e mexeram pouco em relação à versão anterior.
 
 ## Próximos passos
 

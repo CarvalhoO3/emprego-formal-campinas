@@ -1,2 +1,3 @@
-﻿comparacao,admissoes_tec,efeito_pct,ic95_min_pct,ic95_max_pct
-"Tecnologia e dados contra outras ocupações (mesma escolaridade, setor e idade)",4272,47.3,44.8,49.8
+﻿comparacao,admissoes,admissoes_tec,admissoes_tec_antes_do_corte,efeito_pct,ic95_min_pct,ic95_max_pct
+"Tecnologia e dados contra outras ocupações (mesma escolaridade, setor e idade)",237600,4296,4500,47.4,45.0,50.0
+"Mesmo modelo sem o corte de cima (só o 0,5% mais baixo fora)",238796,4494,4500,46.1,43.4,48.8
